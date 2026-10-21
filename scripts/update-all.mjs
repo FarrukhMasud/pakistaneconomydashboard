@@ -21,6 +21,7 @@ import { fileURLToPath } from 'url';
 import { execSync } from 'child_process';
 import { captureSourceArtifact, recordSourceFailure } from './lib/source-evidence.mjs';
 import { withUpdateLock } from './lib/update-lock.mjs';
+import { withDataTransaction } from './lib/data-transaction.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const RAW_DIR = resolve(__dirname, 'sbp-raw');
@@ -209,8 +210,7 @@ function runScript(scriptPath, label, args = []) {
     });
     return true;
   } catch (err) {
-    console.error(`  ❌ ${label} failed: ${err.message}`);
-    return false;
+    throw new Error(`${label} failed: ${err.message}`, { cause: err });
   }
 }
 
@@ -249,38 +249,42 @@ async function main() {
     summary.skipped = DOWNLOADS.length;
   }
 
-  // Step 2: Parse Excel files
-  console.log('\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
-  console.log('📊 Step 2: Parsing SBP Excel files...');
-  console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
-  const parseOk = runScript(resolve(__dirname, 'parse-sbp-excel.mjs'), 'parse-sbp-excel.mjs');
+  // Commit the ingestion stages together; downstream metadata must not use a partial refresh.
+  const { parseOk, apiOk, fbrOk, peersOk, policyOk, kpiOk } = await withDataTransaction(async () => {
+    // Step 2: Parse Excel files
+    console.log('\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
+    console.log('📊 Step 2: Parsing SBP Excel files...');
+    console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
+    const parseOk = runScript(resolve(__dirname, 'parse-sbp-excel.mjs'), 'parse-sbp-excel.mjs');
 
-  // Step 3: Run SBP API update for remittances + inflation + monetary
-  console.log('\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
-  console.log('💸 Step 3: Updating remittances + inflation + monetary via SBP API...');
-  console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
-  const apiOk = runScript(resolve(__dirname, 'update-data.mjs'), 'update-data.mjs (SBP API)');
+    // Step 3: Run SBP API update for remittances + inflation + monetary
+    console.log('\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
+    console.log('💸 Step 3: Updating remittances + inflation + monetary via SBP API...');
+    console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
+    const apiOk = runScript(resolve(__dirname, 'update-data.mjs'), 'update-data.mjs (SBP API)');
 
-  // Step 3b: Refresh FBR tax collection from official FBR month-wise PDFs
-  console.log('\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
-  console.log('🧾 Step 3b: Updating FBR tax collection from official FBR PDFs...');
-  console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
-  const fbrOk = runScript(resolve(__dirname, 'update-fbr.mjs'), 'update-fbr.mjs');
+    // Step 3b: Refresh FBR tax collection from official FBR month-wise PDFs
+    console.log('\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
+    console.log('🧾 Step 3b: Updating FBR tax collection from official FBR PDFs...');
+    console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
+    const fbrOk = runScript(resolve(__dirname, 'update-fbr.mjs'), 'update-fbr.mjs');
 
-  // Step 3c: Refresh official World Bank peer comparison data
-  console.log('\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
-  console.log('🌐 Step 3c: Updating peer-country comparison from World Bank API...');
-  console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
-  const peersOk = runScript(resolve(__dirname, 'update-peer-comparison.mjs'), 'update-peer-comparison.mjs');
+    // Step 3c: Refresh official World Bank peer comparison data
+    console.log('\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
+    console.log('🌐 Step 3c: Updating peer-country comparison from World Bank API...');
+    console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
+    const peersOk = runScript(resolve(__dirname, 'update-peer-comparison.mjs'), 'update-peer-comparison.mjs');
 
-  console.log('\nApplying the official-only publication policy...');
-  const policyOk = runScript(resolve(__dirname, 'enforce-publication-policy.mjs'), 'Official-only publication policy', ['--refresh-official-stock']);
+    console.log('\nApplying the official-only publication policy...');
+    const policyOk = runScript(resolve(__dirname, 'enforce-publication-policy.mjs'), 'Official-only publication policy', ['--refresh-official-stock']);
 
-  // Step 4: Regenerate KPI summary from all now-fresh data files
-  console.log('\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
-  console.log('📊 Step 4: Regenerating KPI summary from all data files...');
-  console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
-  const kpiOk = runScript(resolve(__dirname, 'parse-sbp-excel.mjs'), 'KPI regeneration', ['--kpi-only']);
+    // Step 4: Regenerate KPI summary from all now-fresh data files
+    console.log('\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
+    console.log('📊 Step 4: Regenerating KPI summary from all data files...');
+    console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
+    const kpiOk = runScript(resolve(__dirname, 'parse-sbp-excel.mjs'), 'KPI regeneration', ['--kpi-only']);
+    return { parseOk, apiOk, fbrOk, peersOk, policyOk, kpiOk };
+  }, resolve(__dirname, '..', 'public', 'data'));
 
   // Step 4b: Generate auditable source/freshness metadata
   console.log('\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');

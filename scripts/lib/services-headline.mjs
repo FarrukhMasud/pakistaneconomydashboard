@@ -85,6 +85,18 @@ export function parseServicesHeadline(items, { receipt = null } = {}) {
   if (currentFytd.period !== priorFytd.period || currentWindow.end !== latest.month) {
     throw new Error('Services headline cumulative coverage does not match latest/comparable period');
   }
+  const monthlySeries = monthly.map(column => {
+    const total = totalColumns.find(other => other.locator.fiscalYearHeader.x === column.locator.fiscalYearHeader.x);
+    if (!total || total.month !== column.month) throw new Error(`Services headline is missing the services total for ${column.month}`);
+    const evidenceFor = source => receipt
+      ? sourceEvidence(receipt, source.locator, { rawValue: source.locator.rawValue, sourceUnit: 'US$ million', unit: 'US$ million', scale: 1 })
+      : { locator: source.locator };
+    return {
+      month: column.month, totalCredit: total.value, itCredit: column.value,
+      status: column.status, statuses: { totalCredit: total.status, itCredit: column.status },
+      evidence: { totalCredit: evidenceFor(total), itCredit: evidenceFor(column) },
+    };
+  });
   const locatorColumns = { latest, prev: previous, yearAgo, fytd: currentFytd, fytdPrior: priorFytd, totalServicesLatest: totalLatest };
   const evidence = Object.fromEntries(Object.entries(locatorColumns).filter(([, column]) => column).map(([field, column]) => [
     field, receipt ? sourceEvidence(receipt, column.locator, { rawValue: column.locator.rawValue, sourceUnit: 'US$ million', unit: 'US$ million', scale: 1 }) : { locator: column.locator },
@@ -110,6 +122,6 @@ export function parseServicesHeadline(items, { receipt = null } = {}) {
     period: currentWindow, priorPeriod: priorWindow, unit: 'US$ million',
     status: latest.status, statuses: Object.fromEntries(Object.entries(locatorColumns).map(([field, column]) => [field, column?.status ?? 'not-stated'])),
     sourceStatuses: Object.fromEntries(Object.entries(locatorColumns).map(([field, column]) => [field, column?.sourceStatus ?? null])),
-    evidence, reconciliation,
+    evidence, reconciliation, monthlySeries,
   };
 }

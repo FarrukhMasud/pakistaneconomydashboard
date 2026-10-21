@@ -29,3 +29,31 @@ test('same-issuer homepage resolution is distinct from changing an official sour
   assert.equal(evaluateUpdatePreview({ ...preview, sourceChanges: [{ ...change, to: 'https://www.sbp.org.pk/monthly.pdf' }] }).approved, false);
   assert.equal(evaluateUpdatePreview({ ...preview, sourceChanges: [{ ...change, from: 'https://www.fbr.gov.pk/old.pdf' }] }).approved, false);
 });
+
+test('expanding fiscal windows are not material anomalies, but same-period and monthly movements remain gated', () => {
+  const movement = {
+    id: 'fdi', percent: 47, previousUnit: '$B', unit: '$B',
+    previousPeriod: 'Jul-Aug FY2027 (P)', period: 'Jul-Sep FY2027 (P)',
+  };
+  const check = change => evaluateUpdatePreview({ ...preview, majorMovements: [{ ...movement, ...change }] }).approved;
+  assert.equal(check({}), true);
+  assert.equal(check({ previousPeriod: 'Jul FY2027 (P)' }), true);
+  assert.equal(check({ previousPeriod: 'Jul-Sep FY2027 (P)' }), false);
+  assert.equal(check({ previousPeriod: '2026-08', period: '2026-09' }), false);
+  assert.equal(check({ previousPeriod: 'Jul-Sep FY2026 (P)' }), false);
+  assert.equal(check({ previousPeriod: 'Jul-Oct FY2027 (P)' }), false);
+  assert.equal(check({ previousUnit: '$M' }), false);
+});
+
+test('genuine material revisions still require two independent reviewers', () => {
+  const current = { ...preview, newRevisions: [{
+    dataset: 'fdi', path: 'monthly[date=2026-04].net_fdi', kind: 'historical-revision', changePct: 105.6,
+  }] };
+  assert.equal(evaluateUpdatePreview(current).approved, false);
+  const approval = {
+    previewHash: previewHash(current), approvedAt: '2026-10-19T21:30:00Z',
+    reason: 'Verified this same-period restatement against both archived official releases',
+    reviewers: ['first', 'second'],
+  };
+  assert.equal(evaluateUpdatePreview(current, [approval]).approved, true);
+});

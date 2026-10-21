@@ -1,5 +1,17 @@
 import { sha256 } from './source-evidence.mjs';
 import { officialDomain } from './source-evidence.mjs';
+import { fiscalWindow } from './ingestion-validation.mjs';
+import { parseFiscalYear } from './sheet-utils.mjs';
+
+export function isExpandingFiscalWindow(before, after) {
+  const parse = period => {
+    const match = String(period || '').match(/^(Jul(?:y)?)(?:[-\u2013]([A-Za-z]+))?[,\s]+(FY\d{2,4})(?:\s+\([PRF]\))?$/i);
+    return match ? fiscalWindow(`${match[1]}-${match[2] || match[1]}`, parseFiscalYear(match[3])) : null;
+  };
+  const previous = parse(before);
+  const current = parse(after);
+  return Boolean(previous && current && previous.start === current.start && previous.end < current.end);
+}
 
 export function isOfficialDocumentResolution(change) {
   if (!change.from || !change.to || !officialDomain(change.from)
@@ -23,6 +35,7 @@ export function evaluateUpdatePreview(preview, approvals = []) {
     if (!isOfficialDocumentResolution(change)) problems.push(`${change.dataset}: source changed`);
   }
   for (const movement of preview.majorMovements || []) {
+    if (movement.unit === movement.previousUnit && isExpandingFiscalWindow(movement.previousPeriod, movement.period)) continue;
     if (movement.percent != null && Math.abs(movement.percent) > 25) problems.push(`${movement.id}: material movement ${movement.percent}%`);
   }
   for (const revision of preview.newRevisions || []) {

@@ -150,7 +150,9 @@ async function main() {
         from: before.value,
         to: indicator.value,
         unit: indicator.unit,
+        previousUnit: before.unit,
         period: indicator.period,
+        previousPeriod: before.period,
         percent: percent === null ? null : Math.round(percent * 10) / 10,
       };
     })

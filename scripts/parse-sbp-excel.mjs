@@ -38,6 +38,7 @@ import {
 } from './lib/sheet-utils.mjs';
 import { recordProvenance, flushProvenance, retainPublishedProvenance } from './lib/provenance-store.mjs';
 import { writeDataFile } from './lib/data-writer.mjs';
+import { withDataTransaction } from './lib/data-transaction.mjs';
 import { collectSourceReceipts } from './lib/source-evidence.mjs';
 import {
   resolveFdiCountryColumns,
@@ -1750,13 +1751,20 @@ async function updateServices({ loadWorkbook = readExcel, readData = readJson, w
   return servicesData;
 }
 
-async function updateServicesHeadline() {
-  console.log('\n💻 Parsing Services Headline (ExportsImports-Goods.pdf)...');
-
+async function loadServicesHeadline() {
   const { receipt } = await sourceReceipt('ExportsImports-Goods.pdf');
   const pdfItems = await parsePdfTextItems(resolve(RAW_DIR, 'ExportsImports-Goods.pdf'));
-  const headline = parseServicesHeadline(pdfItems, { receipt });
-  const existing = await readJson('services.json');
+  return parseServicesHeadline(pdfItems, { receipt });
+}
+
+async function updateServicesHeadline({
+  loadHeadline = loadServicesHeadline, readData = readJson, writeData = writeJson,
+  reconcile = reconcileBopObservations, cite = recordProvenance,
+} = {}) {
+  console.log('\n💻 Parsing Services Headline (ExportsImports-Goods.pdf)...');
+
+  const headline = await loadHeadline();
+  const existing = await readData('services.json');
   const detail = existing.itMonthly || {};
   const detailLatestMonth = detail.detailLatestMonth || detail.latestMonth || null;
   const detailYearAgoMonth = detail.detailYearAgoMonth || detail.yearAgoMonth || null;
@@ -1776,18 +1784,27 @@ async function updateServicesHeadline() {
   const seriesMap = new Map((existing.monthlySeries || [])
     .filter(row => row.evidence?.totalCredit && row.evidence?.itCredit)
     .map((row) => [row.month, row]));
-  const previousLatest = seriesMap.get(headline.latestMonth);
   const reconciliation = [...headline.reconciliation];
-  if (previousLatest?.evidence?.itCredit) {
-    reconciliation.push(compareEquivalent('Headline IT vs independent EBOPS same month', {
-      start: headline.latestMonth, end: headline.latestMonth, basis: 'BOP-IT-credit', unit: headline.unit, value: headline.latest, evidence: headline.evidence.latest,
-    }, {
-      start: previousLatest.month, end: previousLatest.month, basis: 'BOP-IT-credit', unit: headline.unit, value: previousLatest.itCredit, evidence: previousLatest.evidence.itCredit,
-    }));
+  for (const observation of headline.monthlySeries) {
+    const previous = seriesMap.get(observation.month);
+    if (previous?.evidence?.itCredit?.sourceKey === 'dt.xls') {
+      reconciliation.push(compareEquivalent('Headline IT vs independent EBOPS same month', {
+        start: observation.month, end: observation.month, basis: 'BOP-IT-credit', unit: headline.unit,
+        value: observation.itCredit, evidence: observation.evidence.itCredit,
+      }, {
+        start: previous.month, end: previous.month, basis: 'BOP-IT-credit', unit: headline.unit,
+        value: previous.itCredit, evidence: previous.evidence.itCredit,
+      }));
+    }
+    seriesMap.set(observation.month, {
+      ...previous, ...observation,
+      freelanceCredit: previous?.freelanceCredit ?? null,
+      statuses: { ...previous?.statuses, ...observation.statuses, freelanceCredit: previous?.statuses?.freelanceCredit ?? previous?.status ?? 'not-stated' },
+      evidence: { ...previous?.evidence, ...observation.evidence },
+    });
   }
-  reconciliation.push(...await reconcileBopObservations([{
-    date: headline.latestMonth, totalCredit: headline.totalServicesLatest, evidence: { totalCredit: headline.evidence.totalServicesLatest },
-  }], [['totalCredit', /^exports of services$/i, 'BOP-services-credit']]));
+  reconciliation.push(...await reconcile(headline.monthlySeries.map(row => ({ ...row, date: row.month })),
+    [['totalCredit', /^exports of services$/i, 'BOP-services-credit']]));
   if (detail.fytdLabel && existing.comparison?.current) {
     reconciliation.push(compareEquivalent('Headline IT cumulative vs independent EBOPS', {
       ...headline.period, basis: 'BOP-IT-credit', unit: headline.unit, value: headline.fytd, evidence: headline.evidence.fytd,
@@ -1796,17 +1813,6 @@ async function updateServicesHeadline() {
       value: existing.comparison.current.itCredit, evidence: existing.comparison.current.evidence?.itCredit,
     }));
   }
-  seriesMap.set(headline.latestMonth, {
-    ...previousLatest,
-    month: headline.latestMonth,
-    totalCredit: headline.totalServicesLatest,
-    itCredit: headline.latest,
-    freelanceCredit: seriesMap.get(headline.latestMonth)?.freelanceCredit ?? null,
-    status: headline.status,
-    statuses: { ...previousLatest?.statuses, totalCredit: headline.statuses.totalServicesLatest, itCredit: headline.statuses.latest, freelanceCredit: previousLatest?.status ?? 'not-stated' },
-    evidence: { ...previousLatest?.evidence, totalCredit: headline.evidence.totalServicesLatest, itCredit: headline.evidence.latest },
-  });
-
   const recentMonths = [...seriesMap.values()]
     .sort((a, b) => a.month.localeCompare(b.month))
     .slice(-4)
@@ -1847,8 +1853,8 @@ async function updateServicesHeadline() {
     lastUpdated: new Date().toISOString().slice(0, 10),
   };
 
-  await writeJson('services.json', updated);
-  await recordProvenance('services.itTelecom.headline', {
+  await writeData('services.json', updated);
+  await cite('services.itTelecom.headline', {
     label: 'Telecommunications, computer and information services exports (credit), latest month',
     value: headline.latest,
     unit: 'US$ million',
@@ -2879,7 +2885,7 @@ async function main() {
 
 // ─── Entry Point ───
 
-export const __test__ = { getSheet, cellNumber, cellEvidence, bopSourceBlocks, reconcileBopRows, servicesSourceColumns, updateTrade, updateFdi, updateServices, updateGdpFiscal, generateKpiFromData, registerWorkbook: (wb, receipt) => workbookEvidence.set(wb, receipt) };
+export const __test__ = { getSheet, cellNumber, cellEvidence, bopSourceBlocks, reconcileBopRows, servicesSourceColumns, updateTrade, updateFdi, updateServices, updateServicesHeadline, updateGdpFiscal, generateKpiFromData, registerWorkbook: (wb, receipt) => workbookEvidence.set(wb, receipt) };
 
 const args = process.argv.slice(2);
 const isEntryPoint = process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url);
@@ -2894,7 +2900,7 @@ if (isEntryPoint && args.includes('--kpi-only')) {
     process.exit(1);
   });
 } else if (isEntryPoint) {
-  main().catch(err => {
+  withDataTransaction(main, DATA_DIR).catch(err => {
     console.error('\n❌ Fatal error:', err.message);
     console.error(err.stack);
     process.exit(1);

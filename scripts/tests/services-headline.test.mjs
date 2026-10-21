@@ -52,6 +52,10 @@ test('services headline resolves the latest IT month and full-year totals', () =
   assert.deepEqual(Object.fromEntries(Object.keys(expected).map(key => [key, parsed[key]])), expected);
   assert.equal(parsed.status, 'not-stated');
   assert.equal(parsed.evidence.fytd.locator.rawValue, '4,600');
+  assert.deepEqual(parsed.monthlySeries.map(row => [row.month, row.totalCredit, row.itCredit]), [
+    ['2026-05', 838, 373], ['2026-06', 956, 416],
+  ]);
+  assert.equal(parsed.monthlySeries[0].evidence.totalCredit.locator.rawValue, '838');
 });
 
 test('services headline follows the FYTD columns after the July rollover', () => {

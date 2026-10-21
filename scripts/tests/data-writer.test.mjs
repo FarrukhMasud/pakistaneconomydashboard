@@ -117,3 +117,44 @@ test('a newer weekly sample in the same monthly bucket is not an issuer restatem
     { data: [{ date: '2026-09', observationDate: '2026-09-25', value: 101 }] },
   ), []);
 });
+
+test('diagnostics and nested source locators never become economic revisions', () => {
+  assert.deepEqual(collectRevisions({
+    reconciliation: [{ total: 10, tolerance: 1, rightEvidence: { rawValue: 10 } }],
+    monthlyReconciliation: [{ total: 10 }],
+    monthly: [{ date: '2026-04', value: 10 }],
+  }, {
+    reconciliation: [{ total: 100, tolerance: 2, rightEvidence: { rawValue: 100 } }],
+    monthlyReconciliation: [{ total: 100 }],
+    monthly: [{ date: '2026-04', value: 20 }],
+  }), [{ path: 'monthly[date=2026-04].value', from: 10, to: 20 }]);
+});
+
+test('FDI sector and country comparisons inherit their own reporting windows, not the headline window', () => {
+  const before = {
+    sectorPeriod: 'Jul-Aug FY27', countryPeriod: 'Jul-Aug FY27',
+    by_sector: [{ sector: 'Power', amount: 10 }],
+    by_country: [{ country: 'China', amount: 10 }],
+    monthly: [{ date: '2026-04', net_fdi: 10 }],
+  };
+  const after = {
+    ...before, sectorPeriod: 'Jul-Sep FY27',
+    by_sector: [{ sector: 'Power', amount: 30 }],
+    by_country: [{ country: 'China', amount: 20 }],
+    monthly: [{ date: '2026-04', net_fdi: 20 }],
+  };
+  assert.deepEqual(collectRevisions(before, after), [
+    { path: 'by_country[country=China].amount', from: 10, to: 20 },
+    { path: 'monthly[date=2026-04].net_fdi', from: 10, to: 20 },
+  ]);
+  assert.deepEqual(collectRevisions(before, {
+    ...before, by_sector: [{ sector: 'Power', amount: 20 }],
+  }), [{ path: 'by_sector[sector=Power].amount', from: 10, to: 20 }]);
+});
+
+test('same month window in a new fiscal year is not a restatement of the previous year', () => {
+  assert.deepEqual(collectRevisions(
+    { fytdComparison: { period: 'Jul-Aug', current: { label: 'FY2026', net_fdi: 10 } } },
+    { fytdComparison: { period: 'Jul-Aug', current: { label: 'FY2027', net_fdi: 30 } } },
+  ), []);
+});

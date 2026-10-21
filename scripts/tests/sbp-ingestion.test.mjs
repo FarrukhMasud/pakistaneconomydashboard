@@ -279,6 +279,46 @@ test('EBOPS rejects inconsistent prior computer components before publication', 
   assert.equal(wrote, false);
 });
 
+test('headline refresh replaces prior-vintage monthly values before BOP reconciliation, retaining independent detail', async () => {
+  const evidence = sourceKey => ({ sourceKey, artifactId: sourceKey });
+  const observations = [
+    { month: '2026-08', totalCredit: 849, itCredit: 394, status: 'revised',
+      evidence: { totalCredit: evidence('ExportsImports-Goods.pdf'), itCredit: evidence('ExportsImports-Goods.pdf') } },
+    { month: '2026-09', totalCredit: 931, itCredit: 435, status: 'provisional',
+      evidence: { totalCredit: evidence('ExportsImports-Goods.pdf'), itCredit: evidence('ExportsImports-Goods.pdf') } },
+  ];
+  const detail = { month: '2026-05', totalCredit: 838.28, itCredit: 373,
+    evidence: { totalCredit: evidence('dt.xls'), itCredit: evidence('dt.xls') } };
+  const oldAugust = { ...observations[0], totalCredit: 872, itCredit: 390, freelanceCredit: null };
+  const headline = { latestMonth: '2026-09', latest: 435, monthlySeries: observations, reconciliation: [], evidence: { latest: evidence('ExportsImports-Goods.pdf') } };
+  let output;
+  await __test__.updateServicesHeadline({
+    loadHeadline: async () => headline,
+    readData: async () => ({ monthlySeries: [detail, oldAugust], itMonthly: { latestMonth: '2026-05', components: [{ key: 'itTotal' }] } }),
+    writeData: async (_, data) => { output = data; },
+    reconcile: async rows => {
+      assert.deepEqual(rows.map(row => [row.date, row.totalCredit]), [['2026-08', 849], ['2026-09', 931]]);
+      return [];
+    },
+    cite: async () => {},
+  });
+  assert.equal(output.monthlySeries[0], detail);
+  assert.equal(output.monthlySeries[1].totalCredit, 849);
+  assert.equal(output.monthlySeries[1].status, 'revised');
+  assert.equal(output.itMonthly.detailLatestMonth, '2026-05');
+  let wrote = false;
+  await assert.rejects(__test__.updateServicesHeadline({
+    loadHeadline: async () => headline,
+    readData: async () => ({
+      monthlySeries: [{ ...oldAugust, evidence: { totalCredit: evidence('dt.xls'), itCredit: evidence('dt.xls') } }],
+      itMonthly: { components: [{ key: 'itTotal' }] },
+    }),
+    writeData: async () => { wrote = true; },
+    cite: async () => {},
+  }), /reconciliation failed/);
+  assert.equal(wrote, false);
+});
+
 test('GDP growth uses its printed percent unit, preserves zero and historical evidence, and rejects invalid periods or cells', async () => {
   const previous = { year: 'FY2017', gdpGrowth: 4, evidence: { gdpGrowth: { artifactId: 'older' } } };
   const validRows = [

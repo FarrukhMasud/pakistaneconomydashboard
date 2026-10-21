@@ -38,6 +38,21 @@ const VOLATILE_KEYS = new Set([
 /** Keys used to identify a row inside an array of observations. */
 const ROW_KEYS = ['date', 'month', 'year', 'fyLabel', 'country', 'sector', 'name', 'key', 'id'];
 
+const INHERITED_PERIODS = {
+  by_sector: ['sectorPeriod', 'sectorPriorPeriod'],
+  by_country: ['countryPeriod', 'countryPriorPeriod'],
+  topExportCountries: ['exportCountryPeriod'],
+  topImportCountries: ['importCountryPeriod'],
+  itBreakdown: ['summary.period'],
+};
+
+function inheritedPeriodChanged(before, after, field) {
+  return (INHERITED_PERIODS[field] || []).some(path => {
+    const get = value => path.split('.').reduce((item, key) => item?.[key], value);
+    return get(before) != null && get(after) != null && get(before) !== get(after);
+  });
+}
+
 function rowKeyOf(item) {
   if (!item || typeof item !== 'object' || Array.isArray(item)) return null;
   if (item.countryCode) return `countryCode=${item.countryCode}${item.year != null ? `,year=${item.year}` : ''}`;
@@ -90,10 +105,14 @@ export function collectRevisions(before, after, path = '', out = []) {
   }
 
   if (before && after && typeof before === 'object' && typeof after === 'object') {
-    if (['date', 'month', 'period', 'asOf', 'latestMonth', 'fytdLabel', 'observationDate'].some(key =>
+    if (['date', 'month', 'year', 'fy', 'fiscalYear', 'fyLabel', 'period', 'asOf', 'latestMonth', 'fytdLabel', 'observationDate'].some(key =>
       before[key] != null && after[key] != null && before[key] !== after[key])) return out;
+    if (/^FY\d{2,4}$/.test(before.label) && /^FY\d{2,4}$/.test(after.label) && before.label !== after.label) return out;
     for (const key of Object.keys(before)) {
       if (VOLATILE_KEYS.has(key)) continue;
+      // Diagnostics and source locators are audited, but are not economic observations.
+      if (/evidence$|reconciliation$/i.test(key)) continue;
+      if (inheritedPeriodChanged(before, after, key)) continue;
       if (!(key in after)) continue;
       collectRevisions(before[key], after[key], path ? `${path}.${key}` : key, out);
     }
