@@ -397,6 +397,24 @@ To repair an unpublished ledger after an extraction bug, explicitly run
 `node scripts/rebuild-unpublished-revisions.mjs`: it preserves every committed
 entry and reconstructs only the pending changes against `HEAD`.
 
+To publish independently verified datasets while another dataset has material
+historical revisions awaiting review, run
+`node scripts/prepare-partial-release.mjs <dataset-id>` against the complete
+blocked preview. This preserves the full proposed dataset and original preview
+in `.github/data-reviews/<dataset-id>.json`, outside the public dashboard/API,
+and replaces the canonical dataset with an explicit unavailable notice.
+Rebuild the unpublished revision ledger and regenerate KPIs, editorial notes,
+freshness, preview, RSS, quality, API and release manifest before publishing.
+Committed revision history is retained; the held revisions remain in the review
+snapshot, not the published-change ledger.
+
+The publication gate checks these holds on every build. Restoring a held dataset
+requires two real reviewers' approval of its preserved full preview and an exact
+match to the bound proposed observations and evidence. A later refresh cannot
+silently reintroduce the held figures as new observations. Keep the review
+snapshot until the approved dataset has been restored; do not delete it to
+bypass review.
+
 For manually curated observations, follow the evidence and approval contract in
 `scripts/lib/publication-policy.mjs`: archive the actual primary release, provide
 exact figure locators and transformations, and obtain two distinct reviewer

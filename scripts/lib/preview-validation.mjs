@@ -2,6 +2,13 @@ import { sha256 } from './source-evidence.mjs';
 import { officialDomain } from './source-evidence.mjs';
 import { fiscalWindow } from './ingestion-validation.mjs';
 import { parseFiscalYear } from './sheet-utils.mjs';
+import { stripVolatile } from './data-writer.mjs';
+
+export function datasetPreviewHash(data) {
+  return sha256(JSON.stringify({
+    data: stripVolatile(data), evidence: data.evidence || data.sourceEvidence || null,
+  }));
+}
 
 export function isExpandingFiscalWindow(before, after) {
   const parse = period => {

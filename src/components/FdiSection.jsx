@@ -14,10 +14,10 @@ import { fiscalYearEndDate } from '../utils/chartTimeRange';
 
 export default function FdiSection() {
   const { t, tx } = useI18n();
-  const { data, loading, error, retry } = useData('fdi.json');
+  const { data, loading, error, retry, unavailable } = useData('fdi.json');
 
   if (loading) return <LoadingCard label="Loading FDI data…" />;
-  if (error || !data) return <ErrorCard error={error} onRetry={retry} label="Could not load FDI data" />;
+  if (error || !data) return <ErrorCard error={error} unavailable={unavailable} onRetry={retry} label="Could not load FDI data" />;
 
   const { annual = [], by_sector = [], by_country = [], fytdComparison, monthlyComparison: workbookMonthlyComparison, monthly = [], sectorPeriod, sectorPriorPeriod, lastUpdated: fdiLU } = data;
 

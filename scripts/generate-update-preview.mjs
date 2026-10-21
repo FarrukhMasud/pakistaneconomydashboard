@@ -5,8 +5,7 @@ import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 
 import { DATASETS, getDatasetFreshness } from './data-catalog.mjs';
-import { stripVolatile } from './lib/data-writer.mjs';
-import { sha256 } from './lib/source-evidence.mjs';
+import { datasetPreviewHash } from './lib/preview-validation.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -69,9 +68,7 @@ async function main() {
     const current = await readJson(dataset.file);
     const previous = headFile(dataset.file);
     const now = getDatasetFreshness(dataset, current);
-    datasetContentHashes[dataset.id] = sha256(JSON.stringify({
-      data: stripVolatile(current), evidence: current.evidence || current.sourceEvidence || null,
-    }));
+    datasetContentHashes[dataset.id] = datasetPreviewHash(current);
     if (current.publication?.status === 'withheld' || current.publication?.status === 'partial') {
       publicationChanges.push({
         dataset: dataset.id, status: current.publication.status,
