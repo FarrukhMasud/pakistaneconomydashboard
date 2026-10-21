@@ -10,39 +10,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 20.096,
+            "x": 15.488,
+            "y": 18.633,
             "dateLabel": "Jun 25 ",
             "columnLabel": "SBP"
           },
           "rawValue": "14,505.8"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 20.096,
+            "x": 22.809,
+            "y": 18.633,
             "dateLabel": "Jun 25 ",
             "columnLabel": "BANKS"
           },
           "rawValue": "4,763.4"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 20.096,
+            "x": 28.151,
+            "y": 18.633,
             "dateLabel": "Jun 25 ",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -60,39 +60,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 21.311,
+            "x": 15.488,
+            "y": 19.751,
             "dateLabel": "Jul 25 ",
             "columnLabel": "SBP"
           },
           "rawValue": "14,324.1"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 21.311,
+            "x": 22.809,
+            "y": 19.751,
             "dateLabel": "Jul 25 ",
             "columnLabel": "BANKS"
           },
           "rawValue": "4,652.0"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 21.311,
+            "x": 28.151,
+            "y": 19.751,
             "dateLabel": "Jul 25 ",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -110,39 +110,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 22.353,
+            "x": 15.488,
+            "y": 20.711,
             "dateLabel": "Aug 25",
             "columnLabel": "SBP"
           },
           "rawValue": "14,319.5"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 22.353,
+            "x": 22.809,
+            "y": 20.711,
             "dateLabel": "Aug 25",
             "columnLabel": "BANKS"
           },
           "rawValue": "4,757.6"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 22.353,
+            "x": 28.151,
+            "y": 20.711,
             "dateLabel": "Aug 25",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -160,39 +160,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 23.396,
+            "x": 15.488,
+            "y": 21.671,
             "dateLabel": "Sep 25",
             "columnLabel": "SBP"
           },
           "rawValue": "14,174.6"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 23.396,
+            "x": 22.809,
+            "y": 21.671,
             "dateLabel": "Sep 25",
             "columnLabel": "BANKS"
           },
           "rawValue": "4,729.7"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 23.396,
+            "x": 28.151,
+            "y": 21.671,
             "dateLabel": "Sep 25",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -210,39 +210,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 24.573,
+            "x": 15.488,
+            "y": 22.751,
             "dateLabel": "Oct 25 ",
             "columnLabel": "SBP"
           },
           "rawValue": "14,502.9"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 24.573,
+            "x": 22.809,
+            "y": 22.751,
             "dateLabel": "Oct 25 ",
             "columnLabel": "BANKS"
           },
           "rawValue": "4,671.1"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 24.573,
+            "x": 28.151,
+            "y": 22.751,
             "dateLabel": "Oct 25 ",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -260,39 +260,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 25.721,
+            "x": 15.488,
+            "y": 23.868,
             "dateLabel": "Nov 25 ",
             "columnLabel": "SBP"
           },
           "rawValue": "14,588.8"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 25.721,
+            "x": 22.809,
+            "y": 23.868,
             "dateLabel": "Nov 25 ",
             "columnLabel": "BANKS"
           },
           "rawValue": "4,546.8"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 25.721,
+            "x": 28.151,
+            "y": 23.868,
             "dateLabel": "Nov 25 ",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -310,39 +310,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 26.869,
+            "x": 15.488,
+            "y": 24.986,
             "dateLabel": "Dec 25 ",
             "columnLabel": "SBP"
           },
           "rawValue": "16,053.5"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 26.869,
+            "x": 22.809,
+            "y": 24.986,
             "dateLabel": "Dec 25 ",
             "columnLabel": "BANKS"
           },
           "rawValue": "4,784.8"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 26.869,
+            "x": 28.151,
+            "y": 24.986,
             "dateLabel": "Dec 25 ",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -360,39 +360,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 28.017,
+            "x": 15.488,
+            "y": 26.103,
             "dateLabel": "Jan 26 ",
             "columnLabel": "SBP"
           },
           "rawValue": "16,157.2"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 28.017,
+            "x": 22.809,
+            "y": 26.103,
             "dateLabel": "Jan 26 ",
             "columnLabel": "BANKS"
           },
           "rawValue": "4,814.6"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 28.017,
+            "x": 28.151,
+            "y": 26.103,
             "dateLabel": "Jan 26 ",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -410,39 +410,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 29.164,
+            "x": 15.488,
+            "y": 27.221,
             "dateLabel": "Feb 26 ",
             "columnLabel": "SBP"
           },
           "rawValue": "16,298.7"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 29.164,
+            "x": 22.809,
+            "y": 27.221,
             "dateLabel": "Feb 26 ",
             "columnLabel": "BANKS"
           },
           "rawValue": "4,761.5"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 29.164,
+            "x": 28.151,
+            "y": 27.221,
             "dateLabel": "Feb 26 ",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -460,39 +460,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 30.162,
+            "x": 15.488,
+            "y": 28.181,
             "dateLabel": "Mar 26",
             "columnLabel": "SBP"
           },
           "rawValue": "16,381.9"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 30.162,
+            "x": 22.809,
+            "y": 28.181,
             "dateLabel": "Mar 26",
             "columnLabel": "BANKS"
           },
           "rawValue": "4,950.0"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 30.162,
+            "x": 28.151,
+            "y": 28.181,
             "dateLabel": "Mar 26",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -510,39 +510,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 31.308999999999997,
+            "x": 15.488,
+            "y": 29.299,
             "dateLabel": "Apr 26 ",
             "columnLabel": "SBP"
           },
           "rawValue": "15,850.7"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 31.308999999999997,
+            "x": 22.809,
+            "y": 29.299,
             "dateLabel": "Apr 26 ",
             "columnLabel": "BANKS"
           },
           "rawValue": "4,952.9"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 31.308999999999997,
+            "x": 28.151,
+            "y": 29.299,
             "dateLabel": "Apr 26 ",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -560,39 +560,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 32.457,
+            "x": 15.488,
+            "y": 30.417,
             "dateLabel": "May 26 ",
             "columnLabel": "SBP"
           },
           "rawValue": "17,189.3"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 32.457,
+            "x": 22.809,
+            "y": 30.417,
             "dateLabel": "May 26 ",
             "columnLabel": "BANKS"
           },
           "rawValue": "4,920.2"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 32.457,
+            "x": 28.151,
+            "y": 30.417,
             "dateLabel": "May 26 ",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -610,39 +610,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 33.604,
+            "x": 15.488,
+            "y": 31.534,
             "dateLabel": "Jun 26 ",
             "columnLabel": "SBP"
           },
           "rawValue": "18,376.2"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 33.604,
+            "x": 22.809,
+            "y": 31.534,
             "dateLabel": "Jun 26 ",
             "columnLabel": "BANKS"
           },
           "rawValue": "4,829.4"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 33.604,
+            "x": 28.151,
+            "y": 31.534,
             "dateLabel": "Jun 26 ",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -660,39 +660,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 34.752,
+            "x": 15.488,
+            "y": 32.652,
             "dateLabel": "Jul 26 ",
             "columnLabel": "SBP"
           },
           "rawValue": "17,043.1"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 34.752,
+            "x": 22.809,
+            "y": 32.652,
             "dateLabel": "Jul 26 ",
             "columnLabel": "BANKS"
           },
           "rawValue": "4,848.5"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 34.752,
+            "x": 28.151,
+            "y": 32.652,
             "dateLabel": "Jul 26 ",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -710,39 +710,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.293,
-            "y": 35.877,
+            "x": 15.511,
+            "y": 33.754,
             "dateLabel": "Aug 26 ",
             "columnLabel": "SBP"
           },
           "rawValue": "17,152.8"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 35.877,
+            "x": 22.809,
+            "y": 33.754,
             "dateLabel": "Aug 26 ",
             "columnLabel": "BANKS"
           },
           "rawValue": "4,879.1"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 35.877,
+            "x": 28.151,
+            "y": 33.754,
             "dateLabel": "Aug 26 ",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -760,39 +760,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 40.011,
+            "x": 15.488,
+            "y": 37.729,
             "dateLabel": "4-Sep-26",
             "columnLabel": "SBP"
           },
           "rawValue": "18,328.2"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 40.011,
+            "x": 22.809,
+            "y": 37.729,
             "dateLabel": "4-Sep-26",
             "columnLabel": "BANKS"
           },
           "rawValue": "5,387.6"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 40.011,
+            "x": 28.151,
+            "y": 37.729,
             "dateLabel": "4-Sep-26",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -810,39 +810,39 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 41.009,
+            "x": 15.488,
+            "y": 38.689,
             "dateLabel": "11-Sep-26",
             "columnLabel": "SBP"
           },
           "rawValue": "21,389.0"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 41.009,
+            "x": 22.809,
+            "y": 38.689,
             "dateLabel": "11-Sep-26",
             "columnLabel": "BANKS"
           },
           "rawValue": "5,402.2"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 41.009,
+            "x": 28.151,
+            "y": 38.689,
             "dateLabel": "11-Sep-26",
             "columnLabel": "TOTAL LIQUID     "
           },
@@ -860,64 +860,214 @@
       "status": "not-stated",
       "evidence": {
         "sbp": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 15.263,
-            "y": 41.999,
+            "x": 15.488,
+            "y": 39.604,
             "dateLabel": "18-Sep-26",
             "columnLabel": "SBP"
           },
           "rawValue": "21,400.3"
         },
         "banks": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 23.229,
-            "y": 41.999,
+            "x": 22.809,
+            "y": 39.604,
             "dateLabel": "18-Sep-26",
             "columnLabel": "BANKS"
           },
           "rawValue": "5,410.3"
         },
         "total": {
-          "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
           "sourceKey": "forex.pdf",
-          "retrievedAt": "2026-09-30T21:58:01.348Z",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
           "locator": {
             "page": 1,
-            "x": 29.051,
-            "y": 41.999,
+            "x": 28.151,
+            "y": 39.604,
             "dateLabel": "18-Sep-26",
             "columnLabel": "TOTAL LIQUID     "
           },
           "rawValue": "26,810.6"
         }
       }
+    },
+    {
+      "date": "2026-09-25",
+      "frequency": "weekly",
+      "sbp": 21439.2,
+      "banks": 5331.7,
+      "total": 26770.9,
+      "unit": "US$ million",
+      "status": "not-stated",
+      "evidence": {
+        "sbp": {
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
+          "sourceKey": "forex.pdf",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
+          "locator": {
+            "page": 1,
+            "x": 15.488,
+            "y": 40.521,
+            "dateLabel": "25-Sep-26",
+            "columnLabel": "SBP"
+          },
+          "rawValue": "21,439.2"
+        },
+        "banks": {
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
+          "sourceKey": "forex.pdf",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
+          "locator": {
+            "page": 1,
+            "x": 22.809,
+            "y": 40.521,
+            "dateLabel": "25-Sep-26",
+            "columnLabel": "BANKS"
+          },
+          "rawValue": "5,331.7"
+        },
+        "total": {
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
+          "sourceKey": "forex.pdf",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
+          "locator": {
+            "page": 1,
+            "x": 28.151,
+            "y": 40.521,
+            "dateLabel": "25-Sep-26",
+            "columnLabel": "TOTAL LIQUID     "
+          },
+          "rawValue": "26,770.9"
+        }
+      }
+    },
+    {
+      "date": "2026-10-02",
+      "frequency": "weekly",
+      "sbp": 21453.7,
+      "banks": 5343.7,
+      "total": 26797.4,
+      "unit": "US$ million",
+      "status": "not-stated",
+      "evidence": {
+        "sbp": {
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
+          "sourceKey": "forex.pdf",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
+          "locator": {
+            "page": 1,
+            "x": 15.488,
+            "y": 41.436,
+            "dateLabel": "2-Oct-26",
+            "columnLabel": "SBP"
+          },
+          "rawValue": "21,453.7"
+        },
+        "banks": {
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
+          "sourceKey": "forex.pdf",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
+          "locator": {
+            "page": 1,
+            "x": 22.809,
+            "y": 41.436,
+            "dateLabel": "2-Oct-26",
+            "columnLabel": "BANKS"
+          },
+          "rawValue": "5,343.7"
+        },
+        "total": {
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
+          "sourceKey": "forex.pdf",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
+          "locator": {
+            "page": 1,
+            "x": 28.151,
+            "y": 41.436,
+            "dateLabel": "2-Oct-26",
+            "columnLabel": "TOTAL LIQUID     "
+          },
+          "rawValue": "26,797.4"
+        }
+      }
+    },
+    {
+      "date": "2026-10-09",
+      "frequency": "weekly",
+      "sbp": 21469.5,
+      "banks": 5393.8,
+      "total": 26863.3,
+      "unit": "US$ million",
+      "status": "not-stated",
+      "evidence": {
+        "sbp": {
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
+          "sourceKey": "forex.pdf",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
+          "locator": {
+            "page": 1,
+            "x": 15.488,
+            "y": 42.351,
+            "dateLabel": "9-Oct-26",
+            "columnLabel": "SBP"
+          },
+          "rawValue": "21,469.5"
+        },
+        "banks": {
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
+          "sourceKey": "forex.pdf",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
+          "locator": {
+            "page": 1,
+            "x": 22.809,
+            "y": 42.351,
+            "dateLabel": "9-Oct-26",
+            "columnLabel": "BANKS"
+          },
+          "rawValue": "5,393.8"
+        },
+        "total": {
+          "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
+          "sourceKey": "forex.pdf",
+          "retrievedAt": "2026-10-19T21:19:44.883Z",
+          "locator": {
+            "page": 1,
+            "x": 28.151,
+            "y": 42.351,
+            "dateLabel": "9-Oct-26",
+            "columnLabel": "TOTAL LIQUID     "
+          },
+          "rawValue": "26,863.3"
+        }
+      }
     }
   ],
   "dataSource": "SBP",
-  "lastUpdated": "2026-09-30",
-  "dataCoverage": "2025-06 – 2026-09-18",
-  "lastChecked": "2026-09-30",
+  "lastUpdated": "2026-10-19",
+  "dataCoverage": "2025-06 – 2026-10-09",
+  "lastChecked": "2026-10-21",
   "sourceEvidence": {
-    "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b": {
-      "artifactId": "forex.pdf:8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868:6db20661cb1b",
-      "sha256": "8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868",
+    "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f": {
+      "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
+      "sha256": "4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc",
       "sourceKey": "forex.pdf",
       "sourceUrl": "https://www.sbp.org.pk/assets/document/forex.pdf",
       "responseUrl": "https://www.sbp.org.pk/assets/document/forex.pdf",
-      "path": "/source-evidence/8c952dde6a666f211ffa3538b59c9f6c8b621e540809869aaeee8e492ffa5868.pdf",
-      "bytes": 142091,
+      "path": "/source-evidence/4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc.pdf",
+      "bytes": 144119,
       "contentType": "application/pdf",
-      "retrievedAt": "2026-09-30T21:58:01.348Z",
-      "parserVersion": "parse-sbp-excel.mjs:sha256:a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a:environment:970297a05ab363c9d54397a83d34cfc9609578a50d28174947479f7795ff3125",
-      "parserPath": "/source-evidence/parser-a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a.txt",
+      "retrievedAt": "2026-10-19T21:19:44.883Z",
+      "parserVersion": "parse-sbp-excel.mjs:sha256:9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61:environment:59d732beee76c28b422afd1ff348106b1d505a74a74ce65bc0e9cecda13b7bba",
+      "parserPath": "/source-evidence/parser-9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61.txt",
       "parserDependencies": [
         {
           "file": "package-lock.json",
@@ -940,9 +1090,14 @@
           "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
         },
         {
+          "file": "scripts/lib/data-transaction.mjs",
+          "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+          "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+        },
+        {
           "file": "scripts/lib/data-writer.mjs",
-          "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-          "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
         },
         {
           "file": "scripts/lib/ingestion-validation.mjs",
@@ -976,8 +1131,8 @@
         },
         {
           "file": "scripts/lib/services-headline.mjs",
-          "sha256": "cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5",
-          "sourcePath": "/source-evidence/parser-cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5.txt"
+          "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+          "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
         },
         {
           "file": "scripts/lib/sheet-utils.mjs",

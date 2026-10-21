@@ -16,8 +16,8 @@
   "freshnessStatus": "latest-available",
   "validation": {
     "status": "passed",
-    "checkedAt": "2026-09-30T22:09:57.146Z",
-    "contentHash": "1c740ca7d0d2306b4c875d3a514c94d18ee85b25b94349750e4f9bc3fea8e41a",
+    "checkedAt": "2026-10-21T18:24:46.821Z",
+    "contentHash": "bb51fa0ca4d8943f0f50ef22765cc6bdaed960ec13ddeea196157c552b64e1de",
     "checks": [
       {
         "id": "audit-sanity.mjs",
@@ -34,15 +34,15 @@
     ]
   },
   "cadence": "Monthly/FYTD",
-  "latestObservation": "2026-08",
+  "latestObservation": "2026-09",
   "dates": {
-    "observation": "2026-08",
+    "observation": "2026-09",
     "publication": null,
-    "verification": "2026-09-30T21:58:19.141Z",
-    "dashboardUpdated": "2026-09-30"
+    "verification": "2026-10-21T17:49:11.381Z",
+    "dashboardUpdated": "2026-10-21"
   },
-  "lastUpdated": "2026-09-30",
-  "lastChecked": "2026-09-30",
+  "lastUpdated": "2026-10-21",
+  "lastChecked": "2026-10-21",
   "licence": "Consult the issuing institution for reuse terms. Source attribution does not establish a redistribution licence.",
   "data": {
     "categories": [
@@ -59,9 +59,9 @@
         "priorStatus": "not-stated",
         "evidence": {
           "credit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 14,
@@ -74,9 +74,9 @@
             "unit": "US$ million"
           },
           "debit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 14,
@@ -89,9 +89,9 @@
             "unit": "US$ million"
           },
           "net": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 14,
@@ -104,9 +104,9 @@
             "unit": "US$ million"
           },
           "priorCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 14,
@@ -119,9 +119,9 @@
             "unit": "US$ million"
           },
           "priorDebit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 14,
@@ -134,9 +134,9 @@
             "unit": "US$ million"
           },
           "priorNet": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 14,
@@ -163,9 +163,9 @@
         "priorStatus": "not-stated",
         "evidence": {
           "credit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 34,
@@ -178,9 +178,9 @@
             "unit": "US$ million"
           },
           "debit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 34,
@@ -193,9 +193,9 @@
             "unit": "US$ million"
           },
           "net": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 34,
@@ -208,9 +208,9 @@
             "unit": "US$ million"
           },
           "priorCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 34,
@@ -223,9 +223,9 @@
             "unit": "US$ million"
           },
           "priorDebit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 34,
@@ -238,9 +238,9 @@
             "unit": "US$ million"
           },
           "priorNet": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 34,
@@ -267,9 +267,9 @@
         "priorStatus": "not-stated",
         "evidence": {
           "credit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 47,
@@ -282,9 +282,9 @@
             "unit": "US$ million"
           },
           "debit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 47,
@@ -297,9 +297,9 @@
             "unit": "US$ million"
           },
           "net": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 47,
@@ -312,9 +312,9 @@
             "unit": "US$ million"
           },
           "priorCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 47,
@@ -327,9 +327,9 @@
             "unit": "US$ million"
           },
           "priorDebit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 47,
@@ -342,9 +342,9 @@
             "unit": "US$ million"
           },
           "priorNet": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 47,
@@ -371,9 +371,9 @@
         "priorStatus": "not-stated",
         "evidence": {
           "credit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 55,
@@ -386,9 +386,9 @@
             "unit": "US$ million"
           },
           "debit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 55,
@@ -401,9 +401,9 @@
             "unit": "US$ million"
           },
           "net": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 55,
@@ -416,9 +416,9 @@
             "unit": "US$ million"
           },
           "priorCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 55,
@@ -431,9 +431,9 @@
             "unit": "US$ million"
           },
           "priorDebit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 55,
@@ -446,9 +446,9 @@
             "unit": "US$ million"
           },
           "priorNet": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 55,
@@ -475,9 +475,9 @@
         "priorStatus": "not-stated",
         "evidence": {
           "credit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 58,
@@ -490,9 +490,9 @@
             "unit": "US$ million"
           },
           "debit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 58,
@@ -505,9 +505,9 @@
             "unit": "US$ million"
           },
           "net": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 58,
@@ -520,9 +520,9 @@
             "unit": "US$ million"
           },
           "priorCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 58,
@@ -535,9 +535,9 @@
             "unit": "US$ million"
           },
           "priorDebit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 58,
@@ -550,9 +550,9 @@
             "unit": "US$ million"
           },
           "priorNet": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 58,
@@ -579,9 +579,9 @@
         "priorStatus": "not-stated",
         "evidence": {
           "credit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 59,
@@ -594,9 +594,9 @@
             "unit": "US$ million"
           },
           "debit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 59,
@@ -609,9 +609,9 @@
             "unit": "US$ million"
           },
           "net": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 59,
@@ -624,9 +624,9 @@
             "unit": "US$ million"
           },
           "priorCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 59,
@@ -639,9 +639,9 @@
             "unit": "US$ million"
           },
           "priorDebit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 59,
@@ -654,9 +654,9 @@
             "unit": "US$ million"
           },
           "priorNet": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 59,
@@ -683,9 +683,9 @@
         "priorStatus": "not-stated",
         "evidence": {
           "credit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 73,
@@ -698,9 +698,9 @@
             "unit": "US$ million"
           },
           "debit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 73,
@@ -713,9 +713,9 @@
             "unit": "US$ million"
           },
           "net": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 73,
@@ -728,9 +728,9 @@
             "unit": "US$ million"
           },
           "priorCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 73,
@@ -743,9 +743,9 @@
             "unit": "US$ million"
           },
           "priorDebit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 73,
@@ -758,9 +758,9 @@
             "unit": "US$ million"
           },
           "priorNet": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 73,
@@ -787,9 +787,9 @@
         "priorStatus": "not-stated",
         "evidence": {
           "credit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 88,
@@ -802,9 +802,9 @@
             "unit": "US$ million"
           },
           "debit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 88,
@@ -817,9 +817,9 @@
             "unit": "US$ million"
           },
           "net": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 88,
@@ -832,9 +832,9 @@
             "unit": "US$ million"
           },
           "priorCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 88,
@@ -847,9 +847,9 @@
             "unit": "US$ million"
           },
           "priorDebit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 88,
@@ -862,9 +862,9 @@
             "unit": "US$ million"
           },
           "priorNet": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 88,
@@ -888,9 +888,9 @@
         "priorStatus": "not-stated",
         "evidence": {
           "credit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 60,
@@ -903,9 +903,9 @@
             "unit": "US$ million"
           },
           "priorCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 60,
@@ -927,9 +927,9 @@
         "priorStatus": "not-stated",
         "evidence": {
           "credit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 65,
@@ -942,9 +942,9 @@
             "unit": "US$ million"
           },
           "priorCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 65,
@@ -966,9 +966,9 @@
         "priorStatus": "not-stated",
         "evidence": {
           "credit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 67,
@@ -981,9 +981,9 @@
             "unit": "US$ million"
           },
           "priorCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 67,
@@ -1005,9 +1005,9 @@
         "priorStatus": "not-stated",
         "evidence": {
           "credit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 68,
@@ -1020,9 +1020,9 @@
             "unit": "US$ million"
           },
           "priorCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 68,
@@ -1044,9 +1044,9 @@
         "priorStatus": "not-stated",
         "evidence": {
           "credit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 70,
@@ -1059,9 +1059,9 @@
             "unit": "US$ million"
           },
           "priorCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 70,
@@ -1090,9 +1090,9 @@
             "derivation": "computer services less named components (all inputs in US$ million)",
             "inputs": [
               {
-                "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+                "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
                 "sourceKey": "dt.xls",
-                "retrievedAt": "2026-09-30T21:58:15.167Z",
+                "retrievedAt": "2026-10-19T21:19:59.413Z",
                 "locator": {
                   "sheet": "EBOPS ",
                   "row": 63,
@@ -1103,9 +1103,9 @@
                 "scale": 0.001
               },
               {
-                "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+                "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
                 "sourceKey": "dt.xls",
-                "retrievedAt": "2026-09-30T21:58:15.167Z",
+                "retrievedAt": "2026-10-19T21:19:59.413Z",
                 "locator": {
                   "sheet": "EBOPS ",
                   "row": 65,
@@ -1118,9 +1118,9 @@
                 "unit": "US$ million"
               },
               {
-                "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+                "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
                 "sourceKey": "dt.xls",
-                "retrievedAt": "2026-09-30T21:58:15.167Z",
+                "retrievedAt": "2026-10-19T21:19:59.413Z",
                 "locator": {
                   "sheet": "EBOPS ",
                   "row": 67,
@@ -1133,9 +1133,9 @@
                 "unit": "US$ million"
               },
               {
-                "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+                "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
                 "sourceKey": "dt.xls",
-                "retrievedAt": "2026-09-30T21:58:15.167Z",
+                "retrievedAt": "2026-10-19T21:19:59.413Z",
                 "locator": {
                   "sheet": "EBOPS ",
                   "row": 68,
@@ -1153,9 +1153,9 @@
             "derivation": "computer services less named components (all inputs in US$ million)",
             "inputs": [
               {
-                "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+                "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
                 "sourceKey": "dt.xls",
-                "retrievedAt": "2026-09-30T21:58:15.167Z",
+                "retrievedAt": "2026-10-19T21:19:59.413Z",
                 "locator": {
                   "sheet": "EBOPS ",
                   "row": 63,
@@ -1166,9 +1166,9 @@
                 "scale": 0.001
               },
               {
-                "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+                "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
                 "sourceKey": "dt.xls",
-                "retrievedAt": "2026-09-30T21:58:15.167Z",
+                "retrievedAt": "2026-10-19T21:19:59.413Z",
                 "locator": {
                   "sheet": "EBOPS ",
                   "row": 65,
@@ -1181,9 +1181,9 @@
                 "unit": "US$ million"
               },
               {
-                "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+                "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
                 "sourceKey": "dt.xls",
-                "retrievedAt": "2026-09-30T21:58:15.167Z",
+                "retrievedAt": "2026-10-19T21:19:59.413Z",
                 "locator": {
                   "sheet": "EBOPS ",
                   "row": 67,
@@ -1196,9 +1196,9 @@
                 "unit": "US$ million"
               },
               {
-                "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+                "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
                 "sourceKey": "dt.xls",
-                "retrievedAt": "2026-09-30T21:58:15.167Z",
+                "retrievedAt": "2026-10-19T21:19:59.413Z",
                 "locator": {
                   "sheet": "EBOPS ",
                   "row": 68,
@@ -1226,9 +1226,9 @@
       "status": "provisional",
       "evidence": {
         "totalServicesCredit": {
-          "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+          "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
           "sourceKey": "dt.xls",
-          "retrievedAt": "2026-09-30T21:58:15.167Z",
+          "retrievedAt": "2026-10-19T21:19:59.413Z",
           "locator": {
             "sheet": "EBOPS ",
             "row": 9,
@@ -1239,9 +1239,9 @@
           "scale": 0.001
         },
         "totalServicesDebit": {
-          "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+          "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
           "sourceKey": "dt.xls",
-          "retrievedAt": "2026-09-30T21:58:15.167Z",
+          "retrievedAt": "2026-10-19T21:19:59.413Z",
           "locator": {
             "sheet": "EBOPS ",
             "row": 9,
@@ -1252,9 +1252,9 @@
           "scale": 0.001
         },
         "totalServicesNet": {
-          "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+          "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
           "sourceKey": "dt.xls",
-          "retrievedAt": "2026-09-30T21:58:15.167Z",
+          "retrievedAt": "2026-10-19T21:19:59.413Z",
           "locator": {
             "sheet": "EBOPS ",
             "row": 9,
@@ -1265,9 +1265,9 @@
           "scale": 0.001
         },
         "itTelecomCredit": {
-          "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+          "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
           "sourceKey": "dt.xls",
-          "retrievedAt": "2026-09-30T21:58:15.167Z",
+          "retrievedAt": "2026-10-19T21:19:59.413Z",
           "locator": {
             "sheet": "EBOPS ",
             "row": 59,
@@ -1278,9 +1278,9 @@
           "scale": 0.001
         },
         "itTelecomNet": {
-          "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+          "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
           "sourceKey": "dt.xls",
-          "retrievedAt": "2026-09-30T21:58:15.167Z",
+          "retrievedAt": "2026-10-19T21:19:59.413Z",
           "locator": {
             "sheet": "EBOPS ",
             "row": 59,
@@ -1291,9 +1291,9 @@
           "scale": 0.001
         },
         "computerServicesCredit": {
-          "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+          "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
           "sourceKey": "dt.xls",
-          "retrievedAt": "2026-09-30T21:58:15.167Z",
+          "retrievedAt": "2026-10-19T21:19:59.413Z",
           "locator": {
             "sheet": "EBOPS ",
             "row": 63,
@@ -1313,9 +1313,9 @@
         "status": "provisional",
         "evidence": {
           "totalCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 9,
@@ -1326,9 +1326,9 @@
             "scale": 0.001
           },
           "itCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 59,
@@ -1347,9 +1347,9 @@
         "status": "not-stated",
         "evidence": {
           "totalCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 9,
@@ -1360,9 +1360,9 @@
             "scale": 0.001
           },
           "itCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 59,
@@ -1380,9 +1380,9 @@
         "status": "not-stated",
         "evidence": {
           "totalCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 9,
@@ -1393,9 +1393,9 @@
             "scale": 0.001
           },
           "itCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 59,
@@ -1413,9 +1413,9 @@
         "status": "provisional",
         "evidence": {
           "totalCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 9,
@@ -1426,9 +1426,9 @@
             "scale": 0.001
           },
           "itCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 59,
@@ -1452,9 +1452,9 @@
         "status": "revised",
         "evidence": {
           "totalCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 9,
@@ -1465,9 +1465,9 @@
             "scale": 0.001
           },
           "itCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 59,
@@ -1486,9 +1486,9 @@
         "status": "provisional",
         "evidence": {
           "totalCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 9,
@@ -1499,9 +1499,9 @@
             "scale": 0.001
           },
           "itCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 59,
@@ -1539,9 +1539,9 @@
           },
           "evidence": {
             "latest": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 59,
@@ -1554,9 +1554,9 @@
               "unit": "US$ million"
             },
             "prev": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 59,
@@ -1569,9 +1569,9 @@
               "unit": "US$ million"
             },
             "yearAgo": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 59,
@@ -1584,9 +1584,9 @@
               "unit": "US$ million"
             },
             "fytd": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 59,
@@ -1599,9 +1599,9 @@
               "unit": "US$ million"
             },
             "fytdPrior": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 59,
@@ -1632,9 +1632,9 @@
           },
           "evidence": {
             "latest": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 60,
@@ -1647,9 +1647,9 @@
               "unit": "US$ million"
             },
             "prev": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 60,
@@ -1662,9 +1662,9 @@
               "unit": "US$ million"
             },
             "yearAgo": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 60,
@@ -1677,9 +1677,9 @@
               "unit": "US$ million"
             },
             "fytd": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 60,
@@ -1692,9 +1692,9 @@
               "unit": "US$ million"
             },
             "fytdPrior": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 60,
@@ -1725,9 +1725,9 @@
           },
           "evidence": {
             "latest": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 65,
@@ -1740,9 +1740,9 @@
               "unit": "US$ million"
             },
             "prev": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 65,
@@ -1755,9 +1755,9 @@
               "unit": "US$ million"
             },
             "yearAgo": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 65,
@@ -1770,9 +1770,9 @@
               "unit": "US$ million"
             },
             "fytd": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 65,
@@ -1785,9 +1785,9 @@
               "unit": "US$ million"
             },
             "fytdPrior": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 65,
@@ -1818,9 +1818,9 @@
           },
           "evidence": {
             "latest": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 67,
@@ -1833,9 +1833,9 @@
               "unit": "US$ million"
             },
             "prev": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 67,
@@ -1848,9 +1848,9 @@
               "unit": "US$ million"
             },
             "yearAgo": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 67,
@@ -1863,9 +1863,9 @@
               "unit": "US$ million"
             },
             "fytd": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 67,
@@ -1878,9 +1878,9 @@
               "unit": "US$ million"
             },
             "fytdPrior": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 67,
@@ -1911,9 +1911,9 @@
           },
           "evidence": {
             "latest": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 68,
@@ -1926,9 +1926,9 @@
               "unit": "US$ million"
             },
             "prev": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 68,
@@ -1941,9 +1941,9 @@
               "unit": "US$ million"
             },
             "yearAgo": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 68,
@@ -1956,9 +1956,9 @@
               "unit": "US$ million"
             },
             "fytd": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 68,
@@ -1971,9 +1971,9 @@
               "unit": "US$ million"
             },
             "fytdPrior": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 68,
@@ -2004,9 +2004,9 @@
           },
           "evidence": {
             "latest": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 70,
@@ -2019,9 +2019,9 @@
               "unit": "US$ million"
             },
             "prev": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 70,
@@ -2034,9 +2034,9 @@
               "unit": "US$ million"
             },
             "yearAgo": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 70,
@@ -2049,9 +2049,9 @@
               "unit": "US$ million"
             },
             "fytd": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 70,
@@ -2064,9 +2064,9 @@
               "unit": "US$ million"
             },
             "fytdPrior": {
-              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+              "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
               "sourceKey": "dt.xls",
-              "retrievedAt": "2026-09-30T21:58:15.167Z",
+              "retrievedAt": "2026-10-19T21:19:59.413Z",
               "locator": {
                 "sheet": "EBOPS ",
                 "row": 70,
@@ -2091,9 +2091,9 @@
         "status": "revised",
         "evidence": {
           "totalCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 9,
@@ -2104,9 +2104,9 @@
             "scale": 0.001
           },
           "itCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 59,
@@ -2117,9 +2117,9 @@
             "scale": 0.001
           },
           "freelanceCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 68,
@@ -2139,9 +2139,9 @@
         "status": "provisional",
         "evidence": {
           "totalCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 9,
@@ -2152,9 +2152,9 @@
             "scale": 0.001
           },
           "itCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 59,
@@ -2165,9 +2165,9 @@
             "scale": 0.001
           },
           "freelanceCredit": {
-            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+            "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
             "sourceKey": "dt.xls",
-            "retrievedAt": "2026-09-30T21:58:15.167Z",
+            "retrievedAt": "2026-10-19T21:19:59.413Z",
             "locator": {
               "sheet": "EBOPS ",
               "row": 68,
@@ -2181,56 +2181,96 @@
       },
       {
         "month": "2026-08",
-        "totalCredit": 872,
+        "totalCredit": 849,
         "itCredit": 394,
         "freelanceCredit": null,
-        "status": "provisional",
+        "status": "revised",
         "statuses": {
-          "totalCredit": "provisional",
-          "itCredit": "provisional",
+          "totalCredit": "revised",
+          "itCredit": "revised",
           "freelanceCredit": "provisional"
         },
         "evidence": {
           "totalCredit": {
-            "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335",
+            "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
             "sourceKey": "ExportsImports-Goods.pdf",
-            "retrievedAt": "2026-09-30T21:58:19.141Z",
+            "retrievedAt": "2026-10-19T21:20:02.523Z",
             "locator": {
               "page": 1,
               "rowLabel": "2. Exports of Services",
-              "x": 27.864,
+              "x": 25.389,
               "y": 9.886,
-              "rawValue": "872",
+              "rawValue": "849",
               "periodHeader": {
-                "x": 27.062,
+                "x": 24.587,
                 "y": 5.649,
                 "text": "Aug"
               },
               "fiscalYearHeader": {
-                "x": 26.897,
+                "x": 24.414,
                 "y": 6.339,
                 "text": "FY27"
               }
             },
-            "rawValue": "872",
+            "rawValue": "849",
             "sourceUnit": "US$ million",
             "unit": "US$ million",
             "scale": 1
           },
           "itCredit": {
-            "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335",
+            "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
             "sourceKey": "ExportsImports-Goods.pdf",
-            "retrievedAt": "2026-09-30T21:58:19.141Z",
+            "retrievedAt": "2026-10-19T21:20:02.523Z",
             "locator": {
               "page": 1,
               "rowLabel": "9. Telecommunications, Computer, and Information Services",
-              "x": 27.864,
+              "x": 25.389,
               "y": 16.501,
               "rawValue": "394",
               "periodHeader": {
-                "x": 27.062,
+                "x": 24.587,
                 "y": 5.649,
                 "text": "Aug"
+              },
+              "fiscalYearHeader": {
+                "x": 24.414,
+                "y": 6.339,
+                "text": "FY27"
+              }
+            },
+            "rawValue": "394",
+            "sourceUnit": "US$ million",
+            "unit": "US$ million",
+            "scale": 1
+          }
+        }
+      },
+      {
+        "month": "2026-09",
+        "totalCredit": 931,
+        "itCredit": 435,
+        "freelanceCredit": null,
+        "status": "provisional",
+        "statuses": {
+          "totalCredit": "provisional",
+          "itCredit": "provisional",
+          "freelanceCredit": "not-stated"
+        },
+        "evidence": {
+          "totalCredit": {
+            "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
+            "sourceKey": "ExportsImports-Goods.pdf",
+            "retrievedAt": "2026-10-19T21:20:02.523Z",
+            "locator": {
+              "page": 1,
+              "rowLabel": "2. Exports of Services",
+              "x": 27.864,
+              "y": 9.886,
+              "rawValue": "931",
+              "periodHeader": {
+                "x": 27.084,
+                "y": 5.649,
+                "text": "Sep"
               },
               "fiscalYearHeader": {
                 "x": 26.897,
@@ -2238,7 +2278,33 @@
                 "text": "FY27"
               }
             },
-            "rawValue": "394",
+            "rawValue": "931",
+            "sourceUnit": "US$ million",
+            "unit": "US$ million",
+            "scale": 1
+          },
+          "itCredit": {
+            "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
+            "sourceKey": "ExportsImports-Goods.pdf",
+            "retrievedAt": "2026-10-19T21:20:02.523Z",
+            "locator": {
+              "page": 1,
+              "rowLabel": "9. Telecommunications, Computer, and Information Services",
+              "x": 27.864,
+              "y": 16.501,
+              "rawValue": "435",
+              "periodHeader": {
+                "x": 27.084,
+                "y": 5.649,
+                "text": "Sep"
+              },
+              "fiscalYearHeader": {
+                "x": 26.897,
+                "y": 6.339,
+                "text": "FY27"
+              }
+            },
+            "rawValue": "435",
             "sourceUnit": "US$ million",
             "unit": "US$ million",
             "scale": 1
@@ -2247,9 +2313,9 @@
       }
     ],
     "dataSource": "SBP",
-    "lastUpdated": "2026-09-30",
+    "lastUpdated": "2026-10-21",
     "dataCoverage": "Jul-May, FY26",
-    "lastChecked": "2026-09-30",
+    "lastChecked": "2026-10-21",
     "bopSummary": {
       "source": "SBP Balance of Payments (BPM6) summary",
       "sourceFile": "Balancepayment_BPM6.xls",
@@ -2257,129 +2323,129 @@
       "fiscalYear": "FY2027",
       "unit": "US$ million",
       "cumulative": {
-        "period": "Jul-Aug",
+        "period": "Jul-Sep",
         "fiscalYear": "FY2027",
         "status": "provisional",
-        "credit": 1811,
-        "debit": 2373,
-        "net": -562,
+        "credit": 2719,
+        "debit": 3550,
+        "net": -831,
         "coverage": {
           "start": "2026-07",
-          "end": "2026-08",
+          "end": "2026-09",
           "fiscalYear": 2027
         },
         "evidence": {
           "credit": {
-            "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+            "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-09-30T21:58:00.723Z",
+            "retrievedAt": "2026-10-19T21:19:43.963Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
               "column": 9,
               "cell": "I13"
             },
-            "rawValue": 1811
+            "rawValue": 2719
           },
           "debit": {
-            "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+            "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-09-30T21:58:00.723Z",
+            "retrievedAt": "2026-10-19T21:19:43.963Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 14,
               "column": 9,
               "cell": "I14"
             },
-            "rawValue": 2373
+            "rawValue": 3550
           },
           "net": {
-            "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+            "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-09-30T21:58:00.723Z",
+            "retrievedAt": "2026-10-19T21:19:43.963Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 15,
               "column": 9,
               "cell": "I15"
             },
-            "rawValue": -562
+            "rawValue": -831
           }
         }
       },
       "latestMonth": {
-        "period": "Aug",
+        "period": "Sep",
         "fiscalYear": "FY2027",
         "status": "provisional",
-        "credit": 872,
-        "debit": 1158,
-        "net": -286,
+        "credit": 931,
+        "debit": 1212,
+        "net": -281,
         "coverage": {
-          "start": "2026-08",
-          "end": "2026-08"
+          "start": "2026-09",
+          "end": "2026-09"
         },
         "evidence": {
           "credit": {
-            "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+            "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-09-30T21:58:00.723Z",
+            "retrievedAt": "2026-10-19T21:19:43.963Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
               "column": 7,
               "cell": "G13"
             },
-            "rawValue": 872
+            "rawValue": 931
           },
           "debit": {
-            "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+            "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-09-30T21:58:00.723Z",
+            "retrievedAt": "2026-10-19T21:19:43.963Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 14,
               "column": 7,
               "cell": "G14"
             },
-            "rawValue": 1158
+            "rawValue": 1212
           },
           "net": {
-            "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+            "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-09-30T21:58:00.723Z",
+            "retrievedAt": "2026-10-19T21:19:43.963Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 15,
               "column": 7,
               "cell": "G15"
             },
-            "rawValue": -286
+            "rawValue": -281
           }
         }
       },
       "note": "SBP publishes this aggregate before the detailed EBOPS table, so it can cover a later month than the category and IT breakdowns in this section."
     },
     "itHeadline": {
-      "latestMonth": "2026-08",
-      "latest": 394,
-      "prevMonth": "2026-07",
-      "prev": 417,
-      "yearAgoMonth": "2025-08",
-      "yearAgo": 337,
-      "fytd": 811,
-      "fytdPrior": 691,
-      "fytdLabel": "Jul-Aug FY27",
-      "fytdPriorLabel": "Jul-Aug FY26",
-      "totalServicesLatest": 872,
+      "latestMonth": "2026-09",
+      "latest": 435,
+      "prevMonth": "2026-08",
+      "prev": 394,
+      "yearAgoMonth": "2025-09",
+      "yearAgo": 368,
+      "fytd": 1246,
+      "fytdPrior": 1059,
+      "fytdLabel": "Jul-Sep FY27",
+      "fytdPriorLabel": "Jul-Sep FY26",
+      "totalServicesLatest": 931,
       "fiscalYear": 2027,
       "period": {
         "start": "2026-07",
-        "end": "2026-08",
+        "end": "2026-09",
         "fiscalYear": 2027
       },
       "priorPeriod": {
         "start": "2025-07",
-        "end": "2025-08",
+        "end": "2025-09",
         "fiscalYear": 2026
       },
       "unit": "US$ million",
@@ -2387,37 +2453,63 @@
       "statuses": {
         "latest": "provisional",
         "prev": "revised",
-        "yearAgo": "not-stated",
+        "yearAgo": "revised",
         "fytd": "provisional",
-        "fytdPrior": "not-stated",
+        "fytdPrior": "revised",
         "totalServicesLatest": "provisional"
       },
       "sourceStatuses": {
         "latest": "P",
         "prev": "R",
-        "yearAgo": "FY26",
+        "yearAgo": "R",
         "fytd": "P",
-        "fytdPrior": "FY26",
+        "fytdPrior": "R",
         "totalServicesLatest": "P"
       },
       "evidence": {
         "latest": {
-          "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335",
+          "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
           "sourceKey": "ExportsImports-Goods.pdf",
-          "retrievedAt": "2026-09-30T21:58:19.141Z",
+          "retrievedAt": "2026-10-19T21:20:02.523Z",
           "locator": {
             "page": 1,
             "rowLabel": "9. Telecommunications, Computer, and Information Services",
             "x": 27.864,
             "y": 16.501,
+            "rawValue": "435",
+            "periodHeader": {
+              "x": 27.084,
+              "y": 5.649,
+              "text": "Sep"
+            },
+            "fiscalYearHeader": {
+              "x": 26.897,
+              "y": 6.339,
+              "text": "FY27"
+            }
+          },
+          "rawValue": "435",
+          "sourceUnit": "US$ million",
+          "unit": "US$ million",
+          "scale": 1
+        },
+        "prev": {
+          "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
+          "sourceKey": "ExportsImports-Goods.pdf",
+          "retrievedAt": "2026-10-19T21:20:02.523Z",
+          "locator": {
+            "page": 1,
+            "rowLabel": "9. Telecommunications, Computer, and Information Services",
+            "x": 25.389,
+            "y": 16.501,
             "rawValue": "394",
             "periodHeader": {
-              "x": 27.062,
+              "x": 24.587,
               "y": 5.649,
               "text": "Aug"
             },
             "fiscalYearHeader": {
-              "x": 26.897,
+              "x": 24.414,
               "y": 6.339,
               "text": "FY27"
             }
@@ -2427,72 +2519,46 @@
           "unit": "US$ million",
           "scale": 1
         },
-        "prev": {
-          "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335",
-          "sourceKey": "ExportsImports-Goods.pdf",
-          "retrievedAt": "2026-09-30T21:58:19.141Z",
-          "locator": {
-            "page": 1,
-            "rowLabel": "9. Telecommunications, Computer, and Information Services",
-            "x": 25.389,
-            "y": 16.501,
-            "rawValue": "417",
-            "periodHeader": {
-              "x": 24.692,
-              "y": 5.649,
-              "text": "Jul"
-            },
-            "fiscalYearHeader": {
-              "x": 24.414,
-              "y": 6.339,
-              "text": "FY27"
-            }
-          },
-          "rawValue": "417",
-          "sourceUnit": "US$ million",
-          "unit": "US$ million",
-          "scale": 1
-        },
         "yearAgo": {
-          "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335",
+          "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
           "sourceKey": "ExportsImports-Goods.pdf",
-          "retrievedAt": "2026-09-30T21:58:19.141Z",
+          "retrievedAt": "2026-10-19T21:20:02.523Z",
           "locator": {
             "page": 1,
             "rowLabel": "9. Telecommunications, Computer, and Information Services",
             "x": 20.439,
             "y": 16.501,
-            "rawValue": "337",
+            "rawValue": "368",
             "periodHeader": {
-              "x": 19.636,
+              "x": 19.658,
               "y": 5.649,
-              "text": "Aug"
+              "text": "Sep"
             },
             "fiscalYearHeader": {
-              "x": 19.546,
-              "y": 6.286,
+              "x": 19.463,
+              "y": 6.339,
               "text": "FY26"
             }
           },
-          "rawValue": "337",
+          "rawValue": "368",
           "sourceUnit": "US$ million",
           "unit": "US$ million",
           "scale": 1
         },
         "fytd": {
-          "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335",
+          "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
           "sourceKey": "ExportsImports-Goods.pdf",
-          "retrievedAt": "2026-09-30T21:58:19.141Z",
+          "retrievedAt": "2026-10-19T21:20:02.523Z",
           "locator": {
             "page": 1,
             "rowLabel": "9. Telecommunications, Computer, and Information Services",
-            "x": 32.816,
+            "x": 32.479,
             "y": 16.501,
-            "rawValue": "811",
+            "rawValue": "1,246",
             "periodHeader": {
-              "x": 30.454,
+              "x": 30.476,
               "y": 5.649,
-              "text": "Jul-Aug"
+              "text": "Jul-Sep"
             },
             "fiscalYearHeader": {
               "x": 31.848999999999997,
@@ -2500,51 +2566,51 @@
               "text": "FY27"
             }
           },
-          "rawValue": "811",
+          "rawValue": "1,246",
           "sourceUnit": "US$ million",
           "unit": "US$ million",
           "scale": 1
         },
         "fytdPrior": {
-          "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335",
+          "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
           "sourceKey": "ExportsImports-Goods.pdf",
-          "retrievedAt": "2026-09-30T21:58:19.141Z",
+          "retrievedAt": "2026-10-19T21:20:02.523Z",
           "locator": {
             "page": 1,
             "rowLabel": "9. Telecommunications, Computer, and Information Services",
-            "x": 30.341,
+            "x": 30.004,
             "y": 16.501,
-            "rawValue": "691",
+            "rawValue": "1,059",
             "periodHeader": {
-              "x": 30.454,
+              "x": 30.476,
               "y": 5.649,
-              "text": "Jul-Aug"
+              "text": "Jul-Sep"
             },
             "fiscalYearHeader": {
-              "x": 29.449,
-              "y": 6.286,
+              "x": 29.366,
+              "y": 6.339,
               "text": "FY26"
             }
           },
-          "rawValue": "691",
+          "rawValue": "1,059",
           "sourceUnit": "US$ million",
           "unit": "US$ million",
           "scale": 1
         },
         "totalServicesLatest": {
-          "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335",
+          "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
           "sourceKey": "ExportsImports-Goods.pdf",
-          "retrievedAt": "2026-09-30T21:58:19.141Z",
+          "retrievedAt": "2026-10-19T21:20:02.523Z",
           "locator": {
             "page": 1,
             "rowLabel": "2. Exports of Services",
             "x": 27.864,
             "y": 9.886,
-            "rawValue": "872",
+            "rawValue": "931",
             "periodHeader": {
-              "x": 27.062,
+              "x": 27.084,
               "y": 5.649,
-              "text": "Aug"
+              "text": "Sep"
             },
             "fiscalYearHeader": {
               "x": 26.897,
@@ -2552,156 +2618,13 @@
               "text": "FY27"
             }
           },
-          "rawValue": "872",
+          "rawValue": "931",
           "sourceUnit": "US$ million",
           "unit": "US$ million",
           "scale": 1
         }
       },
       "reconciliation": [
-        {
-          "check": "Headline FYTD = all printed months in the same window",
-          "total": 811,
-          "components": 811,
-          "difference": 0,
-          "tolerance": 1,
-          "result": "matched",
-          "leftEvidence": {
-            "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335",
-            "sourceKey": "ExportsImports-Goods.pdf",
-            "retrievedAt": "2026-09-30T21:58:19.141Z",
-            "locator": {
-              "page": 1,
-              "rowLabel": "9. Telecommunications, Computer, and Information Services",
-              "x": 32.816,
-              "y": 16.501,
-              "rawValue": "811",
-              "periodHeader": {
-                "x": 30.454,
-                "y": 5.649,
-                "text": "Jul-Aug"
-              },
-              "fiscalYearHeader": {
-                "x": 31.848999999999997,
-                "y": 6.339,
-                "text": "FY27"
-              }
-            },
-            "rawValue": "811",
-            "sourceUnit": "US$ million",
-            "unit": "US$ million",
-            "scale": 1
-          },
-          "rightEvidence": {
-            "derivation": "sum of printed monthly IT columns in exact FYTD coverage",
-            "inputs": [
-              {
-                "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335",
-                "sourceKey": "ExportsImports-Goods.pdf",
-                "retrievedAt": "2026-09-30T21:58:19.141Z",
-                "locator": {
-                  "page": 1,
-                  "rowLabel": "9. Telecommunications, Computer, and Information Services",
-                  "x": 25.389,
-                  "y": 16.501,
-                  "rawValue": "417",
-                  "periodHeader": {
-                    "x": 24.692,
-                    "y": 5.649,
-                    "text": "Jul"
-                  },
-                  "fiscalYearHeader": {
-                    "x": 24.414,
-                    "y": 6.339,
-                    "text": "FY27"
-                  }
-                }
-              },
-              {
-                "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335",
-                "sourceKey": "ExportsImports-Goods.pdf",
-                "retrievedAt": "2026-09-30T21:58:19.141Z",
-                "locator": {
-                  "page": 1,
-                  "rowLabel": "9. Telecommunications, Computer, and Information Services",
-                  "x": 27.864,
-                  "y": 16.501,
-                  "rawValue": "394",
-                  "periodHeader": {
-                    "x": 27.062,
-                    "y": 5.649,
-                    "text": "Aug"
-                  },
-                  "fiscalYearHeader": {
-                    "x": 26.897,
-                    "y": 6.339,
-                    "text": "FY27"
-                  }
-                }
-              }
-            ]
-          }
-        },
-        {
-          "check": "Headline IT vs independent EBOPS same month",
-          "total": 394,
-          "components": 394,
-          "difference": 0,
-          "tolerance": 1,
-          "result": "matched",
-          "leftEvidence": {
-            "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335",
-            "sourceKey": "ExportsImports-Goods.pdf",
-            "retrievedAt": "2026-09-30T21:58:19.141Z",
-            "locator": {
-              "page": 1,
-              "rowLabel": "9. Telecommunications, Computer, and Information Services",
-              "x": 27.864,
-              "y": 16.501,
-              "rawValue": "394",
-              "periodHeader": {
-                "x": 27.062,
-                "y": 5.649,
-                "text": "Aug"
-              },
-              "fiscalYearHeader": {
-                "x": 26.897,
-                "y": 6.339,
-                "text": "FY27"
-              }
-            },
-            "rawValue": "394",
-            "sourceUnit": "US$ million",
-            "unit": "US$ million",
-            "scale": 1
-          },
-          "rightEvidence": {
-            "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:3c1462d18012",
-            "sourceKey": "ExportsImports-Goods.pdf",
-            "retrievedAt": "2026-09-30T21:51:34.081Z",
-            "locator": {
-              "page": 1,
-              "rowLabel": "9. Telecommunications, Computer, and Information Services",
-              "x": 27.864,
-              "y": 16.501,
-              "rawValue": "394",
-              "periodHeader": {
-                "x": 27.062,
-                "y": 5.649,
-                "text": "Aug"
-              },
-              "fiscalYearHeader": {
-                "x": 26.897,
-                "y": 6.339,
-                "text": "FY27"
-              }
-            },
-            "rawValue": "394",
-            "sourceUnit": "US$ million",
-            "unit": "US$ million",
-            "scale": 1
-          }
-        },
         {
           "check": "Independent SBP BOP totalCredit",
           "result": "not-comparable",
@@ -2711,9 +2634,9 @@
             "2025-06"
           ],
           "rightEvidence": {
-            "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+            "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-09-30T21:58:00.723Z",
+            "retrievedAt": "2026-10-19T21:19:43.963Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
@@ -2728,20 +2651,20 @@
           "result": "not-comparable",
           "reason": "different-coverage",
           "rightPeriod": [
-            "2025-08",
-            "2025-08"
+            "2025-09",
+            "2025-09"
           ],
           "rightEvidence": {
-            "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+            "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-09-30T21:58:00.723Z",
+            "retrievedAt": "2026-10-19T21:19:43.963Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
               "column": 4,
               "cell": "D13"
             },
-            "rawValue": 677
+            "rawValue": 806
           }
         },
         {
@@ -2753,43 +2676,22 @@
             "2026-06"
           ],
           "rightEvidence": {
-            "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+            "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-09-30T21:58:00.723Z",
+            "retrievedAt": "2026-10-19T21:19:43.963Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
               "column": 5,
               "cell": "E13"
             },
-            "rawValue": 10020
+            "rawValue": 10047
           }
         },
         {
           "check": "Independent SBP BOP totalCredit",
-          "result": "not-comparable",
-          "reason": "different-coverage",
-          "rightPeriod": [
-            "2026-07",
-            "2026-07"
-          ],
-          "rightEvidence": {
-            "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
-            "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-09-30T21:58:00.723Z",
-            "locator": {
-              "sheet": "BPM6_Summary",
-              "row": 13,
-              "column": 6,
-              "cell": "F13"
-            },
-            "rawValue": 939
-          }
-        },
-        {
-          "check": "Independent SBP BOP totalCredit",
-          "total": 872,
-          "components": 872,
+          "total": 849,
+          "components": 849,
           "difference": 0,
           "tolerance": 1,
           "result": "matched",
@@ -2797,27 +2699,27 @@
             "derivation": "sum over exact printed BOP window",
             "inputs": [
               {
-                "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335",
+                "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
                 "sourceKey": "ExportsImports-Goods.pdf",
-                "retrievedAt": "2026-09-30T21:58:19.141Z",
+                "retrievedAt": "2026-10-19T21:20:02.523Z",
                 "locator": {
                   "page": 1,
                   "rowLabel": "2. Exports of Services",
-                  "x": 27.864,
+                  "x": 25.389,
                   "y": 9.886,
-                  "rawValue": "872",
+                  "rawValue": "849",
                   "periodHeader": {
-                    "x": 27.062,
+                    "x": 24.587,
                     "y": 5.649,
                     "text": "Aug"
                   },
                   "fiscalYearHeader": {
-                    "x": 26.897,
+                    "x": 24.414,
                     "y": 6.339,
                     "text": "FY27"
                   }
                 },
-                "rawValue": "872",
+                "rawValue": "849",
                 "sourceUnit": "US$ million",
                 "unit": "US$ million",
                 "scale": 1
@@ -2825,16 +2727,67 @@
             ]
           },
           "rightEvidence": {
-            "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+            "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-09-30T21:58:00.723Z",
+            "retrievedAt": "2026-10-19T21:19:43.963Z",
+            "locator": {
+              "sheet": "BPM6_Summary",
+              "row": 13,
+              "column": 6,
+              "cell": "F13"
+            },
+            "rawValue": 849
+          }
+        },
+        {
+          "check": "Independent SBP BOP totalCredit",
+          "total": 931,
+          "components": 931,
+          "difference": 0,
+          "tolerance": 1,
+          "result": "matched",
+          "leftEvidence": {
+            "derivation": "sum over exact printed BOP window",
+            "inputs": [
+              {
+                "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
+                "sourceKey": "ExportsImports-Goods.pdf",
+                "retrievedAt": "2026-10-19T21:20:02.523Z",
+                "locator": {
+                  "page": 1,
+                  "rowLabel": "2. Exports of Services",
+                  "x": 27.864,
+                  "y": 9.886,
+                  "rawValue": "931",
+                  "periodHeader": {
+                    "x": 27.084,
+                    "y": 5.649,
+                    "text": "Sep"
+                  },
+                  "fiscalYearHeader": {
+                    "x": 26.897,
+                    "y": 6.339,
+                    "text": "FY27"
+                  }
+                },
+                "rawValue": "931",
+                "sourceUnit": "US$ million",
+                "unit": "US$ million",
+                "scale": 1
+              }
+            ]
+          },
+          "rightEvidence": {
+            "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+            "sourceKey": "Balancepayment_BPM6.xls",
+            "retrievedAt": "2026-10-19T21:19:43.963Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
               "column": 7,
               "cell": "G13"
             },
-            "rawValue": 872
+            "rawValue": 931
           }
         },
         {
@@ -2843,19 +2796,19 @@
           "reason": "different-coverage",
           "rightPeriod": [
             "2025-07",
-            "2025-08"
+            "2025-09"
           ],
           "rightEvidence": {
-            "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+            "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-09-30T21:58:00.723Z",
+            "retrievedAt": "2026-10-19T21:19:43.963Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
               "column": 8,
               "cell": "H13"
             },
-            "rawValue": 1405
+            "rawValue": 2214
           }
         },
         {
@@ -2864,19 +2817,19 @@
           "reason": "different-coverage",
           "rightPeriod": [
             "2026-07",
-            "2026-08"
+            "2026-09"
           ],
           "rightEvidence": {
-            "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+            "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-09-30T21:58:00.723Z",
+            "retrievedAt": "2026-10-19T21:19:43.963Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
               "column": 9,
               "cell": "I13"
             },
-            "rawValue": 1811
+            "rawValue": 2719
           }
         },
         {
@@ -2885,7 +2838,7 @@
           "reason": "different-coverage",
           "leftPeriod": [
             "2026-07",
-            "2026-08"
+            "2026-09"
           ],
           "rightPeriod": [
             "2025-07",
@@ -2893,11 +2846,141 @@
           ]
         }
       ],
+      "monthlySeries": [
+        {
+          "month": "2026-08",
+          "totalCredit": 849,
+          "itCredit": 394,
+          "status": "revised",
+          "statuses": {
+            "totalCredit": "revised",
+            "itCredit": "revised"
+          },
+          "evidence": {
+            "totalCredit": {
+              "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
+              "sourceKey": "ExportsImports-Goods.pdf",
+              "retrievedAt": "2026-10-19T21:20:02.523Z",
+              "locator": {
+                "page": 1,
+                "rowLabel": "2. Exports of Services",
+                "x": 25.389,
+                "y": 9.886,
+                "rawValue": "849",
+                "periodHeader": {
+                  "x": 24.587,
+                  "y": 5.649,
+                  "text": "Aug"
+                },
+                "fiscalYearHeader": {
+                  "x": 24.414,
+                  "y": 6.339,
+                  "text": "FY27"
+                }
+              },
+              "rawValue": "849",
+              "sourceUnit": "US$ million",
+              "unit": "US$ million",
+              "scale": 1
+            },
+            "itCredit": {
+              "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
+              "sourceKey": "ExportsImports-Goods.pdf",
+              "retrievedAt": "2026-10-19T21:20:02.523Z",
+              "locator": {
+                "page": 1,
+                "rowLabel": "9. Telecommunications, Computer, and Information Services",
+                "x": 25.389,
+                "y": 16.501,
+                "rawValue": "394",
+                "periodHeader": {
+                  "x": 24.587,
+                  "y": 5.649,
+                  "text": "Aug"
+                },
+                "fiscalYearHeader": {
+                  "x": 24.414,
+                  "y": 6.339,
+                  "text": "FY27"
+                }
+              },
+              "rawValue": "394",
+              "sourceUnit": "US$ million",
+              "unit": "US$ million",
+              "scale": 1
+            }
+          }
+        },
+        {
+          "month": "2026-09",
+          "totalCredit": 931,
+          "itCredit": 435,
+          "status": "provisional",
+          "statuses": {
+            "totalCredit": "provisional",
+            "itCredit": "provisional"
+          },
+          "evidence": {
+            "totalCredit": {
+              "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
+              "sourceKey": "ExportsImports-Goods.pdf",
+              "retrievedAt": "2026-10-19T21:20:02.523Z",
+              "locator": {
+                "page": 1,
+                "rowLabel": "2. Exports of Services",
+                "x": 27.864,
+                "y": 9.886,
+                "rawValue": "931",
+                "periodHeader": {
+                  "x": 27.084,
+                  "y": 5.649,
+                  "text": "Sep"
+                },
+                "fiscalYearHeader": {
+                  "x": 26.897,
+                  "y": 6.339,
+                  "text": "FY27"
+                }
+              },
+              "rawValue": "931",
+              "sourceUnit": "US$ million",
+              "unit": "US$ million",
+              "scale": 1
+            },
+            "itCredit": {
+              "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
+              "sourceKey": "ExportsImports-Goods.pdf",
+              "retrievedAt": "2026-10-19T21:20:02.523Z",
+              "locator": {
+                "page": 1,
+                "rowLabel": "9. Telecommunications, Computer, and Information Services",
+                "x": 27.864,
+                "y": 16.501,
+                "rawValue": "435",
+                "periodHeader": {
+                  "x": 27.084,
+                  "y": 5.649,
+                  "text": "Sep"
+                },
+                "fiscalYearHeader": {
+                  "x": 26.897,
+                  "y": 6.339,
+                  "text": "FY27"
+                }
+              },
+              "rawValue": "435",
+              "sourceUnit": "US$ million",
+              "unit": "US$ million",
+              "scale": 1
+            }
+          }
+        }
+      ],
       "source": "State Bank of Pakistan",
       "sourceFile": "ExportsImports-Goods.pdf",
       "sourceUrl": "https://www.sbp.org.pk/assets/document/ExportsImports-Goods.pdf"
     },
-    "headlineCoverage": "2026-08",
+    "headlineCoverage": "2026-09",
     "reconciliation": [
       {
         "check": "EBOPS services credit less debit = net",
@@ -3004,9 +3087,9 @@
           "2025-06"
         ],
         "rightEvidence": {
-          "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+          "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
           "sourceKey": "Balancepayment_BPM6.xls",
-          "retrievedAt": "2026-09-30T21:58:00.723Z",
+          "retrievedAt": "2026-10-19T21:19:43.963Z",
           "locator": {
             "sheet": "BPM6_Summary",
             "row": 13,
@@ -3021,20 +3104,20 @@
         "result": "not-comparable",
         "reason": "different-coverage",
         "rightPeriod": [
-          "2025-08",
-          "2025-08"
+          "2025-09",
+          "2025-09"
         ],
         "rightEvidence": {
-          "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+          "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
           "sourceKey": "Balancepayment_BPM6.xls",
-          "retrievedAt": "2026-09-30T21:58:00.723Z",
+          "retrievedAt": "2026-10-19T21:19:43.963Z",
           "locator": {
             "sheet": "BPM6_Summary",
             "row": 13,
             "column": 4,
             "cell": "D13"
           },
-          "rawValue": 677
+          "rawValue": 806
         }
       },
       {
@@ -3046,43 +3129,22 @@
           "2026-06"
         ],
         "rightEvidence": {
-          "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+          "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
           "sourceKey": "Balancepayment_BPM6.xls",
-          "retrievedAt": "2026-09-30T21:58:00.723Z",
+          "retrievedAt": "2026-10-19T21:19:43.963Z",
           "locator": {
             "sheet": "BPM6_Summary",
             "row": 13,
             "column": 5,
             "cell": "E13"
           },
-          "rawValue": 10020
+          "rawValue": 10047
         }
       },
       {
         "check": "Independent SBP BOP totalCredit",
-        "result": "not-comparable",
-        "reason": "different-coverage",
-        "rightPeriod": [
-          "2026-07",
-          "2026-07"
-        ],
-        "rightEvidence": {
-          "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
-          "sourceKey": "Balancepayment_BPM6.xls",
-          "retrievedAt": "2026-09-30T21:58:00.723Z",
-          "locator": {
-            "sheet": "BPM6_Summary",
-            "row": 13,
-            "column": 6,
-            "cell": "F13"
-          },
-          "rawValue": 939
-        }
-      },
-      {
-        "check": "Independent SBP BOP totalCredit",
-        "total": 872,
-        "components": 872,
+        "total": 849,
+        "components": 849,
         "difference": 0,
         "tolerance": 1,
         "result": "matched",
@@ -3090,27 +3152,27 @@
           "derivation": "sum over exact printed BOP window",
           "inputs": [
             {
-              "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335",
+              "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
               "sourceKey": "ExportsImports-Goods.pdf",
-              "retrievedAt": "2026-09-30T21:58:19.141Z",
+              "retrievedAt": "2026-10-19T21:20:02.523Z",
               "locator": {
                 "page": 1,
                 "rowLabel": "2. Exports of Services",
-                "x": 27.864,
+                "x": 25.389,
                 "y": 9.886,
-                "rawValue": "872",
+                "rawValue": "849",
                 "periodHeader": {
-                  "x": 27.062,
+                  "x": 24.587,
                   "y": 5.649,
                   "text": "Aug"
                 },
                 "fiscalYearHeader": {
-                  "x": 26.897,
+                  "x": 24.414,
                   "y": 6.339,
                   "text": "FY27"
                 }
               },
-              "rawValue": "872",
+              "rawValue": "849",
               "sourceUnit": "US$ million",
               "unit": "US$ million",
               "scale": 1
@@ -3118,16 +3180,67 @@
           ]
         },
         "rightEvidence": {
-          "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+          "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
           "sourceKey": "Balancepayment_BPM6.xls",
-          "retrievedAt": "2026-09-30T21:58:00.723Z",
+          "retrievedAt": "2026-10-19T21:19:43.963Z",
+          "locator": {
+            "sheet": "BPM6_Summary",
+            "row": 13,
+            "column": 6,
+            "cell": "F13"
+          },
+          "rawValue": 849
+        }
+      },
+      {
+        "check": "Independent SBP BOP totalCredit",
+        "total": 931,
+        "components": 931,
+        "difference": 0,
+        "tolerance": 1,
+        "result": "matched",
+        "leftEvidence": {
+          "derivation": "sum over exact printed BOP window",
+          "inputs": [
+            {
+              "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
+              "sourceKey": "ExportsImports-Goods.pdf",
+              "retrievedAt": "2026-10-19T21:20:02.523Z",
+              "locator": {
+                "page": 1,
+                "rowLabel": "2. Exports of Services",
+                "x": 27.864,
+                "y": 9.886,
+                "rawValue": "931",
+                "periodHeader": {
+                  "x": 27.084,
+                  "y": 5.649,
+                  "text": "Sep"
+                },
+                "fiscalYearHeader": {
+                  "x": 26.897,
+                  "y": 6.339,
+                  "text": "FY27"
+                }
+              },
+              "rawValue": "931",
+              "sourceUnit": "US$ million",
+              "unit": "US$ million",
+              "scale": 1
+            }
+          ]
+        },
+        "rightEvidence": {
+          "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+          "sourceKey": "Balancepayment_BPM6.xls",
+          "retrievedAt": "2026-10-19T21:19:43.963Z",
           "locator": {
             "sheet": "BPM6_Summary",
             "row": 13,
             "column": 7,
             "cell": "G13"
           },
-          "rawValue": 872
+          "rawValue": 931
         }
       },
       {
@@ -3136,19 +3249,19 @@
         "reason": "different-coverage",
         "rightPeriod": [
           "2025-07",
-          "2025-08"
+          "2025-09"
         ],
         "rightEvidence": {
-          "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+          "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
           "sourceKey": "Balancepayment_BPM6.xls",
-          "retrievedAt": "2026-09-30T21:58:00.723Z",
+          "retrievedAt": "2026-10-19T21:19:43.963Z",
           "locator": {
             "sheet": "BPM6_Summary",
             "row": 13,
             "column": 8,
             "cell": "H13"
           },
-          "rawValue": 1405
+          "rawValue": 2214
         }
       },
       {
@@ -3157,19 +3270,19 @@
         "reason": "different-coverage",
         "rightPeriod": [
           "2026-07",
-          "2026-08"
+          "2026-09"
         ],
         "rightEvidence": {
-          "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+          "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
           "sourceKey": "Balancepayment_BPM6.xls",
-          "retrievedAt": "2026-09-30T21:58:00.723Z",
+          "retrievedAt": "2026-10-19T21:19:43.963Z",
           "locator": {
             "sheet": "BPM6_Summary",
             "row": 13,
             "column": 9,
             "cell": "I13"
           },
-          "rawValue": 1811
+          "rawValue": 2719
         }
       },
       {
@@ -3194,8 +3307,8 @@
           "2026-05"
         ],
         "rightPeriod": [
-          "2025-08",
-          "2025-08"
+          "2025-09",
+          "2025-09"
         ]
       },
       {
@@ -3220,19 +3333,6 @@
           "2026-05"
         ],
         "rightPeriod": [
-          "2026-07",
-          "2026-07"
-        ]
-      },
-      {
-        "check": "EBOPS cumulative services vs independent BOP total",
-        "result": "not-comparable",
-        "reason": "different-coverage",
-        "leftPeriod": [
-          "2025-07",
-          "2026-05"
-        ],
-        "rightPeriod": [
           "2026-08",
           "2026-08"
         ]
@@ -3246,8 +3346,21 @@
           "2026-05"
         ],
         "rightPeriod": [
+          "2026-09",
+          "2026-09"
+        ]
+      },
+      {
+        "check": "EBOPS cumulative services vs independent BOP total",
+        "result": "not-comparable",
+        "reason": "different-coverage",
+        "leftPeriod": [
           "2025-07",
-          "2025-08"
+          "2026-05"
+        ],
+        "rightPeriod": [
+          "2025-07",
+          "2025-09"
         ]
       },
       {
@@ -3260,13 +3373,13 @@
         ],
         "rightPeriod": [
           "2026-07",
-          "2026-08"
+          "2026-09"
         ]
       }
     ],
     "sourceEvidence": {
-      "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797": {
-        "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797",
+      "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af": {
+        "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af",
         "sha256": "8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6",
         "sourceKey": "dt.xls",
         "sourceUrl": "https://archive.sbp.org.pk/ecodata/dt.xls",
@@ -3274,9 +3387,9 @@
         "path": "/source-evidence/8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6.xls",
         "bytes": 1541632,
         "contentType": "application/vnd.ms-excel",
-        "retrievedAt": "2026-09-30T21:58:15.167Z",
-        "parserVersion": "parse-sbp-excel.mjs:sha256:a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a:environment:970297a05ab363c9d54397a83d34cfc9609578a50d28174947479f7795ff3125",
-        "parserPath": "/source-evidence/parser-a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a.txt",
+        "retrievedAt": "2026-10-19T21:19:59.413Z",
+        "parserVersion": "parse-sbp-excel.mjs:sha256:9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61:environment:59d732beee76c28b422afd1ff348106b1d505a74a74ce65bc0e9cecda13b7bba",
+        "parserPath": "/source-evidence/parser-9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61.txt",
         "parserDependencies": [
           {
             "file": "package-lock.json",
@@ -3299,9 +3412,14 @@
             "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
           },
           {
+            "file": "scripts/lib/data-transaction.mjs",
+            "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+            "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+          },
+          {
             "file": "scripts/lib/data-writer.mjs",
-            "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-            "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+            "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+            "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
           },
           {
             "file": "scripts/lib/ingestion-validation.mjs",
@@ -3335,8 +3453,8 @@
           },
           {
             "file": "scripts/lib/services-headline.mjs",
-            "sha256": "cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5",
-            "sourcePath": "/source-evidence/parser-cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5.txt"
+            "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+            "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
           },
           {
             "file": "scripts/lib/sheet-utils.mjs",
@@ -3365,18 +3483,18 @@
           }
         ]
       },
-      "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335": {
-        "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335",
-        "sha256": "a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b",
+      "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f": {
+        "artifactId": "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
+        "sha256": "37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5",
         "sourceKey": "ExportsImports-Goods.pdf",
         "sourceUrl": "https://www.sbp.org.pk/assets/document/ExportsImports-Goods.pdf",
         "responseUrl": "https://www.sbp.org.pk/assets/document/ExportsImports-Goods.pdf",
-        "path": "/source-evidence/a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b.pdf",
-        "bytes": 289433,
+        "path": "/source-evidence/37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5.pdf",
+        "bytes": 288664,
         "contentType": "application/pdf",
-        "retrievedAt": "2026-09-30T21:58:19.141Z",
-        "parserVersion": "parse-sbp-excel.mjs:sha256:a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a:environment:970297a05ab363c9d54397a83d34cfc9609578a50d28174947479f7795ff3125",
-        "parserPath": "/source-evidence/parser-a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a.txt",
+        "retrievedAt": "2026-10-19T21:20:02.523Z",
+        "parserVersion": "parse-sbp-excel.mjs:sha256:9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61:environment:59d732beee76c28b422afd1ff348106b1d505a74a74ce65bc0e9cecda13b7bba",
+        "parserPath": "/source-evidence/parser-9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61.txt",
         "parserDependencies": [
           {
             "file": "package-lock.json",
@@ -3399,9 +3517,14 @@
             "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
           },
           {
+            "file": "scripts/lib/data-transaction.mjs",
+            "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+            "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+          },
+          {
             "file": "scripts/lib/data-writer.mjs",
-            "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-            "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+            "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+            "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
           },
           {
             "file": "scripts/lib/ingestion-validation.mjs",
@@ -3435,8 +3558,8 @@
           },
           {
             "file": "scripts/lib/services-headline.mjs",
-            "sha256": "cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5",
-            "sourcePath": "/source-evidence/parser-cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5.txt"
+            "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+            "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
           },
           {
             "file": "scripts/lib/sheet-utils.mjs",
@@ -3465,18 +3588,18 @@
           }
         ]
       },
-      "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c": {
-        "artifactId": "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
-        "sha256": "c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd",
+      "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1": {
+        "artifactId": "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "sha256": "57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783",
         "sourceKey": "Balancepayment_BPM6.xls",
         "sourceUrl": "https://www.sbp.org.pk/assets/document/Balancepayment_BPM6.xls",
         "responseUrl": "https://www.sbp.org.pk/assets/document/Balancepayment_BPM6.xls",
-        "path": "/source-evidence/c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd.xls",
-        "bytes": 61952,
+        "path": "/source-evidence/57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783.xls",
+        "bytes": 61440,
         "contentType": "application/vnd.ms-excel",
-        "retrievedAt": "2026-09-30T21:58:00.723Z",
-        "parserVersion": "parse-sbp-excel.mjs:sha256:a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a:environment:970297a05ab363c9d54397a83d34cfc9609578a50d28174947479f7795ff3125",
-        "parserPath": "/source-evidence/parser-a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a.txt",
+        "retrievedAt": "2026-10-19T21:19:43.963Z",
+        "parserVersion": "parse-sbp-excel.mjs:sha256:9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61:environment:59d732beee76c28b422afd1ff348106b1d505a74a74ce65bc0e9cecda13b7bba",
+        "parserPath": "/source-evidence/parser-9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61.txt",
         "parserDependencies": [
           {
             "file": "package-lock.json",
@@ -3499,9 +3622,14 @@
             "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
           },
           {
+            "file": "scripts/lib/data-transaction.mjs",
+            "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+            "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+          },
+          {
             "file": "scripts/lib/data-writer.mjs",
-            "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-            "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+            "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+            "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
           },
           {
             "file": "scripts/lib/ingestion-validation.mjs",
@@ -3535,108 +3663,8 @@
           },
           {
             "file": "scripts/lib/services-headline.mjs",
-            "sha256": "cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5",
-            "sourcePath": "/source-evidence/parser-cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5.txt"
-          },
-          {
-            "file": "scripts/lib/sheet-utils.mjs",
-            "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
-            "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
-          },
-          {
-            "file": "scripts/lib/source-docs.mjs",
-            "sha256": "c3e72a518d4434f7582f60f4e060a1d0c05d9f5b12fdc1afc5a73cfa3e2f0ab1",
-            "sourcePath": "/source-evidence/parser-c3e72a518d4434f7582f60f4e060a1d0c05d9f5b12fdc1afc5a73cfa3e2f0ab1.txt"
-          },
-          {
-            "file": "scripts/lib/source-evidence.mjs",
-            "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
-            "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
-          },
-          {
-            "file": "scripts/pdf-text.mjs",
-            "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
-            "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
-          },
-          {
-            "file": "scripts/update-fbr.mjs",
-            "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
-            "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
-          }
-        ]
-      },
-      "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:3c1462d18012": {
-        "artifactId": "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:3c1462d18012",
-        "sha256": "a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b",
-        "sourceKey": "ExportsImports-Goods.pdf",
-        "sourceUrl": "https://www.sbp.org.pk/assets/document/ExportsImports-Goods.pdf",
-        "responseUrl": "https://www.sbp.org.pk/assets/document/ExportsImports-Goods.pdf",
-        "path": "/source-evidence/a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b.pdf",
-        "bytes": 289433,
-        "contentType": "application/pdf",
-        "retrievedAt": "2026-09-30T21:51:34.081Z",
-        "parserVersion": "parse-sbp-excel.mjs:sha256:6f96577499bd015f9d037b620afa2e2209a3c770df2019a1ed240cb3e1a461ed:environment:970297a05ab363c9d54397a83d34cfc9609578a50d28174947479f7795ff3125",
-        "parserPath": "/source-evidence/parser-6f96577499bd015f9d037b620afa2e2209a3c770df2019a1ed240cb3e1a461ed.txt",
-        "parserDependencies": [
-          {
-            "file": "package-lock.json",
-            "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
-            "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
-          },
-          {
-            "file": "package.json",
-            "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
-            "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
-          },
-          {
-            "file": "scripts/data-catalog.mjs",
-            "sha256": "26d33dcbb6726e8f81c50953a6803275cb4d99aeefbed5f2c59389fd6ab25246",
-            "sourcePath": "/source-evidence/parser-26d33dcbb6726e8f81c50953a6803275cb4d99aeefbed5f2c59389fd6ab25246.txt"
-          },
-          {
-            "file": "scripts/enforce-publication-policy.mjs",
-            "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
-            "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
-          },
-          {
-            "file": "scripts/lib/data-writer.mjs",
-            "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-            "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
-          },
-          {
-            "file": "scripts/lib/ingestion-validation.mjs",
-            "sha256": "82ebfac64a4f74671e077fcc3cc2709f096f1d30d2e9f9150b1fa6ef84a7bdd7",
-            "sourcePath": "/source-evidence/parser-82ebfac64a4f74671e077fcc3cc2709f096f1d30d2e9f9150b1fa6ef84a7bdd7.txt"
-          },
-          {
-            "file": "scripts/lib/provenance-store.mjs",
-            "sha256": "2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6",
-            "sourcePath": "/source-evidence/parser-2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6.txt"
-          },
-          {
-            "file": "scripts/lib/publication-policy.mjs",
-            "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
-            "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
-          },
-          {
-            "file": "scripts/lib/release-calendar.mjs",
-            "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
-            "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
-          },
-          {
-            "file": "scripts/lib/reserves-parser.mjs",
-            "sha256": "7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489",
-            "sourcePath": "/source-evidence/parser-7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489.txt"
-          },
-          {
-            "file": "scripts/lib/sbp-resolvers.mjs",
-            "sha256": "cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59",
-            "sourcePath": "/source-evidence/parser-cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59.txt"
-          },
-          {
-            "file": "scripts/lib/services-headline.mjs",
-            "sha256": "cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5",
-            "sourcePath": "/source-evidence/parser-cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5.txt"
+            "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+            "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
           },
           {
             "file": "scripts/lib/sheet-utils.mjs",

@@ -1,7 +1,7 @@
 {
   "dataSource": "World Bank Open Data API (official WDI indicators)",
   "sourceUrl": "https://data.worldbank.org",
-  "lastUpdated": "2026-09-30",
+  "lastUpdated": "2026-10-19",
   "latestObservation": "2025",
   "countries": [
     {
@@ -42,16 +42,16 @@
       "higherIsGood": true,
       "whyItMatters": "Shows how quickly real output is expanding after inflation.",
       "evidence": {
-        "artifactId": "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986",
-        "sha256": "9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3",
+        "artifactId": "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3",
+        "sha256": "60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8",
         "sourceKey": "NY.GDP.MKTP.KD.ZG",
         "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
         "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
-        "path": "/source-evidence/9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3.json",
+        "path": "/source-evidence/60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8.json",
         "bytes": 99496,
         "contentType": "application/json;charset=utf-8",
-        "retrievedAt": "2026-09-30T21:43:15.653Z",
-        "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+        "retrievedAt": "2026-10-19T21:21:08.901Z",
+        "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
         "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
         "parserDependencies": [
           {
@@ -66,8 +66,8 @@
           },
           {
             "file": "scripts/lib/data-writer.mjs",
-            "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-            "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+            "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+            "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
           },
           {
             "file": "scripts/lib/source-evidence.mjs",
@@ -86,16 +86,16 @@
           "rawValue": 3.69842668749033,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986",
-            "sha256": "9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3",
+            "artifactId": "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3",
+            "sha256": "60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8",
             "sourceKey": "NY.GDP.MKTP.KD.ZG",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
-            "path": "/source-evidence/9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3.json",
+            "path": "/source-evidence/60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8.json",
             "bytes": 99496,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.653Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:08.901Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -110,8 +110,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -134,16 +134,16 @@
           "rawValue": 7.56666179284244,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986",
-            "sha256": "9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3",
+            "artifactId": "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3",
+            "sha256": "60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8",
             "sourceKey": "NY.GDP.MKTP.KD.ZG",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
-            "path": "/source-evidence/9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3.json",
+            "path": "/source-evidence/60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8.json",
             "bytes": 99496,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.653Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:08.901Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -158,8 +158,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -182,16 +182,16 @@
           "rawValue": 3.48990671836833,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986",
-            "sha256": "9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3",
+            "artifactId": "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3",
+            "sha256": "60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8",
             "sourceKey": "NY.GDP.MKTP.KD.ZG",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
-            "path": "/source-evidence/9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3.json",
+            "path": "/source-evidence/60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8.json",
             "bytes": 99496,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.653Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:08.901Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -206,8 +206,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -230,16 +230,16 @@
           "rawValue": 4.9534339114043,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986",
-            "sha256": "9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3",
+            "artifactId": "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3",
+            "sha256": "60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8",
             "sourceKey": "NY.GDP.MKTP.KD.ZG",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
-            "path": "/source-evidence/9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3.json",
+            "path": "/source-evidence/60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8.json",
             "bytes": 99496,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.653Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:08.901Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -254,8 +254,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -278,16 +278,16 @@
           "rawValue": 4.39201068570188,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986",
-            "sha256": "9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3",
+            "artifactId": "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3",
+            "sha256": "60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8",
             "sourceKey": "NY.GDP.MKTP.KD.ZG",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
-            "path": "/source-evidence/9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3.json",
+            "path": "/source-evidence/60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8.json",
             "bytes": 99496,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.653Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:08.901Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -302,8 +302,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -326,16 +326,16 @@
           "rawValue": 3.60462514082589,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986",
-            "sha256": "9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3",
+            "artifactId": "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3",
+            "sha256": "60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8",
             "sourceKey": "NY.GDP.MKTP.KD.ZG",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
-            "path": "/source-evidence/9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3.json",
+            "path": "/source-evidence/60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8.json",
             "bytes": 99496,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.653Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:08.901Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -350,8 +350,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -374,16 +374,16 @@
           "rawValue": 8.01882998978245,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986",
-            "sha256": "9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3",
+            "artifactId": "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3",
+            "sha256": "60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8",
             "sourceKey": "NY.GDP.MKTP.KD.ZG",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
-            "path": "/source-evidence/9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3.json",
+            "path": "/source-evidence/60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8.json",
             "bytes": 99496,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.653Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:08.901Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -398,8 +398,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -424,16 +424,16 @@
       "higherIsGood": false,
       "whyItMatters": "High inflation erodes purchasing power and often forces tighter monetary policy.",
       "evidence": {
-        "artifactId": "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
-        "sha256": "668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a",
+        "artifactId": "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+        "sha256": "a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd",
         "sourceKey": "FP.CPI.TOTL.ZG",
         "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
         "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
-        "path": "/source-evidence/668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a.json",
-        "bytes": 105109,
+        "path": "/source-evidence/a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd.json",
+        "bytes": 105111,
         "contentType": "application/json;charset=utf-8",
-        "retrievedAt": "2026-09-30T21:43:15.777Z",
-        "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+        "retrievedAt": "2026-10-19T21:21:09.067Z",
+        "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
         "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
         "parserDependencies": [
           {
@@ -448,8 +448,8 @@
           },
           {
             "file": "scripts/lib/data-writer.mjs",
-            "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-            "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+            "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+            "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
           },
           {
             "file": "scripts/lib/source-evidence.mjs",
@@ -465,19 +465,19 @@
           "countryName": "Pakistan",
           "year": 2025,
           "value": 3.55,
-          "rawValue": 3.54555214890893,
+          "rawValue": 3.54555214890892,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
-            "sha256": "668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a",
+            "artifactId": "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+            "sha256": "a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd",
             "sourceKey": "FP.CPI.TOTL.ZG",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
-            "path": "/source-evidence/668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a.json",
-            "bytes": 105109,
+            "path": "/source-evidence/a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd.json",
+            "bytes": 105111,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.777Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.067Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -492,8 +492,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -516,16 +516,16 @@
           "rawValue": 2.39884954182294,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
-            "sha256": "668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a",
+            "artifactId": "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+            "sha256": "a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd",
             "sourceKey": "FP.CPI.TOTL.ZG",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
-            "path": "/source-evidence/668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a.json",
-            "bytes": 105109,
+            "path": "/source-evidence/a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd.json",
+            "bytes": 105111,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.777Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.067Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -540,8 +540,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -564,16 +564,16 @@
           "rawValue": 8.7687628116114,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
-            "sha256": "668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a",
+            "artifactId": "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+            "sha256": "a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd",
             "sourceKey": "FP.CPI.TOTL.ZG",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
-            "path": "/source-evidence/668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a.json",
-            "bytes": 105109,
+            "path": "/source-evidence/a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd.json",
+            "bytes": 105111,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.777Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.067Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -588,8 +588,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -609,19 +609,19 @@
           "countryName": "Sri Lanka",
           "year": 2025,
           "value": -4.76,
-          "rawValue": -4.76386036960983,
+          "rawValue": -4.76386036960982,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
-            "sha256": "668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a",
+            "artifactId": "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+            "sha256": "a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd",
             "sourceKey": "FP.CPI.TOTL.ZG",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
-            "path": "/source-evidence/668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a.json",
-            "bytes": 105109,
+            "path": "/source-evidence/a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd.json",
+            "bytes": 105111,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.777Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.067Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -636,8 +636,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -657,19 +657,19 @@
           "countryName": "Egypt",
           "year": 2025,
           "value": 14.07,
-          "rawValue": 14.0735136645934,
+          "rawValue": 14.0735136645933,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
-            "sha256": "668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a",
+            "artifactId": "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+            "sha256": "a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd",
             "sourceKey": "FP.CPI.TOTL.ZG",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
-            "path": "/source-evidence/668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a.json",
-            "bytes": 105109,
+            "path": "/source-evidence/a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd.json",
+            "bytes": 105111,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.777Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.067Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -684,8 +684,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -705,19 +705,19 @@
           "countryName": "Türkiye",
           "year": 2025,
           "value": 34.88,
-          "rawValue": 34.8811629820306,
+          "rawValue": 34.8811700293777,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
-            "sha256": "668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a",
+            "artifactId": "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+            "sha256": "a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd",
             "sourceKey": "FP.CPI.TOTL.ZG",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
-            "path": "/source-evidence/668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a.json",
-            "bytes": 105109,
+            "path": "/source-evidence/a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd.json",
+            "bytes": 105111,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.777Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.067Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -732,8 +732,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -753,19 +753,19 @@
           "countryName": "Vietnam",
           "year": 2025,
           "value": 3.31,
-          "rawValue": 3.3099931421974,
+          "rawValue": 3.30999314219739,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
-            "sha256": "668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a",
+            "artifactId": "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+            "sha256": "a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd",
             "sourceKey": "FP.CPI.TOTL.ZG",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
-            "path": "/source-evidence/668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a.json",
-            "bytes": 105109,
+            "path": "/source-evidence/a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd.json",
+            "bytes": 105111,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.777Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.067Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -780,8 +780,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -806,16 +806,16 @@
       "higherIsGood": true,
       "whyItMatters": "Export intensity is a proxy for foreign-exchange earning capacity.",
       "evidence": {
-        "artifactId": "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
-        "sha256": "7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac",
+        "artifactId": "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+        "sha256": "1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74",
         "sourceKey": "NE.EXP.GNFS.ZS",
         "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
         "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
-        "path": "/source-evidence/7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac.json",
+        "path": "/source-evidence/1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74.json",
         "bytes": 106857,
         "contentType": "application/json;charset=utf-8",
-        "retrievedAt": "2026-09-30T21:43:15.883Z",
-        "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+        "retrievedAt": "2026-10-19T21:21:09.237Z",
+        "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
         "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
         "parserDependencies": [
           {
@@ -830,8 +830,8 @@
           },
           {
             "file": "scripts/lib/data-writer.mjs",
-            "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-            "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+            "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+            "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
           },
           {
             "file": "scripts/lib/source-evidence.mjs",
@@ -850,16 +850,16 @@
           "rawValue": 9.98520671042165,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
-            "sha256": "7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac",
+            "artifactId": "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+            "sha256": "1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74",
             "sourceKey": "NE.EXP.GNFS.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac.json",
+            "path": "/source-evidence/1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74.json",
             "bytes": 106857,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.883Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.237Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -874,8 +874,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -898,16 +898,16 @@
           "rawValue": 22.2630410669804,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
-            "sha256": "7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac",
+            "artifactId": "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+            "sha256": "1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74",
             "sourceKey": "NE.EXP.GNFS.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac.json",
+            "path": "/source-evidence/1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74.json",
             "bytes": 106857,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.883Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.237Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -922,8 +922,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -946,16 +946,16 @@
           "rawValue": 11.1161085689856,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
-            "sha256": "7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac",
+            "artifactId": "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+            "sha256": "1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74",
             "sourceKey": "NE.EXP.GNFS.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac.json",
+            "path": "/source-evidence/1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74.json",
             "bytes": 106857,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.883Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.237Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -970,8 +970,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -994,16 +994,16 @@
           "rawValue": 18.9673796128721,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
-            "sha256": "7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac",
+            "artifactId": "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+            "sha256": "1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74",
             "sourceKey": "NE.EXP.GNFS.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac.json",
+            "path": "/source-evidence/1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74.json",
             "bytes": 106857,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.883Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.237Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1018,8 +1018,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1042,16 +1042,16 @@
           "rawValue": 19.8200284513845,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
-            "sha256": "7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac",
+            "artifactId": "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+            "sha256": "1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74",
             "sourceKey": "NE.EXP.GNFS.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac.json",
+            "path": "/source-evidence/1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74.json",
             "bytes": 106857,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.883Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.237Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1066,8 +1066,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1090,16 +1090,16 @@
           "rawValue": 24.8497719904256,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
-            "sha256": "7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac",
+            "artifactId": "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+            "sha256": "1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74",
             "sourceKey": "NE.EXP.GNFS.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac.json",
+            "path": "/source-evidence/1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74.json",
             "bytes": 106857,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.883Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.237Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1114,8 +1114,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1138,16 +1138,16 @@
           "rawValue": 98.2444078637672,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
-            "sha256": "7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac",
+            "artifactId": "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+            "sha256": "1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74",
             "sourceKey": "NE.EXP.GNFS.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac.json",
+            "path": "/source-evidence/1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74.json",
             "bytes": 106857,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:15.883Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.237Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1162,8 +1162,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1188,16 +1188,16 @@
       "higherIsGood": true,
       "whyItMatters": "Import-cover months indicate the external buffer available during FX stress.",
       "evidence": {
-        "artifactId": "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
-        "sha256": "65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47",
+        "artifactId": "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+        "sha256": "f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271",
         "sourceKey": "FI.RES.TOTL.MO",
         "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
         "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
-        "path": "/source-evidence/65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47.json",
-        "bytes": 103356,
+        "path": "/source-evidence/f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271.json",
+        "bytes": 103375,
         "contentType": "application/json;charset=utf-8",
-        "retrievedAt": "2026-09-30T21:43:16.003Z",
-        "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+        "retrievedAt": "2026-10-19T21:21:09.348Z",
+        "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
         "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
         "parserDependencies": [
           {
@@ -1212,8 +1212,8 @@
           },
           {
             "file": "scripts/lib/data-writer.mjs",
-            "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-            "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+            "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+            "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
           },
           {
             "file": "scripts/lib/source-evidence.mjs",
@@ -1229,19 +1229,19 @@
           "countryName": "Pakistan",
           "year": 2025,
           "value": 3.76,
-          "rawValue": 3.75530612751488,
+          "rawValue": 3.75530612459722,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
-            "sha256": "65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47",
+            "artifactId": "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+            "sha256": "f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271",
             "sourceKey": "FI.RES.TOTL.MO",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
-            "path": "/source-evidence/65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47.json",
-            "bytes": 103356,
+            "path": "/source-evidence/f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271.json",
+            "bytes": 103375,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.003Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.348Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1256,8 +1256,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1276,20 +1276,20 @@
           "countryCode": "IND",
           "countryName": "India",
           "year": 2025,
-          "value": 7.88,
-          "rawValue": 7.8761457217327,
+          "value": 7.85,
+          "rawValue": 7.85087469673437,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
-            "sha256": "65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47",
+            "artifactId": "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+            "sha256": "f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271",
             "sourceKey": "FI.RES.TOTL.MO",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
-            "path": "/source-evidence/65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47.json",
-            "bytes": 103356,
+            "path": "/source-evidence/f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271.json",
+            "bytes": 103375,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.003Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.348Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1304,8 +1304,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1325,19 +1325,19 @@
           "countryName": "Bangladesh",
           "year": 2025,
           "value": 3.91,
-          "rawValue": 3.91092137452087,
+          "rawValue": 3.91206738611618,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
-            "sha256": "65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47",
+            "artifactId": "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+            "sha256": "f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271",
             "sourceKey": "FI.RES.TOTL.MO",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
-            "path": "/source-evidence/65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47.json",
-            "bytes": 103356,
+            "path": "/source-evidence/f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271.json",
+            "bytes": 103375,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.003Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.348Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1352,8 +1352,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1372,20 +1372,20 @@
           "countryCode": "LKA",
           "countryName": "Sri Lanka",
           "year": 2024,
-          "value": 2.86,
-          "rawValue": 2.86493580597895,
+          "value": 2.87,
+          "rawValue": 2.86510891041574,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
-            "sha256": "65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47",
+            "artifactId": "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+            "sha256": "f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271",
             "sourceKey": "FI.RES.TOTL.MO",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
-            "path": "/source-evidence/65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47.json",
-            "bytes": 103356,
+            "path": "/source-evidence/f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271.json",
+            "bytes": 103375,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.003Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.348Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1400,8 +1400,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1424,16 +1424,16 @@
           "rawValue": 4.35960492991794,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
-            "sha256": "65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47",
+            "artifactId": "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+            "sha256": "f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271",
             "sourceKey": "FI.RES.TOTL.MO",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
-            "path": "/source-evidence/65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47.json",
-            "bytes": 103356,
+            "path": "/source-evidence/f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271.json",
+            "bytes": 103375,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.003Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.348Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1448,8 +1448,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1467,21 +1467,21 @@
         {
           "countryCode": "TUR",
           "countryName": "Türkiye",
-          "year": 2024,
-          "value": 4.73,
-          "rawValue": 4.72961263910876,
+          "year": 2025,
+          "value": 5.13,
+          "rawValue": 5.127654800312,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
-            "sha256": "65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47",
+            "artifactId": "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+            "sha256": "f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271",
             "sourceKey": "FI.RES.TOTL.MO",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
-            "path": "/source-evidence/65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47.json",
-            "bytes": 103356,
+            "path": "/source-evidence/f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271.json",
+            "bytes": 103375,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.003Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.348Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1496,8 +1496,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1508,28 +1508,28 @@
             "locator": {
               "countryCode": "TUR",
               "indicator": "FI.RES.TOTL.MO",
-              "observationDate": "2024"
+              "observationDate": "2025"
             }
           }
         },
         {
           "countryCode": "VNM",
           "countryName": "Vietnam",
-          "year": 2024,
-          "value": 2.37,
-          "rawValue": 2.37407817485002,
+          "year": 2025,
+          "value": 2.08,
+          "rawValue": 2.08102376091032,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
-            "sha256": "65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47",
+            "artifactId": "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+            "sha256": "f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271",
             "sourceKey": "FI.RES.TOTL.MO",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
-            "path": "/source-evidence/65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47.json",
-            "bytes": 103356,
+            "path": "/source-evidence/f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271.json",
+            "bytes": 103375,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.003Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.348Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1544,8 +1544,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1556,7 +1556,7 @@
             "locator": {
               "countryCode": "VNM",
               "indicator": "FI.RES.TOTL.MO",
-              "observationDate": "2024"
+              "observationDate": "2025"
             }
           }
         }
@@ -1570,16 +1570,16 @@
       "higherIsGood": true,
       "whyItMatters": "Persistent deficits increase dependence on financing and rollovers.",
       "evidence": {
-        "artifactId": "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
-        "sha256": "f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687",
+        "artifactId": "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+        "sha256": "b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2",
         "sourceKey": "BN.CAB.XOKA.GD.ZS",
         "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
         "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
-        "path": "/source-evidence/f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687.json",
-        "bytes": 104629,
+        "path": "/source-evidence/b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2.json",
+        "bytes": 104656,
         "contentType": "application/json;charset=utf-8",
-        "retrievedAt": "2026-09-30T21:43:16.083Z",
-        "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+        "retrievedAt": "2026-10-19T21:21:09.485Z",
+        "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
         "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
         "parserDependencies": [
           {
@@ -1594,8 +1594,8 @@
           },
           {
             "file": "scripts/lib/data-writer.mjs",
-            "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-            "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+            "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+            "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
           },
           {
             "file": "scripts/lib/source-evidence.mjs",
@@ -1611,19 +1611,19 @@
           "countryName": "Pakistan",
           "year": 2025,
           "value": -0.11,
-          "rawValue": -0.109990064562897,
+          "rawValue": -0.109990047825719,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
-            "sha256": "f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687",
+            "artifactId": "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+            "sha256": "b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2",
             "sourceKey": "BN.CAB.XOKA.GD.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687.json",
-            "bytes": 104629,
+            "path": "/source-evidence/b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2.json",
+            "bytes": 104656,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.083Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.485Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1638,8 +1638,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1658,20 +1658,20 @@
           "countryCode": "IND",
           "countryName": "India",
           "year": 2025,
-          "value": -0.42,
-          "rawValue": -0.416854153498652,
+          "value": -0.51,
+          "rawValue": -0.511308076227287,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
-            "sha256": "f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687",
+            "artifactId": "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+            "sha256": "b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2",
             "sourceKey": "BN.CAB.XOKA.GD.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687.json",
-            "bytes": 104629,
+            "path": "/source-evidence/b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2.json",
+            "bytes": 104656,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.083Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.485Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1686,8 +1686,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1706,20 +1706,20 @@
           "countryCode": "BGD",
           "countryName": "Bangladesh",
           "year": 2025,
-          "value": -0.05,
-          "rawValue": -0.0524732355435052,
+          "value": -0.04,
+          "rawValue": -0.0445219313220335,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
-            "sha256": "f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687",
+            "artifactId": "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+            "sha256": "b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2",
             "sourceKey": "BN.CAB.XOKA.GD.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687.json",
-            "bytes": 104629,
+            "path": "/source-evidence/b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2.json",
+            "bytes": 104656,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.083Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.485Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1734,8 +1734,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1753,21 +1753,21 @@
         {
           "countryCode": "LKA",
           "countryName": "Sri Lanka",
-          "year": 2024,
-          "value": 1.21,
-          "rawValue": 1.21048332599166,
+          "year": 2025,
+          "value": 1.58,
+          "rawValue": 1.57989637194729,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
-            "sha256": "f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687",
+            "artifactId": "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+            "sha256": "b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2",
             "sourceKey": "BN.CAB.XOKA.GD.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687.json",
-            "bytes": 104629,
+            "path": "/source-evidence/b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2.json",
+            "bytes": 104656,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.083Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.485Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1782,8 +1782,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1794,7 +1794,7 @@
             "locator": {
               "countryCode": "LKA",
               "indicator": "BN.CAB.XOKA.GD.ZS",
-              "observationDate": "2024"
+              "observationDate": "2025"
             }
           }
         },
@@ -1806,16 +1806,16 @@
           "rawValue": -3.81547628555514,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
-            "sha256": "f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687",
+            "artifactId": "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+            "sha256": "b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2",
             "sourceKey": "BN.CAB.XOKA.GD.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687.json",
-            "bytes": 104629,
+            "path": "/source-evidence/b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2.json",
+            "bytes": 104656,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.083Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.485Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1830,8 +1830,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1849,21 +1849,21 @@
         {
           "countryCode": "TUR",
           "countryName": "Türkiye",
-          "year": 2024,
-          "value": -0.77,
-          "rawValue": -0.766008235540632,
+          "year": 2025,
+          "value": -1.9,
+          "rawValue": -1.89933817058389,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
-            "sha256": "f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687",
+            "artifactId": "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+            "sha256": "b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2",
             "sourceKey": "BN.CAB.XOKA.GD.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687.json",
-            "bytes": 104629,
+            "path": "/source-evidence/b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2.json",
+            "bytes": 104656,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.083Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.485Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1878,8 +1878,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1890,28 +1890,28 @@
             "locator": {
               "countryCode": "TUR",
               "indicator": "BN.CAB.XOKA.GD.ZS",
-              "observationDate": "2024"
+              "observationDate": "2025"
             }
           }
         },
         {
           "countryCode": "VNM",
           "countryName": "Vietnam",
-          "year": 2024,
-          "value": 6.33,
-          "rawValue": 6.33496605552948,
+          "year": 2025,
+          "value": 6.44,
+          "rawValue": 6.43776554908569,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
-            "sha256": "f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687",
+            "artifactId": "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+            "sha256": "b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2",
             "sourceKey": "BN.CAB.XOKA.GD.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687.json",
-            "bytes": 104629,
+            "path": "/source-evidence/b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2.json",
+            "bytes": 104656,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.083Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.485Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -1926,8 +1926,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -1938,7 +1938,7 @@
             "locator": {
               "countryCode": "VNM",
               "indicator": "BN.CAB.XOKA.GD.ZS",
-              "observationDate": "2024"
+              "observationDate": "2025"
             }
           }
         }
@@ -1952,16 +1952,16 @@
       "higherIsGood": true,
       "whyItMatters": "Tax-to-GDP indicates the state capacity available to fund services and debt costs.",
       "evidence": {
-        "artifactId": "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
-        "sha256": "20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179",
+        "artifactId": "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+        "sha256": "f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7",
         "sourceKey": "GC.TAX.TOTL.GD.ZS",
         "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=20000",
         "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=20000",
-        "path": "/source-evidence/20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179.json",
+        "path": "/source-evidence/f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7.json",
         "bytes": 96950,
         "contentType": "application/json;charset=utf-8",
-        "retrievedAt": "2026-09-30T21:43:16.176Z",
-        "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+        "retrievedAt": "2026-10-19T21:21:09.637Z",
+        "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
         "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
         "parserDependencies": [
           {
@@ -1976,8 +1976,8 @@
           },
           {
             "file": "scripts/lib/data-writer.mjs",
-            "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-            "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+            "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+            "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
           },
           {
             "file": "scripts/lib/source-evidence.mjs",
@@ -2002,16 +2002,16 @@
           "rawValue": 6.93372148022965,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
-            "sha256": "20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179",
+            "artifactId": "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+            "sha256": "f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7",
             "sourceKey": "GC.TAX.TOTL.GD.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179.json",
+            "path": "/source-evidence/f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7.json",
             "bytes": 96950,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.176Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.637Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -2026,8 +2026,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -2050,16 +2050,16 @@
           "rawValue": 7.64236301017901,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
-            "sha256": "20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179",
+            "artifactId": "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+            "sha256": "f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7",
             "sourceKey": "GC.TAX.TOTL.GD.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179.json",
+            "path": "/source-evidence/f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7.json",
             "bytes": 96950,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.176Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.637Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -2074,8 +2074,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -2098,16 +2098,16 @@
           "rawValue": 9.87891768094967,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
-            "sha256": "20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179",
+            "artifactId": "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+            "sha256": "f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7",
             "sourceKey": "GC.TAX.TOTL.GD.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179.json",
+            "path": "/source-evidence/f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7.json",
             "bytes": 96950,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.176Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.637Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -2122,8 +2122,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -2146,16 +2146,16 @@
           "rawValue": 12.5192110970171,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
-            "sha256": "20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179",
+            "artifactId": "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+            "sha256": "f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7",
             "sourceKey": "GC.TAX.TOTL.GD.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179.json",
+            "path": "/source-evidence/f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7.json",
             "bytes": 96950,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.176Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.637Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -2170,8 +2170,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -2194,16 +2194,16 @@
           "rawValue": 17.6239296509985,
           "status": "not-stated",
           "evidence": {
-            "artifactId": "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
-            "sha256": "20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179",
+            "artifactId": "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+            "sha256": "f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7",
             "sourceKey": "GC.TAX.TOTL.GD.ZS",
             "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=20000",
             "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=20000",
-            "path": "/source-evidence/20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179.json",
+            "path": "/source-evidence/f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7.json",
             "bytes": 96950,
             "contentType": "application/json;charset=utf-8",
-            "retrievedAt": "2026-09-30T21:43:16.176Z",
-            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:0009125f91c94e5baaaf14cde0f7999cee249c1401a59e36a5caf8d466f64175",
+            "retrievedAt": "2026-10-19T21:21:09.637Z",
+            "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
             "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
             "parserDependencies": [
               {
@@ -2218,8 +2218,8 @@
               },
               {
                 "file": "scripts/lib/data-writer.mjs",
-                "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-                "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+                "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+                "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
               },
               {
                 "file": "scripts/lib/source-evidence.mjs",
@@ -2244,5 +2244,5 @@
     }
   ],
   "methodologyNote": "Peer comparison values are the latest non-null annual World Development Indicators observation available for each country and indicator. Years can differ by country because official annual data is released at different times.",
-  "lastChecked": "2026-09-30"
+  "lastChecked": "2026-10-21"
 }

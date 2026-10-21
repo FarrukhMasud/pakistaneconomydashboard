@@ -1,8 +1,1825 @@
 {
-  "generatedAt": "2026-09-30T22:09:51.950Z",
+  "generatedAt": "2026-10-21T18:23:22.298Z",
   "description": "Every restatement of a previously published figure. Pakistani official statistics are routinely revised from provisional to final; this log preserves what changed, when, and by how much.",
-  "entryCount": 861,
+  "entryCount": 928,
   "entries": [
+    {
+      "date": "2026-10-21",
+      "dataset": "remittances",
+      "path": "monthly[date=2026-06].total",
+      "from": 3474.556764,
+      "to": 3473.776432,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0010:e7f8c856cf2c6a4c898b5a4b046f72f155294206f82fd1747f904134e8ed83cd:8bdfa92afe5f",
+        "TS_GP_BOP_WR_M.WR0020:6b660cea38c6135e71f2dea203dd3963a4cf2827f969406ddbf5c65d9c628eac:3f1d03ab0e19",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0030:745111b353b1c08f9352cd467d1d3a60b2ecec90c79b60a9d665d23185b38281:4f3f6aaa32a7",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0040:82be6097dfb721a99e23269b7c5403c17b9bfd74bbb5e9ed9833feedeae670cc:9e6ece3dba21",
+        "TS_GP_BOP_WR_M.WR0050:0f62b923509817bba94081c1162487944e05bd4eebd7ab714de339fb6fe28f96:0e6ac29230a1",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0100:f31c937ffa3b04db43cab0580497fc2abf1392c701b64e3944d72fd5df5589b8:4b3d062589bd",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219",
+        "TS_GP_BOP_WR_M.WR0150:b8350c0918a873247541f45af6326c0285310f59440c895f7fb57712e90ccc64:615dfb61c7b2"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "remittances",
+      "path": "monthly[date=2026-06].uae",
+      "from": 792.1692577,
+      "to": 791.3889258,
+      "changePct": -0.1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0010:e7f8c856cf2c6a4c898b5a4b046f72f155294206f82fd1747f904134e8ed83cd:8bdfa92afe5f",
+        "TS_GP_BOP_WR_M.WR0020:6b660cea38c6135e71f2dea203dd3963a4cf2827f969406ddbf5c65d9c628eac:3f1d03ab0e19",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0030:745111b353b1c08f9352cd467d1d3a60b2ecec90c79b60a9d665d23185b38281:4f3f6aaa32a7",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0040:82be6097dfb721a99e23269b7c5403c17b9bfd74bbb5e9ed9833feedeae670cc:9e6ece3dba21",
+        "TS_GP_BOP_WR_M.WR0050:0f62b923509817bba94081c1162487944e05bd4eebd7ab714de339fb6fe28f96:0e6ac29230a1",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0100:f31c937ffa3b04db43cab0580497fc2abf1392c701b64e3944d72fd5df5589b8:4b3d062589bd",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219",
+        "TS_GP_BOP_WR_M.WR0150:b8350c0918a873247541f45af6326c0285310f59440c895f7fb57712e90ccc64:615dfb61c7b2"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "remittances",
+      "path": "monthly[date=2026-08].total",
+      "from": 3656.33767,
+      "to": 3656.816978,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0010:e7f8c856cf2c6a4c898b5a4b046f72f155294206f82fd1747f904134e8ed83cd:8bdfa92afe5f",
+        "TS_GP_BOP_WR_M.WR0020:6b660cea38c6135e71f2dea203dd3963a4cf2827f969406ddbf5c65d9c628eac:3f1d03ab0e19",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0030:745111b353b1c08f9352cd467d1d3a60b2ecec90c79b60a9d665d23185b38281:4f3f6aaa32a7",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0040:82be6097dfb721a99e23269b7c5403c17b9bfd74bbb5e9ed9833feedeae670cc:9e6ece3dba21",
+        "TS_GP_BOP_WR_M.WR0050:0f62b923509817bba94081c1162487944e05bd4eebd7ab714de339fb6fe28f96:0e6ac29230a1",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0100:f31c937ffa3b04db43cab0580497fc2abf1392c701b64e3944d72fd5df5589b8:4b3d062589bd",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219",
+        "TS_GP_BOP_WR_M.WR0150:b8350c0918a873247541f45af6326c0285310f59440c895f7fb57712e90ccc64:615dfb61c7b2"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "remittances",
+      "path": "monthly[date=2026-08].saudiArabia",
+      "from": 873.4537536,
+      "to": 873.5213128,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0010:e7f8c856cf2c6a4c898b5a4b046f72f155294206f82fd1747f904134e8ed83cd:8bdfa92afe5f",
+        "TS_GP_BOP_WR_M.WR0020:6b660cea38c6135e71f2dea203dd3963a4cf2827f969406ddbf5c65d9c628eac:3f1d03ab0e19",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0030:745111b353b1c08f9352cd467d1d3a60b2ecec90c79b60a9d665d23185b38281:4f3f6aaa32a7",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0040:82be6097dfb721a99e23269b7c5403c17b9bfd74bbb5e9ed9833feedeae670cc:9e6ece3dba21",
+        "TS_GP_BOP_WR_M.WR0050:0f62b923509817bba94081c1162487944e05bd4eebd7ab714de339fb6fe28f96:0e6ac29230a1",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0100:f31c937ffa3b04db43cab0580497fc2abf1392c701b64e3944d72fd5df5589b8:4b3d062589bd",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219",
+        "TS_GP_BOP_WR_M.WR0150:b8350c0918a873247541f45af6326c0285310f59440c895f7fb57712e90ccc64:615dfb61c7b2"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "remittances",
+      "path": "monthly[date=2026-08].uae",
+      "from": 749.8368421,
+      "to": 749.8336128,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0010:e7f8c856cf2c6a4c898b5a4b046f72f155294206f82fd1747f904134e8ed83cd:8bdfa92afe5f",
+        "TS_GP_BOP_WR_M.WR0020:6b660cea38c6135e71f2dea203dd3963a4cf2827f969406ddbf5c65d9c628eac:3f1d03ab0e19",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0030:745111b353b1c08f9352cd467d1d3a60b2ecec90c79b60a9d665d23185b38281:4f3f6aaa32a7",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0040:82be6097dfb721a99e23269b7c5403c17b9bfd74bbb5e9ed9833feedeae670cc:9e6ece3dba21",
+        "TS_GP_BOP_WR_M.WR0050:0f62b923509817bba94081c1162487944e05bd4eebd7ab714de339fb6fe28f96:0e6ac29230a1",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0100:f31c937ffa3b04db43cab0580497fc2abf1392c701b64e3944d72fd5df5589b8:4b3d062589bd",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219",
+        "TS_GP_BOP_WR_M.WR0150:b8350c0918a873247541f45af6326c0285310f59440c895f7fb57712e90ccc64:615dfb61c7b2"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "remittances",
+      "path": "monthly[date=2026-08].uk",
+      "from": 563.7281733,
+      "to": 563.6949529,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0010:e7f8c856cf2c6a4c898b5a4b046f72f155294206f82fd1747f904134e8ed83cd:8bdfa92afe5f",
+        "TS_GP_BOP_WR_M.WR0020:6b660cea38c6135e71f2dea203dd3963a4cf2827f969406ddbf5c65d9c628eac:3f1d03ab0e19",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0030:745111b353b1c08f9352cd467d1d3a60b2ecec90c79b60a9d665d23185b38281:4f3f6aaa32a7",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0040:82be6097dfb721a99e23269b7c5403c17b9bfd74bbb5e9ed9833feedeae670cc:9e6ece3dba21",
+        "TS_GP_BOP_WR_M.WR0050:0f62b923509817bba94081c1162487944e05bd4eebd7ab714de339fb6fe28f96:0e6ac29230a1",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0100:f31c937ffa3b04db43cab0580497fc2abf1392c701b64e3944d72fd5df5589b8:4b3d062589bd",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219",
+        "TS_GP_BOP_WR_M.WR0150:b8350c0918a873247541f45af6326c0285310f59440c895f7fb57712e90ccc64:615dfb61c7b2"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "remittances",
+      "path": "monthly[date=2026-08].usa",
+      "from": 308.8795715,
+      "to": 308.8350665,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0010:e7f8c856cf2c6a4c898b5a4b046f72f155294206f82fd1747f904134e8ed83cd:8bdfa92afe5f",
+        "TS_GP_BOP_WR_M.WR0020:6b660cea38c6135e71f2dea203dd3963a4cf2827f969406ddbf5c65d9c628eac:3f1d03ab0e19",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0030:745111b353b1c08f9352cd467d1d3a60b2ecec90c79b60a9d665d23185b38281:4f3f6aaa32a7",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0040:82be6097dfb721a99e23269b7c5403c17b9bfd74bbb5e9ed9833feedeae670cc:9e6ece3dba21",
+        "TS_GP_BOP_WR_M.WR0050:0f62b923509817bba94081c1162487944e05bd4eebd7ab714de339fb6fe28f96:0e6ac29230a1",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0100:f31c937ffa3b04db43cab0580497fc2abf1392c701b64e3944d72fd5df5589b8:4b3d062589bd",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219",
+        "TS_GP_BOP_WR_M.WR0150:b8350c0918a873247541f45af6326c0285310f59440c895f7fb57712e90ccc64:615dfb61c7b2"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "remittances",
+      "path": "monthly[date=2026-08].otherGcc",
+      "from": 326.65735,
+      "to": 326.6574584,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0010:e7f8c856cf2c6a4c898b5a4b046f72f155294206f82fd1747f904134e8ed83cd:8bdfa92afe5f",
+        "TS_GP_BOP_WR_M.WR0020:6b660cea38c6135e71f2dea203dd3963a4cf2827f969406ddbf5c65d9c628eac:3f1d03ab0e19",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0030:745111b353b1c08f9352cd467d1d3a60b2ecec90c79b60a9d665d23185b38281:4f3f6aaa32a7",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0040:82be6097dfb721a99e23269b7c5403c17b9bfd74bbb5e9ed9833feedeae670cc:9e6ece3dba21",
+        "TS_GP_BOP_WR_M.WR0050:0f62b923509817bba94081c1162487944e05bd4eebd7ab714de339fb6fe28f96:0e6ac29230a1",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0100:f31c937ffa3b04db43cab0580497fc2abf1392c701b64e3944d72fd5df5589b8:4b3d062589bd",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219",
+        "TS_GP_BOP_WR_M.WR0150:b8350c0918a873247541f45af6326c0285310f59440c895f7fb57712e90ccc64:615dfb61c7b2"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "remittances",
+      "path": "monthly[date=2026-08].eu",
+      "from": 495.9450368,
+      "to": 495.944814,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "TS_GP_BOP_WR_M.WR0010:beff53d74ac04b0f76a7669282f3036df37342e97a32ac615a4f716961de04b1:2c11aac59663",
+        "TS_GP_BOP_WR_M.WR0010:e7f8c856cf2c6a4c898b5a4b046f72f155294206f82fd1747f904134e8ed83cd:8bdfa92afe5f",
+        "TS_GP_BOP_WR_M.WR0020:6b660cea38c6135e71f2dea203dd3963a4cf2827f969406ddbf5c65d9c628eac:3f1d03ab0e19",
+        "TS_GP_BOP_WR_M.WR0020:a18d140751c825853ed0590e3475b36d8eba5c5d12ffe197a243645ced0f41ee:52d183468b82",
+        "TS_GP_BOP_WR_M.WR0030:2980f682a83de35b64d5f9e870057b6b53234cc9184555d6814ab08f5b9716cd:16a760526d5b",
+        "TS_GP_BOP_WR_M.WR0030:745111b353b1c08f9352cd467d1d3a60b2ecec90c79b60a9d665d23185b38281:4f3f6aaa32a7",
+        "TS_GP_BOP_WR_M.WR0040:7fd29b7dd6648ad26354877eb8c73478ca5af5a4f4d1dc206c809a474a2b63cb:7b261bf12ed4",
+        "TS_GP_BOP_WR_M.WR0040:82be6097dfb721a99e23269b7c5403c17b9bfd74bbb5e9ed9833feedeae670cc:9e6ece3dba21",
+        "TS_GP_BOP_WR_M.WR0050:0f62b923509817bba94081c1162487944e05bd4eebd7ab714de339fb6fe28f96:0e6ac29230a1",
+        "TS_GP_BOP_WR_M.WR0050:e9f7e07077af64a3000a4e1064bfa07c0b714f0978b7b6a09c022311b191dff4:b0852540e72d",
+        "TS_GP_BOP_WR_M.WR0100:4080e7d652e64db1faf775bf10dcc9c7cbc18714009fd4209eaaab5e194ece94:8a4ff6653ef2",
+        "TS_GP_BOP_WR_M.WR0100:f31c937ffa3b04db43cab0580497fc2abf1392c701b64e3944d72fd5df5589b8:4b3d062589bd",
+        "TS_GP_BOP_WR_M.WR0150:7ddc2e9ecd25bf191717360ce0b2fb2948500282b9f5264d8397c200b762263a:6a93cf6c3219",
+        "TS_GP_BOP_WR_M.WR0150:b8350c0918a873247541f45af6326c0285310f59440c895f7fb57712e90ccc64:615dfb61c7b2"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-07].imports",
+      "from": 5429,
+      "to": 5457,
+      "changePct": 0.5,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-07].exports",
+      "from": 2750,
+      "to": 2751,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-07].balance",
+      "from": -2679,
+      "to": -2706,
+      "changePct": -1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-08].imports",
+      "from": 5020,
+      "to": 5069,
+      "changePct": 1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-08].exports",
+      "from": 2488,
+      "to": 2491,
+      "changePct": 0.1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-08].balance",
+      "from": -2532,
+      "to": -2578,
+      "changePct": -1.8,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-09].imports",
+      "from": 5040,
+      "to": 5032,
+      "changePct": -0.2,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-09].exports",
+      "from": 2609,
+      "to": 2611,
+      "changePct": 0.1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-09].balance",
+      "from": -2431,
+      "to": -2421,
+      "changePct": 0.4,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-10].imports",
+      "from": 5396,
+      "to": 5404,
+      "changePct": 0.1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-10].exports",
+      "from": 2632,
+      "to": 2649,
+      "changePct": 0.6,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-10].balance",
+      "from": -2764,
+      "to": -2755,
+      "changePct": 0.3,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-11].imports",
+      "from": 4730,
+      "to": 4742,
+      "changePct": 0.3,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-11].exports",
+      "from": 2277,
+      "to": 2281,
+      "changePct": 0.2,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-11].balance",
+      "from": -2453,
+      "to": -2461,
+      "changePct": -0.3,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-12].imports",
+      "from": 5765,
+      "to": 5758,
+      "changePct": -0.1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-12].exports",
+      "from": 2758,
+      "to": 2764,
+      "changePct": 0.2,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2025-12].balance",
+      "from": -3007,
+      "to": -2994,
+      "changePct": 0.4,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-01].imports",
+      "from": 5339,
+      "to": 5366,
+      "changePct": 0.5,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-01].exports",
+      "from": 2749,
+      "to": 2750,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-01].balance",
+      "from": -2590,
+      "to": -2616,
+      "changePct": -1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-02].imports",
+      "from": 5114,
+      "to": 5147,
+      "changePct": 0.6,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-02].balance",
+      "from": -2633,
+      "to": -2666,
+      "changePct": -1.3,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-03].imports",
+      "from": 4857,
+      "to": 4862,
+      "changePct": 0.1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-03].balance",
+      "from": -2329,
+      "to": -2334,
+      "changePct": -0.2,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-04].imports",
+      "from": 5989,
+      "to": 5932,
+      "changePct": -1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-04].balance",
+      "from": -3370,
+      "to": -3313,
+      "changePct": 1.7,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-05].imports",
+      "from": 5640,
+      "to": 5629,
+      "changePct": -0.2,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-05].balance",
+      "from": -3283,
+      "to": -3272,
+      "changePct": 0.3,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-06].imports",
+      "from": 6152,
+      "to": 6129,
+      "changePct": -0.4,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-06].exports",
+      "from": 2573,
+      "to": 2554,
+      "changePct": -0.7,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-06].balance",
+      "from": -3579,
+      "to": -3575,
+      "changePct": 0.1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-08].imports",
+      "from": 5486,
+      "to": 5463,
+      "changePct": -0.4,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-08].exports",
+      "from": 2460,
+      "to": 2454,
+      "changePct": -0.2,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "trade",
+      "path": "monthly[date=2026-08].balance",
+      "from": -3026,
+      "to": -3009,
+      "changePct": 0.6,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:e35cec848385",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:55f56e8d89bb",
+        "exp_import_BOP.xls:7f8ce136f1e06f8ba6981f9ecb09c98effffe368485f52ccba0c93cb152eb55d:5fb0e377cf3b"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
+        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "services",
+      "path": "monthlySeries[month=2026-08].totalCredit",
+      "from": 872,
+      "to": 849,
+      "changePct": -2.6,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:c045c432aaf8d92738ba69e84ff30b0215e10173926883b23d7ed183616fd5dd:afef84d7574c",
+        "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:3c1462d18012",
+        "ExportsImports-Goods.pdf:a5cc77d1fb2627e1c8a6925c01c6df3dfd239a32746c3ead3479df0b0009dd3b:ab5ed8e3f335",
+        "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:ed44bf718797"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
+        "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "monetary",
+      "path": "m2.data[date=2026-08].value",
+      "from": 43945707.05,
+      "to": 43889700.64,
+      "changePct": -0.1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "TS_GP_BAM_M2_W.M000030:2809dead1bb34324b62fab07a3101c87d2086f8d3af34a3ca5ebc798c51ae6d1:552de676c5b6",
+        "TS_GP_BAM_M2_W.M000070:1a9de07ff06944d36f228f0c7398c0fcd6f16728fb1c9bbc61bcc8b6d6c18b99:067b7dd47e88",
+        "TS_GP_BAM_M2_W.M000080:c5803daafae5fcf4acb116dd8aa365da2ca17b1231fd5f57012e1755b410d222:b240ea09d234",
+        "TS_GP_BAM_M2_W.M000150:f9f02a70e6dd0f325d8437af4c5ba3a3d3ba5218601829904dac0d24ce7f9421:f632d51f1295",
+        "TS_GP_BAM_M2_W.M000340:0931720cdc9e641c3e3cf0eff0bdfe87de23fa65c588d8e2720dd738cd5c792f:0926e16b68da",
+        "TS_GP_BAM_M2_W.M000480:e430da38fdce0b060f5d9dad6080138f4400c8ad50d5d64b5a59b7006d39ccb4:880eacb54f56",
+        "TS_GP_BAM_M2_W.M000490:150a186b6efffe77199e543e20dcb5092b2b39549a4c809579791503376cd2ac:16af5114739a",
+        "TS_GP_BAM_M2_W.M000500:7444a080f8be6371f09723db255868916a4508c43077a03b816402e73032500b:d9fb73e30aff",
+        "TS_GP_BAM_RM_W.R000050:d9f1456cbbe281d4f1490983f0c50f6458cb5563b23da5d17c8dcf06d7580dc2:6759770856ef"
+      ],
+      "evidenceAfter": [
+        "TS_GP_BAM_M2_W.M000030:c9e239b07cf5384563f165e207fbd843a843628c1f39c09d12e6f1ec7b840769:3d7e67140c21",
+        "TS_GP_BAM_M2_W.M000070:f236b32a243961df1dc34af91219bf22e5eb1f4e1386bea61237b35e9eae6f8b:30ef6dc36aee",
+        "TS_GP_BAM_M2_W.M000080:7d7fba96ab4e3d59a45d23e9573c04ab5a4e98b5f33687ea50f4e9b8e874c7b0:42383792d90f",
+        "TS_GP_BAM_M2_W.M000150:adcdb8cfaffd34a8e95e18b11525c6d826e9c414ef6f5f6641e73f4485f8b824:909cb121cc1d",
+        "TS_GP_BAM_M2_W.M000340:133f21c7b415f7e9e2504cc45ded7339f58061ef0f602dd909d7842ea01f6df5:f221179987b3",
+        "TS_GP_BAM_M2_W.M000480:b0c72af4c010a290b269cd4720ef22d53993c0a2e4ef333d65e61059187ba73b:a9cfd90d9537",
+        "TS_GP_BAM_M2_W.M000490:dc331c38e37120419f59824bb5d96a5dd1963fb34d99a99c254e76913da6207c:296a54c98d38",
+        "TS_GP_BAM_M2_W.M000500:68dcf03e35df6c90f02dfff3f0034395ef57abb61631b2337bd46a8cf4c0f6bd:b464f433f7d5",
+        "TS_GP_BAM_RM_W.R000050:ae772017a7daf7789f04d73c4867db5e7fa6d397cfeb97a7c5482d9e4c8a02ce:9ebfcedfab94"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "monetary",
+      "path": "m2_yoy.data[date=2026-08].value",
+      "from": 11.58,
+      "to": 11.44,
+      "changePct": -1.2,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "TS_GP_BAM_M2_W.M000030:2809dead1bb34324b62fab07a3101c87d2086f8d3af34a3ca5ebc798c51ae6d1:552de676c5b6",
+        "TS_GP_BAM_M2_W.M000070:1a9de07ff06944d36f228f0c7398c0fcd6f16728fb1c9bbc61bcc8b6d6c18b99:067b7dd47e88",
+        "TS_GP_BAM_M2_W.M000080:c5803daafae5fcf4acb116dd8aa365da2ca17b1231fd5f57012e1755b410d222:b240ea09d234",
+        "TS_GP_BAM_M2_W.M000150:f9f02a70e6dd0f325d8437af4c5ba3a3d3ba5218601829904dac0d24ce7f9421:f632d51f1295",
+        "TS_GP_BAM_M2_W.M000340:0931720cdc9e641c3e3cf0eff0bdfe87de23fa65c588d8e2720dd738cd5c792f:0926e16b68da",
+        "TS_GP_BAM_M2_W.M000480:e430da38fdce0b060f5d9dad6080138f4400c8ad50d5d64b5a59b7006d39ccb4:880eacb54f56",
+        "TS_GP_BAM_M2_W.M000490:150a186b6efffe77199e543e20dcb5092b2b39549a4c809579791503376cd2ac:16af5114739a",
+        "TS_GP_BAM_M2_W.M000500:7444a080f8be6371f09723db255868916a4508c43077a03b816402e73032500b:d9fb73e30aff",
+        "TS_GP_BAM_RM_W.R000050:d9f1456cbbe281d4f1490983f0c50f6458cb5563b23da5d17c8dcf06d7580dc2:6759770856ef"
+      ],
+      "evidenceAfter": [
+        "TS_GP_BAM_M2_W.M000030:c9e239b07cf5384563f165e207fbd843a843628c1f39c09d12e6f1ec7b840769:3d7e67140c21",
+        "TS_GP_BAM_M2_W.M000070:f236b32a243961df1dc34af91219bf22e5eb1f4e1386bea61237b35e9eae6f8b:30ef6dc36aee",
+        "TS_GP_BAM_M2_W.M000080:7d7fba96ab4e3d59a45d23e9573c04ab5a4e98b5f33687ea50f4e9b8e874c7b0:42383792d90f",
+        "TS_GP_BAM_M2_W.M000150:adcdb8cfaffd34a8e95e18b11525c6d826e9c414ef6f5f6641e73f4485f8b824:909cb121cc1d",
+        "TS_GP_BAM_M2_W.M000340:133f21c7b415f7e9e2504cc45ded7339f58061ef0f602dd909d7842ea01f6df5:f221179987b3",
+        "TS_GP_BAM_M2_W.M000480:b0c72af4c010a290b269cd4720ef22d53993c0a2e4ef333d65e61059187ba73b:a9cfd90d9537",
+        "TS_GP_BAM_M2_W.M000490:dc331c38e37120419f59824bb5d96a5dd1963fb34d99a99c254e76913da6207c:296a54c98d38",
+        "TS_GP_BAM_M2_W.M000500:68dcf03e35df6c90f02dfff3f0034395ef57abb61631b2337bd46a8cf4c0f6bd:b464f433f7d5",
+        "TS_GP_BAM_RM_W.R000050:ae772017a7daf7789f04d73c4867db5e7fa6d397cfeb97a7c5482d9e4c8a02ce:9ebfcedfab94"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "monetary",
+      "path": "credit_private.data[date=2026-08].value",
+      "from": 11041872.63,
+      "to": 11049632.95,
+      "changePct": 0.1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "TS_GP_BAM_M2_W.M000030:2809dead1bb34324b62fab07a3101c87d2086f8d3af34a3ca5ebc798c51ae6d1:552de676c5b6",
+        "TS_GP_BAM_M2_W.M000070:1a9de07ff06944d36f228f0c7398c0fcd6f16728fb1c9bbc61bcc8b6d6c18b99:067b7dd47e88",
+        "TS_GP_BAM_M2_W.M000080:c5803daafae5fcf4acb116dd8aa365da2ca17b1231fd5f57012e1755b410d222:b240ea09d234",
+        "TS_GP_BAM_M2_W.M000150:f9f02a70e6dd0f325d8437af4c5ba3a3d3ba5218601829904dac0d24ce7f9421:f632d51f1295",
+        "TS_GP_BAM_M2_W.M000340:0931720cdc9e641c3e3cf0eff0bdfe87de23fa65c588d8e2720dd738cd5c792f:0926e16b68da",
+        "TS_GP_BAM_M2_W.M000480:e430da38fdce0b060f5d9dad6080138f4400c8ad50d5d64b5a59b7006d39ccb4:880eacb54f56",
+        "TS_GP_BAM_M2_W.M000490:150a186b6efffe77199e543e20dcb5092b2b39549a4c809579791503376cd2ac:16af5114739a",
+        "TS_GP_BAM_M2_W.M000500:7444a080f8be6371f09723db255868916a4508c43077a03b816402e73032500b:d9fb73e30aff",
+        "TS_GP_BAM_RM_W.R000050:d9f1456cbbe281d4f1490983f0c50f6458cb5563b23da5d17c8dcf06d7580dc2:6759770856ef"
+      ],
+      "evidenceAfter": [
+        "TS_GP_BAM_M2_W.M000030:c9e239b07cf5384563f165e207fbd843a843628c1f39c09d12e6f1ec7b840769:3d7e67140c21",
+        "TS_GP_BAM_M2_W.M000070:f236b32a243961df1dc34af91219bf22e5eb1f4e1386bea61237b35e9eae6f8b:30ef6dc36aee",
+        "TS_GP_BAM_M2_W.M000080:7d7fba96ab4e3d59a45d23e9573c04ab5a4e98b5f33687ea50f4e9b8e874c7b0:42383792d90f",
+        "TS_GP_BAM_M2_W.M000150:adcdb8cfaffd34a8e95e18b11525c6d826e9c414ef6f5f6641e73f4485f8b824:909cb121cc1d",
+        "TS_GP_BAM_M2_W.M000340:133f21c7b415f7e9e2504cc45ded7339f58061ef0f602dd909d7842ea01f6df5:f221179987b3",
+        "TS_GP_BAM_M2_W.M000480:b0c72af4c010a290b269cd4720ef22d53993c0a2e4ef333d65e61059187ba73b:a9cfd90d9537",
+        "TS_GP_BAM_M2_W.M000490:dc331c38e37120419f59824bb5d96a5dd1963fb34d99a99c254e76913da6207c:296a54c98d38",
+        "TS_GP_BAM_M2_W.M000500:68dcf03e35df6c90f02dfff3f0034395ef57abb61631b2337bd46a8cf4c0f6bd:b464f433f7d5",
+        "TS_GP_BAM_RM_W.R000050:ae772017a7daf7789f04d73c4867db5e7fa6d397cfeb97a7c5482d9e4c8a02ce:9ebfcedfab94"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "monetary",
+      "path": "credit_pvt_yoy.data[date=2026-08].value",
+      "from": 13.43,
+      "to": 13.51,
+      "changePct": 0.6,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "TS_GP_BAM_M2_W.M000030:2809dead1bb34324b62fab07a3101c87d2086f8d3af34a3ca5ebc798c51ae6d1:552de676c5b6",
+        "TS_GP_BAM_M2_W.M000070:1a9de07ff06944d36f228f0c7398c0fcd6f16728fb1c9bbc61bcc8b6d6c18b99:067b7dd47e88",
+        "TS_GP_BAM_M2_W.M000080:c5803daafae5fcf4acb116dd8aa365da2ca17b1231fd5f57012e1755b410d222:b240ea09d234",
+        "TS_GP_BAM_M2_W.M000150:f9f02a70e6dd0f325d8437af4c5ba3a3d3ba5218601829904dac0d24ce7f9421:f632d51f1295",
+        "TS_GP_BAM_M2_W.M000340:0931720cdc9e641c3e3cf0eff0bdfe87de23fa65c588d8e2720dd738cd5c792f:0926e16b68da",
+        "TS_GP_BAM_M2_W.M000480:e430da38fdce0b060f5d9dad6080138f4400c8ad50d5d64b5a59b7006d39ccb4:880eacb54f56",
+        "TS_GP_BAM_M2_W.M000490:150a186b6efffe77199e543e20dcb5092b2b39549a4c809579791503376cd2ac:16af5114739a",
+        "TS_GP_BAM_M2_W.M000500:7444a080f8be6371f09723db255868916a4508c43077a03b816402e73032500b:d9fb73e30aff",
+        "TS_GP_BAM_RM_W.R000050:d9f1456cbbe281d4f1490983f0c50f6458cb5563b23da5d17c8dcf06d7580dc2:6759770856ef"
+      ],
+      "evidenceAfter": [
+        "TS_GP_BAM_M2_W.M000030:c9e239b07cf5384563f165e207fbd843a843628c1f39c09d12e6f1ec7b840769:3d7e67140c21",
+        "TS_GP_BAM_M2_W.M000070:f236b32a243961df1dc34af91219bf22e5eb1f4e1386bea61237b35e9eae6f8b:30ef6dc36aee",
+        "TS_GP_BAM_M2_W.M000080:7d7fba96ab4e3d59a45d23e9573c04ab5a4e98b5f33687ea50f4e9b8e874c7b0:42383792d90f",
+        "TS_GP_BAM_M2_W.M000150:adcdb8cfaffd34a8e95e18b11525c6d826e9c414ef6f5f6641e73f4485f8b824:909cb121cc1d",
+        "TS_GP_BAM_M2_W.M000340:133f21c7b415f7e9e2504cc45ded7339f58061ef0f602dd909d7842ea01f6df5:f221179987b3",
+        "TS_GP_BAM_M2_W.M000480:b0c72af4c010a290b269cd4720ef22d53993c0a2e4ef333d65e61059187ba73b:a9cfd90d9537",
+        "TS_GP_BAM_M2_W.M000490:dc331c38e37120419f59824bb5d96a5dd1963fb34d99a99c254e76913da6207c:296a54c98d38",
+        "TS_GP_BAM_M2_W.M000500:68dcf03e35df6c90f02dfff3f0034395ef57abb61631b2337bd46a8cf4c0f6bd:b464f433f7d5",
+        "TS_GP_BAM_RM_W.R000050:ae772017a7daf7789f04d73c4867db5e7fa6d397cfeb97a7c5482d9e4c8a02ce:9ebfcedfab94"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "monetary",
+      "path": "deposits.data[date=2026-08].value",
+      "from": 32218560.19,
+      "to": 32162546.76,
+      "changePct": -0.2,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "TS_GP_BAM_M2_W.M000030:2809dead1bb34324b62fab07a3101c87d2086f8d3af34a3ca5ebc798c51ae6d1:552de676c5b6",
+        "TS_GP_BAM_M2_W.M000070:1a9de07ff06944d36f228f0c7398c0fcd6f16728fb1c9bbc61bcc8b6d6c18b99:067b7dd47e88",
+        "TS_GP_BAM_M2_W.M000080:c5803daafae5fcf4acb116dd8aa365da2ca17b1231fd5f57012e1755b410d222:b240ea09d234",
+        "TS_GP_BAM_M2_W.M000150:f9f02a70e6dd0f325d8437af4c5ba3a3d3ba5218601829904dac0d24ce7f9421:f632d51f1295",
+        "TS_GP_BAM_M2_W.M000340:0931720cdc9e641c3e3cf0eff0bdfe87de23fa65c588d8e2720dd738cd5c792f:0926e16b68da",
+        "TS_GP_BAM_M2_W.M000480:e430da38fdce0b060f5d9dad6080138f4400c8ad50d5d64b5a59b7006d39ccb4:880eacb54f56",
+        "TS_GP_BAM_M2_W.M000490:150a186b6efffe77199e543e20dcb5092b2b39549a4c809579791503376cd2ac:16af5114739a",
+        "TS_GP_BAM_M2_W.M000500:7444a080f8be6371f09723db255868916a4508c43077a03b816402e73032500b:d9fb73e30aff",
+        "TS_GP_BAM_RM_W.R000050:d9f1456cbbe281d4f1490983f0c50f6458cb5563b23da5d17c8dcf06d7580dc2:6759770856ef"
+      ],
+      "evidenceAfter": [
+        "TS_GP_BAM_M2_W.M000030:c9e239b07cf5384563f165e207fbd843a843628c1f39c09d12e6f1ec7b840769:3d7e67140c21",
+        "TS_GP_BAM_M2_W.M000070:f236b32a243961df1dc34af91219bf22e5eb1f4e1386bea61237b35e9eae6f8b:30ef6dc36aee",
+        "TS_GP_BAM_M2_W.M000080:7d7fba96ab4e3d59a45d23e9573c04ab5a4e98b5f33687ea50f4e9b8e874c7b0:42383792d90f",
+        "TS_GP_BAM_M2_W.M000150:adcdb8cfaffd34a8e95e18b11525c6d826e9c414ef6f5f6641e73f4485f8b824:909cb121cc1d",
+        "TS_GP_BAM_M2_W.M000340:133f21c7b415f7e9e2504cc45ded7339f58061ef0f602dd909d7842ea01f6df5:f221179987b3",
+        "TS_GP_BAM_M2_W.M000480:b0c72af4c010a290b269cd4720ef22d53993c0a2e4ef333d65e61059187ba73b:a9cfd90d9537",
+        "TS_GP_BAM_M2_W.M000490:dc331c38e37120419f59824bb5d96a5dd1963fb34d99a99c254e76913da6207c:296a54c98d38",
+        "TS_GP_BAM_M2_W.M000500:68dcf03e35df6c90f02dfff3f0034395ef57abb61631b2337bd46a8cf4c0f6bd:b464f433f7d5",
+        "TS_GP_BAM_RM_W.R000050:ae772017a7daf7789f04d73c4867db5e7fa6d397cfeb97a7c5482d9e4c8a02ce:9ebfcedfab94"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "monetary",
+      "path": "deposits_yoy.data[date=2026-08].value",
+      "from": 11.74,
+      "to": 11.54,
+      "changePct": -1.7,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "TS_GP_BAM_M2_W.M000030:2809dead1bb34324b62fab07a3101c87d2086f8d3af34a3ca5ebc798c51ae6d1:552de676c5b6",
+        "TS_GP_BAM_M2_W.M000070:1a9de07ff06944d36f228f0c7398c0fcd6f16728fb1c9bbc61bcc8b6d6c18b99:067b7dd47e88",
+        "TS_GP_BAM_M2_W.M000080:c5803daafae5fcf4acb116dd8aa365da2ca17b1231fd5f57012e1755b410d222:b240ea09d234",
+        "TS_GP_BAM_M2_W.M000150:f9f02a70e6dd0f325d8437af4c5ba3a3d3ba5218601829904dac0d24ce7f9421:f632d51f1295",
+        "TS_GP_BAM_M2_W.M000340:0931720cdc9e641c3e3cf0eff0bdfe87de23fa65c588d8e2720dd738cd5c792f:0926e16b68da",
+        "TS_GP_BAM_M2_W.M000480:e430da38fdce0b060f5d9dad6080138f4400c8ad50d5d64b5a59b7006d39ccb4:880eacb54f56",
+        "TS_GP_BAM_M2_W.M000490:150a186b6efffe77199e543e20dcb5092b2b39549a4c809579791503376cd2ac:16af5114739a",
+        "TS_GP_BAM_M2_W.M000500:7444a080f8be6371f09723db255868916a4508c43077a03b816402e73032500b:d9fb73e30aff",
+        "TS_GP_BAM_RM_W.R000050:d9f1456cbbe281d4f1490983f0c50f6458cb5563b23da5d17c8dcf06d7580dc2:6759770856ef"
+      ],
+      "evidenceAfter": [
+        "TS_GP_BAM_M2_W.M000030:c9e239b07cf5384563f165e207fbd843a843628c1f39c09d12e6f1ec7b840769:3d7e67140c21",
+        "TS_GP_BAM_M2_W.M000070:f236b32a243961df1dc34af91219bf22e5eb1f4e1386bea61237b35e9eae6f8b:30ef6dc36aee",
+        "TS_GP_BAM_M2_W.M000080:7d7fba96ab4e3d59a45d23e9573c04ab5a4e98b5f33687ea50f4e9b8e874c7b0:42383792d90f",
+        "TS_GP_BAM_M2_W.M000150:adcdb8cfaffd34a8e95e18b11525c6d826e9c414ef6f5f6641e73f4485f8b824:909cb121cc1d",
+        "TS_GP_BAM_M2_W.M000340:133f21c7b415f7e9e2504cc45ded7339f58061ef0f602dd909d7842ea01f6df5:f221179987b3",
+        "TS_GP_BAM_M2_W.M000480:b0c72af4c010a290b269cd4720ef22d53993c0a2e4ef333d65e61059187ba73b:a9cfd90d9537",
+        "TS_GP_BAM_M2_W.M000490:dc331c38e37120419f59824bb5d96a5dd1963fb34d99a99c254e76913da6207c:296a54c98d38",
+        "TS_GP_BAM_M2_W.M000500:68dcf03e35df6c90f02dfff3f0034395ef57abb61631b2337bd46a8cf4c0f6bd:b464f433f7d5",
+        "TS_GP_BAM_RM_W.R000050:ae772017a7daf7789f04d73c4867db5e7fa6d397cfeb97a7c5482d9e4c8a02ce:9ebfcedfab94"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "monetary",
+      "path": "nfa.data[date=2026-08].value",
+      "from": 1850355.65,
+      "to": 1862671.72,
+      "changePct": 0.7,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "TS_GP_BAM_M2_W.M000030:2809dead1bb34324b62fab07a3101c87d2086f8d3af34a3ca5ebc798c51ae6d1:552de676c5b6",
+        "TS_GP_BAM_M2_W.M000070:1a9de07ff06944d36f228f0c7398c0fcd6f16728fb1c9bbc61bcc8b6d6c18b99:067b7dd47e88",
+        "TS_GP_BAM_M2_W.M000080:c5803daafae5fcf4acb116dd8aa365da2ca17b1231fd5f57012e1755b410d222:b240ea09d234",
+        "TS_GP_BAM_M2_W.M000150:f9f02a70e6dd0f325d8437af4c5ba3a3d3ba5218601829904dac0d24ce7f9421:f632d51f1295",
+        "TS_GP_BAM_M2_W.M000340:0931720cdc9e641c3e3cf0eff0bdfe87de23fa65c588d8e2720dd738cd5c792f:0926e16b68da",
+        "TS_GP_BAM_M2_W.M000480:e430da38fdce0b060f5d9dad6080138f4400c8ad50d5d64b5a59b7006d39ccb4:880eacb54f56",
+        "TS_GP_BAM_M2_W.M000490:150a186b6efffe77199e543e20dcb5092b2b39549a4c809579791503376cd2ac:16af5114739a",
+        "TS_GP_BAM_M2_W.M000500:7444a080f8be6371f09723db255868916a4508c43077a03b816402e73032500b:d9fb73e30aff",
+        "TS_GP_BAM_RM_W.R000050:d9f1456cbbe281d4f1490983f0c50f6458cb5563b23da5d17c8dcf06d7580dc2:6759770856ef"
+      ],
+      "evidenceAfter": [
+        "TS_GP_BAM_M2_W.M000030:c9e239b07cf5384563f165e207fbd843a843628c1f39c09d12e6f1ec7b840769:3d7e67140c21",
+        "TS_GP_BAM_M2_W.M000070:f236b32a243961df1dc34af91219bf22e5eb1f4e1386bea61237b35e9eae6f8b:30ef6dc36aee",
+        "TS_GP_BAM_M2_W.M000080:7d7fba96ab4e3d59a45d23e9573c04ab5a4e98b5f33687ea50f4e9b8e874c7b0:42383792d90f",
+        "TS_GP_BAM_M2_W.M000150:adcdb8cfaffd34a8e95e18b11525c6d826e9c414ef6f5f6641e73f4485f8b824:909cb121cc1d",
+        "TS_GP_BAM_M2_W.M000340:133f21c7b415f7e9e2504cc45ded7339f58061ef0f602dd909d7842ea01f6df5:f221179987b3",
+        "TS_GP_BAM_M2_W.M000480:b0c72af4c010a290b269cd4720ef22d53993c0a2e4ef333d65e61059187ba73b:a9cfd90d9537",
+        "TS_GP_BAM_M2_W.M000490:dc331c38e37120419f59824bb5d96a5dd1963fb34d99a99c254e76913da6207c:296a54c98d38",
+        "TS_GP_BAM_M2_W.M000500:68dcf03e35df6c90f02dfff3f0034395ef57abb61631b2337bd46a8cf4c0f6bd:b464f433f7d5",
+        "TS_GP_BAM_RM_W.R000050:ae772017a7daf7789f04d73c4867db5e7fa6d397cfeb97a7c5482d9e4c8a02ce:9ebfcedfab94"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "monetary",
+      "path": "budgetary.data[date=2026-07].value",
+      "from": 36248543.72,
+      "to": 36248594.96,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "TS_GP_BAM_M2_W.M000030:2809dead1bb34324b62fab07a3101c87d2086f8d3af34a3ca5ebc798c51ae6d1:552de676c5b6",
+        "TS_GP_BAM_M2_W.M000070:1a9de07ff06944d36f228f0c7398c0fcd6f16728fb1c9bbc61bcc8b6d6c18b99:067b7dd47e88",
+        "TS_GP_BAM_M2_W.M000080:c5803daafae5fcf4acb116dd8aa365da2ca17b1231fd5f57012e1755b410d222:b240ea09d234",
+        "TS_GP_BAM_M2_W.M000150:f9f02a70e6dd0f325d8437af4c5ba3a3d3ba5218601829904dac0d24ce7f9421:f632d51f1295",
+        "TS_GP_BAM_M2_W.M000340:0931720cdc9e641c3e3cf0eff0bdfe87de23fa65c588d8e2720dd738cd5c792f:0926e16b68da",
+        "TS_GP_BAM_M2_W.M000480:e430da38fdce0b060f5d9dad6080138f4400c8ad50d5d64b5a59b7006d39ccb4:880eacb54f56",
+        "TS_GP_BAM_M2_W.M000490:150a186b6efffe77199e543e20dcb5092b2b39549a4c809579791503376cd2ac:16af5114739a",
+        "TS_GP_BAM_M2_W.M000500:7444a080f8be6371f09723db255868916a4508c43077a03b816402e73032500b:d9fb73e30aff",
+        "TS_GP_BAM_RM_W.R000050:d9f1456cbbe281d4f1490983f0c50f6458cb5563b23da5d17c8dcf06d7580dc2:6759770856ef"
+      ],
+      "evidenceAfter": [
+        "TS_GP_BAM_M2_W.M000030:c9e239b07cf5384563f165e207fbd843a843628c1f39c09d12e6f1ec7b840769:3d7e67140c21",
+        "TS_GP_BAM_M2_W.M000070:f236b32a243961df1dc34af91219bf22e5eb1f4e1386bea61237b35e9eae6f8b:30ef6dc36aee",
+        "TS_GP_BAM_M2_W.M000080:7d7fba96ab4e3d59a45d23e9573c04ab5a4e98b5f33687ea50f4e9b8e874c7b0:42383792d90f",
+        "TS_GP_BAM_M2_W.M000150:adcdb8cfaffd34a8e95e18b11525c6d826e9c414ef6f5f6641e73f4485f8b824:909cb121cc1d",
+        "TS_GP_BAM_M2_W.M000340:133f21c7b415f7e9e2504cc45ded7339f58061ef0f602dd909d7842ea01f6df5:f221179987b3",
+        "TS_GP_BAM_M2_W.M000480:b0c72af4c010a290b269cd4720ef22d53993c0a2e4ef333d65e61059187ba73b:a9cfd90d9537",
+        "TS_GP_BAM_M2_W.M000490:dc331c38e37120419f59824bb5d96a5dd1963fb34d99a99c254e76913da6207c:296a54c98d38",
+        "TS_GP_BAM_M2_W.M000500:68dcf03e35df6c90f02dfff3f0034395ef57abb61631b2337bd46a8cf4c0f6bd:b464f433f7d5",
+        "TS_GP_BAM_RM_W.R000050:ae772017a7daf7789f04d73c4867db5e7fa6d397cfeb97a7c5482d9e4c8a02ce:9ebfcedfab94"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "monetary",
+      "path": "budgetary.data[date=2026-08].value",
+      "from": 34107954.05,
+      "to": 34038666.11,
+      "changePct": -0.2,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "TS_GP_BAM_M2_W.M000030:2809dead1bb34324b62fab07a3101c87d2086f8d3af34a3ca5ebc798c51ae6d1:552de676c5b6",
+        "TS_GP_BAM_M2_W.M000070:1a9de07ff06944d36f228f0c7398c0fcd6f16728fb1c9bbc61bcc8b6d6c18b99:067b7dd47e88",
+        "TS_GP_BAM_M2_W.M000080:c5803daafae5fcf4acb116dd8aa365da2ca17b1231fd5f57012e1755b410d222:b240ea09d234",
+        "TS_GP_BAM_M2_W.M000150:f9f02a70e6dd0f325d8437af4c5ba3a3d3ba5218601829904dac0d24ce7f9421:f632d51f1295",
+        "TS_GP_BAM_M2_W.M000340:0931720cdc9e641c3e3cf0eff0bdfe87de23fa65c588d8e2720dd738cd5c792f:0926e16b68da",
+        "TS_GP_BAM_M2_W.M000480:e430da38fdce0b060f5d9dad6080138f4400c8ad50d5d64b5a59b7006d39ccb4:880eacb54f56",
+        "TS_GP_BAM_M2_W.M000490:150a186b6efffe77199e543e20dcb5092b2b39549a4c809579791503376cd2ac:16af5114739a",
+        "TS_GP_BAM_M2_W.M000500:7444a080f8be6371f09723db255868916a4508c43077a03b816402e73032500b:d9fb73e30aff",
+        "TS_GP_BAM_RM_W.R000050:d9f1456cbbe281d4f1490983f0c50f6458cb5563b23da5d17c8dcf06d7580dc2:6759770856ef"
+      ],
+      "evidenceAfter": [
+        "TS_GP_BAM_M2_W.M000030:c9e239b07cf5384563f165e207fbd843a843628c1f39c09d12e6f1ec7b840769:3d7e67140c21",
+        "TS_GP_BAM_M2_W.M000070:f236b32a243961df1dc34af91219bf22e5eb1f4e1386bea61237b35e9eae6f8b:30ef6dc36aee",
+        "TS_GP_BAM_M2_W.M000080:7d7fba96ab4e3d59a45d23e9573c04ab5a4e98b5f33687ea50f4e9b8e874c7b0:42383792d90f",
+        "TS_GP_BAM_M2_W.M000150:adcdb8cfaffd34a8e95e18b11525c6d826e9c414ef6f5f6641e73f4485f8b824:909cb121cc1d",
+        "TS_GP_BAM_M2_W.M000340:133f21c7b415f7e9e2504cc45ded7339f58061ef0f602dd909d7842ea01f6df5:f221179987b3",
+        "TS_GP_BAM_M2_W.M000480:b0c72af4c010a290b269cd4720ef22d53993c0a2e4ef333d65e61059187ba73b:a9cfd90d9537",
+        "TS_GP_BAM_M2_W.M000490:dc331c38e37120419f59824bb5d96a5dd1963fb34d99a99c254e76913da6207c:296a54c98d38",
+        "TS_GP_BAM_M2_W.M000500:68dcf03e35df6c90f02dfff3f0034395ef57abb61631b2337bd46a8cf4c0f6bd:b464f433f7d5",
+        "TS_GP_BAM_RM_W.R000050:ae772017a7daf7789f04d73c4867db5e7fa6d397cfeb97a7c5482d9e4c8a02ce:9ebfcedfab94"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "peer-comparison",
+      "path": "indicators[id=inflation].values[countryCode=EGY,year=2025].rawValue",
+      "from": 14.0735136645934,
+      "to": 14.0735136645933,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
+        "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
+        "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
+        "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
+        "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
+        "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986"
+      ],
+      "evidenceAfter": [
+        "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+        "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+        "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+        "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+        "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+        "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "peer-comparison",
+      "path": "indicators[id=inflation].values[countryCode=TUR,year=2025].rawValue",
+      "from": 34.8811629820306,
+      "to": 34.8811700293777,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
+        "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
+        "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
+        "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
+        "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
+        "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986"
+      ],
+      "evidenceAfter": [
+        "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+        "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+        "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+        "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+        "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+        "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "peer-comparison",
+      "path": "indicators[id=reserves-imports].values[countryCode=PAK,year=2025].rawValue",
+      "from": 3.75530612751488,
+      "to": 3.75530612459722,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
+        "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
+        "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
+        "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
+        "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
+        "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986"
+      ],
+      "evidenceAfter": [
+        "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+        "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+        "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+        "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+        "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+        "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "peer-comparison",
+      "path": "indicators[id=reserves-imports].values[countryCode=IND,year=2025].value",
+      "from": 7.88,
+      "to": 7.85,
+      "changePct": -0.4,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
+        "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
+        "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
+        "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
+        "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
+        "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986"
+      ],
+      "evidenceAfter": [
+        "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+        "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+        "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+        "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+        "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+        "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "peer-comparison",
+      "path": "indicators[id=reserves-imports].values[countryCode=IND,year=2025].rawValue",
+      "from": 7.8761457217327,
+      "to": 7.85087469673437,
+      "changePct": -0.3,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
+        "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
+        "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
+        "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
+        "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
+        "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986"
+      ],
+      "evidenceAfter": [
+        "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+        "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+        "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+        "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+        "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+        "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "peer-comparison",
+      "path": "indicators[id=reserves-imports].values[countryCode=BGD,year=2025].rawValue",
+      "from": 3.91092137452087,
+      "to": 3.91206738611618,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
+        "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
+        "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
+        "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
+        "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
+        "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986"
+      ],
+      "evidenceAfter": [
+        "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+        "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+        "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+        "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+        "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+        "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "peer-comparison",
+      "path": "indicators[id=reserves-imports].values[countryCode=LKA,year=2024].value",
+      "from": 2.86,
+      "to": 2.87,
+      "changePct": 0.3,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
+        "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
+        "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
+        "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
+        "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
+        "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986"
+      ],
+      "evidenceAfter": [
+        "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+        "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+        "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+        "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+        "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+        "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "peer-comparison",
+      "path": "indicators[id=reserves-imports].values[countryCode=LKA,year=2024].rawValue",
+      "from": 2.86493580597895,
+      "to": 2.86510891041574,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
+        "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
+        "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
+        "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
+        "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
+        "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986"
+      ],
+      "evidenceAfter": [
+        "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+        "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+        "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+        "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+        "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+        "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "peer-comparison",
+      "path": "indicators[id=current-account].values[countryCode=PAK,year=2025].rawValue",
+      "from": -0.109990064562897,
+      "to": -0.109990047825719,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
+        "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
+        "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
+        "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
+        "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
+        "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986"
+      ],
+      "evidenceAfter": [
+        "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+        "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+        "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+        "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+        "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+        "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "peer-comparison",
+      "path": "indicators[id=current-account].values[countryCode=IND,year=2025].value",
+      "from": -0.42,
+      "to": -0.51,
+      "changePct": -21.4,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
+        "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
+        "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
+        "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
+        "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
+        "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986"
+      ],
+      "evidenceAfter": [
+        "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+        "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+        "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+        "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+        "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+        "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "peer-comparison",
+      "path": "indicators[id=current-account].values[countryCode=IND,year=2025].rawValue",
+      "from": -0.416854153498652,
+      "to": -0.511308076227287,
+      "changePct": -22.7,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
+        "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
+        "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
+        "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
+        "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
+        "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986"
+      ],
+      "evidenceAfter": [
+        "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+        "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+        "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+        "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+        "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+        "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "peer-comparison",
+      "path": "indicators[id=current-account].values[countryCode=BGD,year=2025].value",
+      "from": -0.05,
+      "to": -0.04,
+      "changePct": 20,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
+        "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
+        "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
+        "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
+        "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
+        "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986"
+      ],
+      "evidenceAfter": [
+        "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+        "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+        "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+        "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+        "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+        "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-10-21",
+      "dataset": "peer-comparison",
+      "path": "indicators[id=current-account].values[countryCode=BGD,year=2025].rawValue",
+      "from": -0.0524732355435052,
+      "to": -0.0445219313220335,
+      "changePct": 15.2,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "BN.CAB.XOKA.GD.ZS:f94c245f0ea07793e267657e0ddf461b13f5699f9a5d32ef93db04036ce89687:75bfc939ce5c",
+        "FI.RES.TOTL.MO:65184351d0a2689193775c5d817a695f1a2adaa1c0e4900dcd8d9f3fe5d9be47:55f0d9e3e7f3",
+        "FP.CPI.TOTL.ZG:668770cf1a5b6bb9af28e4a7957ed24d0280c63043ea424b100414134825be0a:5c76457251d1",
+        "GC.TAX.TOTL.GD.ZS:20bf841c0b06ba4e2c2825fb8ce5a76e9f3544f8b548fd33e6170622e69cb179:c713a3e892ad",
+        "NE.EXP.GNFS.ZS:7ce78a82678f1cdd48bb4eb2125a5aff6af3add31c26b8f527da59e1e249e6ac:c8c79dfeab93",
+        "NY.GDP.MKTP.KD.ZG:9172f1442614eadb450068a4a1706c9061c24e1cbdc336693bee8740aae469a3:587b15887986"
+      ],
+      "evidenceAfter": [
+        "BN.CAB.XOKA.GD.ZS:b6d82c6db68bff70479d58bdbf8418fa6de4551a723e55db6a83a1cc275aa6c2:d93fa7f1581b",
+        "FI.RES.TOTL.MO:f44a2a574f215db3782b070c7660caac5f780eb0748c1877a8bee45c3146f271:99531de5312d",
+        "FP.CPI.TOTL.ZG:a4ac8d0f34104ef77643548893980bd0ca8b8047a97172f9e300969665f866dd:83ea35d24a04",
+        "GC.TAX.TOTL.GD.ZS:f9da6368773b2549772d63c4439b2453da2b4e7e2714fee7e477ab73f743c9d7:1b7882065ea6",
+        "NE.EXP.GNFS.ZS:1a3133b80e83234881422ebe22a48505c130c359d1b62caa9b102f750a3c5a74:cf97bc62cd4d",
+        "NY.GDP.MKTP.KD.ZG:60a9ae18b55873b969c85e7149d81aaeb79772e23a61001272e1cd641f2f06d8:d4055ba00bf3"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
     {
       "date": "2026-09-30",
       "dataset": "reserves",

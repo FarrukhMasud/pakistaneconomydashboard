@@ -7,9 +7,9 @@
       "gdpGrowthSourceStatus": "2016-17",
       "evidence": {
         "gdpGrowth": {
-          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:8c69f6d3578b",
+          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:c26f14ffe659",
           "sourceKey": "GDP_table.xlsx",
-          "retrievedAt": "2026-09-30T21:58:00.092Z",
+          "retrievedAt": "2026-10-19T21:19:42.153Z",
           "locator": {
             "sheet": "Annual",
             "row": 6,
@@ -41,9 +41,9 @@
       "gdpGrowthSourceStatus": "2017-18",
       "evidence": {
         "gdpGrowth": {
-          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:8c69f6d3578b",
+          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:c26f14ffe659",
           "sourceKey": "GDP_table.xlsx",
-          "retrievedAt": "2026-09-30T21:58:00.092Z",
+          "retrievedAt": "2026-10-19T21:19:42.153Z",
           "locator": {
             "sheet": "Annual",
             "row": 6,
@@ -75,9 +75,9 @@
       "gdpGrowthSourceStatus": "2018-19",
       "evidence": {
         "gdpGrowth": {
-          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:8c69f6d3578b",
+          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:c26f14ffe659",
           "sourceKey": "GDP_table.xlsx",
-          "retrievedAt": "2026-09-30T21:58:00.092Z",
+          "retrievedAt": "2026-10-19T21:19:42.153Z",
           "locator": {
             "sheet": "Annual",
             "row": 6,
@@ -109,9 +109,9 @@
       "gdpGrowthSourceStatus": "2019-20",
       "evidence": {
         "gdpGrowth": {
-          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:8c69f6d3578b",
+          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:c26f14ffe659",
           "sourceKey": "GDP_table.xlsx",
-          "retrievedAt": "2026-09-30T21:58:00.092Z",
+          "retrievedAt": "2026-10-19T21:19:42.153Z",
           "locator": {
             "sheet": "Annual",
             "row": 6,
@@ -143,9 +143,9 @@
       "gdpGrowthSourceStatus": "2020-21",
       "evidence": {
         "gdpGrowth": {
-          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:8c69f6d3578b",
+          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:c26f14ffe659",
           "sourceKey": "GDP_table.xlsx",
-          "retrievedAt": "2026-09-30T21:58:00.092Z",
+          "retrievedAt": "2026-10-19T21:19:42.153Z",
           "locator": {
             "sheet": "Annual",
             "row": 6,
@@ -177,9 +177,9 @@
       "gdpGrowthSourceStatus": "2021-22",
       "evidence": {
         "gdpGrowth": {
-          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:8c69f6d3578b",
+          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:c26f14ffe659",
           "sourceKey": "GDP_table.xlsx",
-          "retrievedAt": "2026-09-30T21:58:00.092Z",
+          "retrievedAt": "2026-10-19T21:19:42.153Z",
           "locator": {
             "sheet": "Annual",
             "row": 6,
@@ -211,9 +211,9 @@
       "gdpGrowthSourceStatus": "2022-23",
       "evidence": {
         "gdpGrowth": {
-          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:8c69f6d3578b",
+          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:c26f14ffe659",
           "sourceKey": "GDP_table.xlsx",
-          "retrievedAt": "2026-09-30T21:58:00.092Z",
+          "retrievedAt": "2026-10-19T21:19:42.153Z",
           "locator": {
             "sheet": "Annual",
             "row": 6,
@@ -245,9 +245,9 @@
       "gdpGrowthSourceStatus": "2023-24",
       "evidence": {
         "gdpGrowth": {
-          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:8c69f6d3578b",
+          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:c26f14ffe659",
           "sourceKey": "GDP_table.xlsx",
-          "retrievedAt": "2026-09-30T21:58:00.092Z",
+          "retrievedAt": "2026-10-19T21:19:42.153Z",
           "locator": {
             "sheet": "Annual",
             "row": 6,
@@ -279,9 +279,9 @@
       "gdpGrowthSourceStatus": "2024-25",
       "evidence": {
         "gdpGrowth": {
-          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:8c69f6d3578b",
+          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:c26f14ffe659",
           "sourceKey": "GDP_table.xlsx",
-          "retrievedAt": "2026-09-30T21:58:00.092Z",
+          "retrievedAt": "2026-10-19T21:19:42.153Z",
           "locator": {
             "sheet": "Annual",
             "row": 6,
@@ -313,9 +313,9 @@
       "gdpGrowthSourceStatus": "2025-26",
       "evidence": {
         "gdpGrowth": {
-          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:8c69f6d3578b",
+          "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:c26f14ffe659",
           "sourceKey": "GDP_table.xlsx",
-          "retrievedAt": "2026-09-30T21:58:00.092Z",
+          "retrievedAt": "2026-10-19T21:19:42.153Z",
           "locator": {
             "sheet": "Annual",
             "row": 6,
@@ -359,9 +359,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-            "retrievedAt": "2026-09-30T22:08:49.117Z",
+            "retrievedAt": "2026-10-21T17:50:02.209Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF370000",
               "observationDate": "2010-06-30",
@@ -390,9 +390,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-            "retrievedAt": "2026-09-30T22:08:49.117Z",
+            "retrievedAt": "2026-10-21T17:50:02.209Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF370000",
               "observationDate": "2011-06-30",
@@ -421,9 +421,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-            "retrievedAt": "2026-09-30T22:08:49.117Z",
+            "retrievedAt": "2026-10-21T17:50:02.209Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF370000",
               "observationDate": "2012-06-30",
@@ -452,9 +452,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-            "retrievedAt": "2026-09-30T22:08:49.117Z",
+            "retrievedAt": "2026-10-21T17:50:02.209Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF370000",
               "observationDate": "2013-06-30",
@@ -483,9 +483,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-            "retrievedAt": "2026-09-30T22:08:49.117Z",
+            "retrievedAt": "2026-10-21T17:50:02.209Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF370000",
               "observationDate": "2014-06-30",
@@ -514,9 +514,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-            "retrievedAt": "2026-09-30T22:08:49.117Z",
+            "retrievedAt": "2026-10-21T17:50:02.209Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF370000",
               "observationDate": "2015-06-30",
@@ -545,9 +545,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-            "retrievedAt": "2026-09-30T22:08:49.117Z",
+            "retrievedAt": "2026-10-21T17:50:02.209Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF370000",
               "observationDate": "2016-06-30",
@@ -576,9 +576,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-            "retrievedAt": "2026-09-30T22:08:49.117Z",
+            "retrievedAt": "2026-10-21T17:50:02.209Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF370000",
               "observationDate": "2017-06-30",
@@ -607,9 +607,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-            "retrievedAt": "2026-09-30T22:08:49.117Z",
+            "retrievedAt": "2026-10-21T17:50:02.209Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF370000",
               "observationDate": "2018-06-30",
@@ -638,9 +638,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-            "retrievedAt": "2026-09-30T22:08:49.117Z",
+            "retrievedAt": "2026-10-21T17:50:02.209Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF370000",
               "observationDate": "2019-06-30",
@@ -669,9 +669,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-            "retrievedAt": "2026-09-30T22:08:49.117Z",
+            "retrievedAt": "2026-10-21T17:50:02.209Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF370000",
               "observationDate": "2020-06-30",
@@ -700,9 +700,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-            "retrievedAt": "2026-09-30T22:08:49.117Z",
+            "retrievedAt": "2026-10-21T17:50:02.209Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF370000",
               "observationDate": "2021-06-30",
@@ -731,9 +731,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-            "retrievedAt": "2026-09-30T22:08:49.117Z",
+            "retrievedAt": "2026-10-21T17:50:02.209Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF370000",
               "observationDate": "2022-06-30",
@@ -762,9 +762,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-            "retrievedAt": "2026-09-30T22:08:49.117Z",
+            "retrievedAt": "2026-10-21T17:50:02.209Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF370000",
               "observationDate": "2023-06-30",
@@ -793,9 +793,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-            "retrievedAt": "2026-09-30T22:08:49.117Z",
+            "retrievedAt": "2026-10-21T17:50:02.209Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF370000",
               "observationDate": "2024-06-30",
@@ -824,9 +824,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-            "retrievedAt": "2026-09-30T22:08:49.117Z",
+            "retrievedAt": "2026-10-21T17:50:02.209Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF370000",
               "observationDate": "2025-06-30",
@@ -861,9 +861,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-            "retrievedAt": "2026-09-30T22:08:49.554Z",
+            "retrievedAt": "2026-10-21T17:50:02.821Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF450000",
               "observationDate": "2010-06-30",
@@ -892,9 +892,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-            "retrievedAt": "2026-09-30T22:08:49.554Z",
+            "retrievedAt": "2026-10-21T17:50:02.821Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF450000",
               "observationDate": "2011-06-30",
@@ -923,9 +923,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-            "retrievedAt": "2026-09-30T22:08:49.554Z",
+            "retrievedAt": "2026-10-21T17:50:02.821Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF450000",
               "observationDate": "2012-06-30",
@@ -954,9 +954,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-            "retrievedAt": "2026-09-30T22:08:49.554Z",
+            "retrievedAt": "2026-10-21T17:50:02.821Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF450000",
               "observationDate": "2013-06-30",
@@ -985,9 +985,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-            "retrievedAt": "2026-09-30T22:08:49.554Z",
+            "retrievedAt": "2026-10-21T17:50:02.821Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF450000",
               "observationDate": "2014-06-30",
@@ -1016,9 +1016,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-            "retrievedAt": "2026-09-30T22:08:49.554Z",
+            "retrievedAt": "2026-10-21T17:50:02.821Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF450000",
               "observationDate": "2015-06-30",
@@ -1047,9 +1047,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-            "retrievedAt": "2026-09-30T22:08:49.554Z",
+            "retrievedAt": "2026-10-21T17:50:02.821Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF450000",
               "observationDate": "2016-06-30",
@@ -1078,9 +1078,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-            "retrievedAt": "2026-09-30T22:08:49.554Z",
+            "retrievedAt": "2026-10-21T17:50:02.821Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF450000",
               "observationDate": "2017-06-30",
@@ -1109,9 +1109,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-            "retrievedAt": "2026-09-30T22:08:49.554Z",
+            "retrievedAt": "2026-10-21T17:50:02.821Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF450000",
               "observationDate": "2018-06-30",
@@ -1140,9 +1140,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-            "retrievedAt": "2026-09-30T22:08:49.554Z",
+            "retrievedAt": "2026-10-21T17:50:02.821Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF450000",
               "observationDate": "2019-06-30",
@@ -1171,9 +1171,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-            "retrievedAt": "2026-09-30T22:08:49.554Z",
+            "retrievedAt": "2026-10-21T17:50:02.821Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF450000",
               "observationDate": "2020-06-30",
@@ -1202,9 +1202,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-            "retrievedAt": "2026-09-30T22:08:49.554Z",
+            "retrievedAt": "2026-10-21T17:50:02.821Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF450000",
               "observationDate": "2021-06-30",
@@ -1233,9 +1233,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-            "retrievedAt": "2026-09-30T22:08:49.554Z",
+            "retrievedAt": "2026-10-21T17:50:02.821Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF450000",
               "observationDate": "2022-06-30",
@@ -1264,9 +1264,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-            "retrievedAt": "2026-09-30T22:08:49.554Z",
+            "retrievedAt": "2026-10-21T17:50:02.821Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF450000",
               "observationDate": "2023-06-30",
@@ -1295,9 +1295,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-            "retrievedAt": "2026-09-30T22:08:49.554Z",
+            "retrievedAt": "2026-10-21T17:50:02.821Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF450000",
               "observationDate": "2024-06-30",
@@ -1326,9 +1326,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-            "retrievedAt": "2026-09-30T22:08:49.554Z",
+            "retrievedAt": "2026-10-21T17:50:02.821Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF450000",
               "observationDate": "2025-06-30",
@@ -1363,9 +1363,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-            "retrievedAt": "2026-09-30T22:08:50.011Z",
+            "retrievedAt": "2026-10-21T17:50:03.454Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF010000",
               "observationDate": "2010-06-30",
@@ -1394,9 +1394,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-            "retrievedAt": "2026-09-30T22:08:50.011Z",
+            "retrievedAt": "2026-10-21T17:50:03.454Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF010000",
               "observationDate": "2011-06-30",
@@ -1425,9 +1425,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-            "retrievedAt": "2026-09-30T22:08:50.011Z",
+            "retrievedAt": "2026-10-21T17:50:03.454Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF010000",
               "observationDate": "2012-06-30",
@@ -1456,9 +1456,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-            "retrievedAt": "2026-09-30T22:08:50.011Z",
+            "retrievedAt": "2026-10-21T17:50:03.454Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF010000",
               "observationDate": "2013-06-30",
@@ -1487,9 +1487,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-            "retrievedAt": "2026-09-30T22:08:50.011Z",
+            "retrievedAt": "2026-10-21T17:50:03.454Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF010000",
               "observationDate": "2014-06-30",
@@ -1518,9 +1518,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-            "retrievedAt": "2026-09-30T22:08:50.011Z",
+            "retrievedAt": "2026-10-21T17:50:03.454Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF010000",
               "observationDate": "2015-06-30",
@@ -1549,9 +1549,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-            "retrievedAt": "2026-09-30T22:08:50.011Z",
+            "retrievedAt": "2026-10-21T17:50:03.454Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF010000",
               "observationDate": "2016-06-30",
@@ -1580,9 +1580,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-            "retrievedAt": "2026-09-30T22:08:50.011Z",
+            "retrievedAt": "2026-10-21T17:50:03.454Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF010000",
               "observationDate": "2017-06-30",
@@ -1611,9 +1611,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-            "retrievedAt": "2026-09-30T22:08:50.011Z",
+            "retrievedAt": "2026-10-21T17:50:03.454Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF010000",
               "observationDate": "2018-06-30",
@@ -1642,9 +1642,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-            "retrievedAt": "2026-09-30T22:08:50.011Z",
+            "retrievedAt": "2026-10-21T17:50:03.454Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF010000",
               "observationDate": "2019-06-30",
@@ -1673,9 +1673,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-            "retrievedAt": "2026-09-30T22:08:50.011Z",
+            "retrievedAt": "2026-10-21T17:50:03.454Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF010000",
               "observationDate": "2020-06-30",
@@ -1704,9 +1704,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-            "retrievedAt": "2026-09-30T22:08:50.011Z",
+            "retrievedAt": "2026-10-21T17:50:03.454Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF010000",
               "observationDate": "2021-06-30",
@@ -1735,9 +1735,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-            "retrievedAt": "2026-09-30T22:08:50.011Z",
+            "retrievedAt": "2026-10-21T17:50:03.454Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF010000",
               "observationDate": "2022-06-30",
@@ -1766,9 +1766,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-            "retrievedAt": "2026-09-30T22:08:50.011Z",
+            "retrievedAt": "2026-10-21T17:50:03.454Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF010000",
               "observationDate": "2023-06-30",
@@ -1797,9 +1797,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-            "retrievedAt": "2026-09-30T22:08:50.011Z",
+            "retrievedAt": "2026-10-21T17:50:03.454Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF010000",
               "observationDate": "2024-06-30",
@@ -1828,9 +1828,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-            "retrievedAt": "2026-09-30T22:08:50.011Z",
+            "retrievedAt": "2026-10-21T17:50:03.454Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF010000",
               "observationDate": "2025-06-30",
@@ -1865,9 +1865,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-            "retrievedAt": "2026-09-30T22:08:50.434Z",
+            "retrievedAt": "2026-10-21T17:50:04.098Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF050000",
               "observationDate": "2010-06-30",
@@ -1896,9 +1896,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-            "retrievedAt": "2026-09-30T22:08:50.434Z",
+            "retrievedAt": "2026-10-21T17:50:04.098Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF050000",
               "observationDate": "2011-06-30",
@@ -1927,9 +1927,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-            "retrievedAt": "2026-09-30T22:08:50.434Z",
+            "retrievedAt": "2026-10-21T17:50:04.098Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF050000",
               "observationDate": "2012-06-30",
@@ -1958,9 +1958,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-            "retrievedAt": "2026-09-30T22:08:50.434Z",
+            "retrievedAt": "2026-10-21T17:50:04.098Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF050000",
               "observationDate": "2013-06-30",
@@ -1989,9 +1989,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-            "retrievedAt": "2026-09-30T22:08:50.434Z",
+            "retrievedAt": "2026-10-21T17:50:04.098Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF050000",
               "observationDate": "2014-06-30",
@@ -2020,9 +2020,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-            "retrievedAt": "2026-09-30T22:08:50.434Z",
+            "retrievedAt": "2026-10-21T17:50:04.098Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF050000",
               "observationDate": "2015-06-30",
@@ -2051,9 +2051,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-            "retrievedAt": "2026-09-30T22:08:50.434Z",
+            "retrievedAt": "2026-10-21T17:50:04.098Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF050000",
               "observationDate": "2016-06-30",
@@ -2082,9 +2082,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-            "retrievedAt": "2026-09-30T22:08:50.434Z",
+            "retrievedAt": "2026-10-21T17:50:04.098Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF050000",
               "observationDate": "2017-06-30",
@@ -2113,9 +2113,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-            "retrievedAt": "2026-09-30T22:08:50.434Z",
+            "retrievedAt": "2026-10-21T17:50:04.098Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF050000",
               "observationDate": "2018-06-30",
@@ -2144,9 +2144,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-            "retrievedAt": "2026-09-30T22:08:50.434Z",
+            "retrievedAt": "2026-10-21T17:50:04.098Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF050000",
               "observationDate": "2019-06-30",
@@ -2175,9 +2175,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-            "retrievedAt": "2026-09-30T22:08:50.434Z",
+            "retrievedAt": "2026-10-21T17:50:04.098Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF050000",
               "observationDate": "2020-06-30",
@@ -2206,9 +2206,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-            "retrievedAt": "2026-09-30T22:08:50.434Z",
+            "retrievedAt": "2026-10-21T17:50:04.098Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF050000",
               "observationDate": "2021-06-30",
@@ -2237,9 +2237,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-            "retrievedAt": "2026-09-30T22:08:50.434Z",
+            "retrievedAt": "2026-10-21T17:50:04.098Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF050000",
               "observationDate": "2022-06-30",
@@ -2268,9 +2268,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-            "retrievedAt": "2026-09-30T22:08:50.434Z",
+            "retrievedAt": "2026-10-21T17:50:04.098Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF050000",
               "observationDate": "2023-06-30",
@@ -2299,9 +2299,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-            "retrievedAt": "2026-09-30T22:08:50.434Z",
+            "retrievedAt": "2026-10-21T17:50:04.098Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF050000",
               "observationDate": "2024-06-30",
@@ -2330,9 +2330,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-            "retrievedAt": "2026-09-30T22:08:50.434Z",
+            "retrievedAt": "2026-10-21T17:50:04.098Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF050000",
               "observationDate": "2025-06-30",
@@ -2367,9 +2367,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-            "retrievedAt": "2026-09-30T22:08:50.875Z",
+            "retrievedAt": "2026-10-21T17:50:04.734Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF090000",
               "observationDate": "2010-06-30",
@@ -2398,9 +2398,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-            "retrievedAt": "2026-09-30T22:08:50.875Z",
+            "retrievedAt": "2026-10-21T17:50:04.734Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF090000",
               "observationDate": "2011-06-30",
@@ -2429,9 +2429,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-            "retrievedAt": "2026-09-30T22:08:50.875Z",
+            "retrievedAt": "2026-10-21T17:50:04.734Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF090000",
               "observationDate": "2012-06-30",
@@ -2460,9 +2460,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-            "retrievedAt": "2026-09-30T22:08:50.875Z",
+            "retrievedAt": "2026-10-21T17:50:04.734Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF090000",
               "observationDate": "2013-06-30",
@@ -2491,9 +2491,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-            "retrievedAt": "2026-09-30T22:08:50.875Z",
+            "retrievedAt": "2026-10-21T17:50:04.734Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF090000",
               "observationDate": "2014-06-30",
@@ -2522,9 +2522,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-            "retrievedAt": "2026-09-30T22:08:50.875Z",
+            "retrievedAt": "2026-10-21T17:50:04.734Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF090000",
               "observationDate": "2015-06-30",
@@ -2553,9 +2553,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-            "retrievedAt": "2026-09-30T22:08:50.875Z",
+            "retrievedAt": "2026-10-21T17:50:04.734Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF090000",
               "observationDate": "2016-06-30",
@@ -2584,9 +2584,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-            "retrievedAt": "2026-09-30T22:08:50.875Z",
+            "retrievedAt": "2026-10-21T17:50:04.734Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF090000",
               "observationDate": "2017-06-30",
@@ -2615,9 +2615,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-            "retrievedAt": "2026-09-30T22:08:50.875Z",
+            "retrievedAt": "2026-10-21T17:50:04.734Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF090000",
               "observationDate": "2018-06-30",
@@ -2646,9 +2646,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-            "retrievedAt": "2026-09-30T22:08:50.875Z",
+            "retrievedAt": "2026-10-21T17:50:04.734Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF090000",
               "observationDate": "2019-06-30",
@@ -2677,9 +2677,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-            "retrievedAt": "2026-09-30T22:08:50.875Z",
+            "retrievedAt": "2026-10-21T17:50:04.734Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF090000",
               "observationDate": "2020-06-30",
@@ -2708,9 +2708,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-            "retrievedAt": "2026-09-30T22:08:50.875Z",
+            "retrievedAt": "2026-10-21T17:50:04.734Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF090000",
               "observationDate": "2021-06-30",
@@ -2739,9 +2739,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-            "retrievedAt": "2026-09-30T22:08:50.875Z",
+            "retrievedAt": "2026-10-21T17:50:04.734Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF090000",
               "observationDate": "2022-06-30",
@@ -2770,9 +2770,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-            "retrievedAt": "2026-09-30T22:08:50.875Z",
+            "retrievedAt": "2026-10-21T17:50:04.734Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF090000",
               "observationDate": "2023-06-30",
@@ -2801,9 +2801,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-            "retrievedAt": "2026-09-30T22:08:50.875Z",
+            "retrievedAt": "2026-10-21T17:50:04.734Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF090000",
               "observationDate": "2024-06-30",
@@ -2832,9 +2832,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-            "retrievedAt": "2026-09-30T22:08:50.875Z",
+            "retrievedAt": "2026-10-21T17:50:04.734Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF090000",
               "observationDate": "2025-06-30",
@@ -2869,9 +2869,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-            "retrievedAt": "2026-09-30T22:08:51.318Z",
+            "retrievedAt": "2026-10-21T17:50:05.323Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF130000",
               "observationDate": "2010-06-30",
@@ -2900,9 +2900,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-            "retrievedAt": "2026-09-30T22:08:51.318Z",
+            "retrievedAt": "2026-10-21T17:50:05.323Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF130000",
               "observationDate": "2011-06-30",
@@ -2931,9 +2931,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-            "retrievedAt": "2026-09-30T22:08:51.318Z",
+            "retrievedAt": "2026-10-21T17:50:05.323Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF130000",
               "observationDate": "2012-06-30",
@@ -2962,9 +2962,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-            "retrievedAt": "2026-09-30T22:08:51.318Z",
+            "retrievedAt": "2026-10-21T17:50:05.323Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF130000",
               "observationDate": "2013-06-30",
@@ -2993,9 +2993,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-            "retrievedAt": "2026-09-30T22:08:51.318Z",
+            "retrievedAt": "2026-10-21T17:50:05.323Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF130000",
               "observationDate": "2014-06-30",
@@ -3024,9 +3024,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-            "retrievedAt": "2026-09-30T22:08:51.318Z",
+            "retrievedAt": "2026-10-21T17:50:05.323Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF130000",
               "observationDate": "2015-06-30",
@@ -3055,9 +3055,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-            "retrievedAt": "2026-09-30T22:08:51.318Z",
+            "retrievedAt": "2026-10-21T17:50:05.323Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF130000",
               "observationDate": "2016-06-30",
@@ -3086,9 +3086,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-            "retrievedAt": "2026-09-30T22:08:51.318Z",
+            "retrievedAt": "2026-10-21T17:50:05.323Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF130000",
               "observationDate": "2017-06-30",
@@ -3117,9 +3117,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-            "retrievedAt": "2026-09-30T22:08:51.318Z",
+            "retrievedAt": "2026-10-21T17:50:05.323Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF130000",
               "observationDate": "2018-06-30",
@@ -3148,9 +3148,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-            "retrievedAt": "2026-09-30T22:08:51.318Z",
+            "retrievedAt": "2026-10-21T17:50:05.323Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF130000",
               "observationDate": "2019-06-30",
@@ -3179,9 +3179,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-            "retrievedAt": "2026-09-30T22:08:51.318Z",
+            "retrievedAt": "2026-10-21T17:50:05.323Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF130000",
               "observationDate": "2020-06-30",
@@ -3210,9 +3210,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-            "retrievedAt": "2026-09-30T22:08:51.318Z",
+            "retrievedAt": "2026-10-21T17:50:05.323Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF130000",
               "observationDate": "2021-06-30",
@@ -3241,9 +3241,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-            "retrievedAt": "2026-09-30T22:08:51.318Z",
+            "retrievedAt": "2026-10-21T17:50:05.323Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF130000",
               "observationDate": "2022-06-30",
@@ -3272,9 +3272,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-            "retrievedAt": "2026-09-30T22:08:51.318Z",
+            "retrievedAt": "2026-10-21T17:50:05.323Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF130000",
               "observationDate": "2023-06-30",
@@ -3303,9 +3303,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-            "retrievedAt": "2026-09-30T22:08:51.318Z",
+            "retrievedAt": "2026-10-21T17:50:05.323Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF130000",
               "observationDate": "2024-06-30",
@@ -3334,9 +3334,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-            "retrievedAt": "2026-09-30T22:08:51.318Z",
+            "retrievedAt": "2026-10-21T17:50:05.323Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF130000",
               "observationDate": "2025-06-30",
@@ -3371,9 +3371,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-            "retrievedAt": "2026-09-30T22:08:51.760Z",
+            "retrievedAt": "2026-10-21T17:50:05.948Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF170000",
               "observationDate": "2010-06-30",
@@ -3402,9 +3402,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-            "retrievedAt": "2026-09-30T22:08:51.760Z",
+            "retrievedAt": "2026-10-21T17:50:05.948Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF170000",
               "observationDate": "2011-06-30",
@@ -3433,9 +3433,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-            "retrievedAt": "2026-09-30T22:08:51.760Z",
+            "retrievedAt": "2026-10-21T17:50:05.948Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF170000",
               "observationDate": "2012-06-30",
@@ -3464,9 +3464,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-            "retrievedAt": "2026-09-30T22:08:51.760Z",
+            "retrievedAt": "2026-10-21T17:50:05.948Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF170000",
               "observationDate": "2013-06-30",
@@ -3495,9 +3495,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-            "retrievedAt": "2026-09-30T22:08:51.760Z",
+            "retrievedAt": "2026-10-21T17:50:05.948Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF170000",
               "observationDate": "2014-06-30",
@@ -3526,9 +3526,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-            "retrievedAt": "2026-09-30T22:08:51.760Z",
+            "retrievedAt": "2026-10-21T17:50:05.948Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF170000",
               "observationDate": "2015-06-30",
@@ -3557,9 +3557,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-            "retrievedAt": "2026-09-30T22:08:51.760Z",
+            "retrievedAt": "2026-10-21T17:50:05.948Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF170000",
               "observationDate": "2016-06-30",
@@ -3588,9 +3588,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-            "retrievedAt": "2026-09-30T22:08:51.760Z",
+            "retrievedAt": "2026-10-21T17:50:05.948Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF170000",
               "observationDate": "2017-06-30",
@@ -3619,9 +3619,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-            "retrievedAt": "2026-09-30T22:08:51.760Z",
+            "retrievedAt": "2026-10-21T17:50:05.948Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF170000",
               "observationDate": "2018-06-30",
@@ -3650,9 +3650,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-            "retrievedAt": "2026-09-30T22:08:51.760Z",
+            "retrievedAt": "2026-10-21T17:50:05.948Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF170000",
               "observationDate": "2019-06-30",
@@ -3681,9 +3681,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-            "retrievedAt": "2026-09-30T22:08:51.760Z",
+            "retrievedAt": "2026-10-21T17:50:05.948Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF170000",
               "observationDate": "2020-06-30",
@@ -3712,9 +3712,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-            "retrievedAt": "2026-09-30T22:08:51.760Z",
+            "retrievedAt": "2026-10-21T17:50:05.948Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF170000",
               "observationDate": "2021-06-30",
@@ -3743,9 +3743,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-            "retrievedAt": "2026-09-30T22:08:51.760Z",
+            "retrievedAt": "2026-10-21T17:50:05.948Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF170000",
               "observationDate": "2022-06-30",
@@ -3774,9 +3774,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-            "retrievedAt": "2026-09-30T22:08:51.760Z",
+            "retrievedAt": "2026-10-21T17:50:05.948Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF170000",
               "observationDate": "2023-06-30",
@@ -3805,9 +3805,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-            "retrievedAt": "2026-09-30T22:08:51.760Z",
+            "retrievedAt": "2026-10-21T17:50:05.948Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF170000",
               "observationDate": "2024-06-30",
@@ -3836,9 +3836,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-            "retrievedAt": "2026-09-30T22:08:51.760Z",
+            "retrievedAt": "2026-10-21T17:50:05.948Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF170000",
               "observationDate": "2025-06-30",
@@ -3873,9 +3873,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-            "retrievedAt": "2026-09-30T22:08:52.172Z",
+            "retrievedAt": "2026-10-21T17:50:06.532Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF250000",
               "observationDate": "2010-06-30",
@@ -3904,9 +3904,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-            "retrievedAt": "2026-09-30T22:08:52.172Z",
+            "retrievedAt": "2026-10-21T17:50:06.532Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF250000",
               "observationDate": "2011-06-30",
@@ -3935,9 +3935,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-            "retrievedAt": "2026-09-30T22:08:52.172Z",
+            "retrievedAt": "2026-10-21T17:50:06.532Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF250000",
               "observationDate": "2012-06-30",
@@ -3966,9 +3966,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-            "retrievedAt": "2026-09-30T22:08:52.172Z",
+            "retrievedAt": "2026-10-21T17:50:06.532Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF250000",
               "observationDate": "2013-06-30",
@@ -3997,9 +3997,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-            "retrievedAt": "2026-09-30T22:08:52.172Z",
+            "retrievedAt": "2026-10-21T17:50:06.532Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF250000",
               "observationDate": "2014-06-30",
@@ -4028,9 +4028,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-            "retrievedAt": "2026-09-30T22:08:52.172Z",
+            "retrievedAt": "2026-10-21T17:50:06.532Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF250000",
               "observationDate": "2015-06-30",
@@ -4059,9 +4059,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-            "retrievedAt": "2026-09-30T22:08:52.172Z",
+            "retrievedAt": "2026-10-21T17:50:06.532Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF250000",
               "observationDate": "2016-06-30",
@@ -4090,9 +4090,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-            "retrievedAt": "2026-09-30T22:08:52.172Z",
+            "retrievedAt": "2026-10-21T17:50:06.532Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF250000",
               "observationDate": "2017-06-30",
@@ -4121,9 +4121,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-            "retrievedAt": "2026-09-30T22:08:52.172Z",
+            "retrievedAt": "2026-10-21T17:50:06.532Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF250000",
               "observationDate": "2018-06-30",
@@ -4152,9 +4152,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-            "retrievedAt": "2026-09-30T22:08:52.172Z",
+            "retrievedAt": "2026-10-21T17:50:06.532Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF250000",
               "observationDate": "2019-06-30",
@@ -4183,9 +4183,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-            "retrievedAt": "2026-09-30T22:08:52.172Z",
+            "retrievedAt": "2026-10-21T17:50:06.532Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF250000",
               "observationDate": "2020-06-30",
@@ -4214,9 +4214,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-            "retrievedAt": "2026-09-30T22:08:52.172Z",
+            "retrievedAt": "2026-10-21T17:50:06.532Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF250000",
               "observationDate": "2021-06-30",
@@ -4245,9 +4245,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-            "retrievedAt": "2026-09-30T22:08:52.172Z",
+            "retrievedAt": "2026-10-21T17:50:06.532Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF250000",
               "observationDate": "2022-06-30",
@@ -4276,9 +4276,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-            "retrievedAt": "2026-09-30T22:08:52.172Z",
+            "retrievedAt": "2026-10-21T17:50:06.532Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF250000",
               "observationDate": "2023-06-30",
@@ -4307,9 +4307,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-            "retrievedAt": "2026-09-30T22:08:52.172Z",
+            "retrievedAt": "2026-10-21T17:50:06.532Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF250000",
               "observationDate": "2024-06-30",
@@ -4338,9 +4338,9 @@
           "comments": "",
           "missingReason": null,
           "evidence": {
-            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+            "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
             "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-            "retrievedAt": "2026-09-30T22:08:52.172Z",
+            "retrievedAt": "2026-10-21T17:50:06.532Z",
             "locator": {
               "seriesKey": "TS_GP_PF_SPF_Y.SPF250000",
               "observationDate": "2025-06-30",
@@ -4362,10 +4362,10 @@
       ]
     }
   },
-  "lastChecked": "2026-09-30",
+  "lastChecked": "2026-10-21",
   "sourceEvidence": {
-    "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:8c69f6d3578b": {
-      "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:8c69f6d3578b",
+    "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:c26f14ffe659": {
+      "artifactId": "GDP_table.xlsx:6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761:c26f14ffe659",
       "sha256": "6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761",
       "sourceKey": "GDP_table.xlsx",
       "sourceUrl": "https://www.sbp.org.pk/assets/document/GDP_table.xlsx",
@@ -4373,9 +4373,9 @@
       "path": "/source-evidence/6bcf5cac2a6f2e34acd03f0332eb92132a9b36d5b9ef8bf04245f74d9a449761.xlsx",
       "bytes": 28312,
       "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      "retrievedAt": "2026-09-30T21:58:00.092Z",
-      "parserVersion": "parse-sbp-excel.mjs:sha256:a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a:environment:970297a05ab363c9d54397a83d34cfc9609578a50d28174947479f7795ff3125",
-      "parserPath": "/source-evidence/parser-a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a.txt",
+      "retrievedAt": "2026-10-19T21:19:42.153Z",
+      "parserVersion": "parse-sbp-excel.mjs:sha256:9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61:environment:59d732beee76c28b422afd1ff348106b1d505a74a74ce65bc0e9cecda13b7bba",
+      "parserPath": "/source-evidence/parser-9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61.txt",
       "parserDependencies": [
         {
           "file": "package-lock.json",
@@ -4398,9 +4398,14 @@
           "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
         },
         {
+          "file": "scripts/lib/data-transaction.mjs",
+          "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+          "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+        },
+        {
           "file": "scripts/lib/data-writer.mjs",
-          "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-          "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
         },
         {
           "file": "scripts/lib/ingestion-validation.mjs",
@@ -4434,8 +4439,8 @@
         },
         {
           "file": "scripts/lib/services-headline.mjs",
-          "sha256": "cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5",
-          "sourcePath": "/source-evidence/parser-cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5.txt"
+          "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+          "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
         },
         {
           "file": "scripts/lib/sheet-utils.mjs",
@@ -4464,17 +4469,17 @@
         }
       ]
     },
-    "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5": {
-      "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:0b9c7d6419b5",
+    "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5": {
+      "artifactId": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
       "sha256": "462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b",
       "sourceKey": "TS_GP_PF_SPF_Y.SPF370000",
-      "sourceUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF370000/data?format=json&start_date=2010-01-01&end_date=2026-09-30",
-      "responseUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF370000/data?format=json&start_date=2010-01-01&end_date=2026-09-30",
+      "sourceUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF370000/data?format=json&start_date=2010-01-01&end_date=2026-10-21",
+      "responseUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF370000/data?format=json&start_date=2010-01-01&end_date=2026-10-21",
       "path": "/source-evidence/462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b.json",
       "bytes": 4189,
       "contentType": "application/json;charset=utf-8",
-      "retrievedAt": "2026-09-30T22:08:49.117Z",
-      "parserVersion": "update-data.mjs:sha256:b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1:environment:fa62c8b03b0d33878b4074671762e28c81fef2ee53bc911b48b2be715a86fe83",
+      "retrievedAt": "2026-10-21T17:50:02.209Z",
+      "parserVersion": "update-data.mjs:sha256:b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1:environment:0b82600ff974d33c843540a4274973bbd27490e929465916b01a0d09da5f9744",
       "parserPath": "/source-evidence/parser-b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1.txt",
       "parserDependencies": [
         {
@@ -4498,9 +4503,14 @@
           "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
         },
         {
+          "file": "scripts/lib/data-transaction.mjs",
+          "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+          "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+        },
+        {
           "file": "scripts/lib/data-writer.mjs",
-          "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-          "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
         },
         {
           "file": "scripts/lib/ingestion-validation.mjs",
@@ -4534,8 +4544,8 @@
         },
         {
           "file": "scripts/lib/services-headline.mjs",
-          "sha256": "cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5",
-          "sourcePath": "/source-evidence/parser-cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5.txt"
+          "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+          "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
         },
         {
           "file": "scripts/lib/sheet-utils.mjs",
@@ -4554,8 +4564,8 @@
         },
         {
           "file": "scripts/parse-sbp-excel.mjs",
-          "sha256": "a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a",
-          "sourcePath": "/source-evidence/parser-a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a.txt"
+          "sha256": "9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61",
+          "sourcePath": "/source-evidence/parser-9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61.txt"
         },
         {
           "file": "scripts/pdf-text.mjs",
@@ -4569,17 +4579,17 @@
         }
       ]
     },
-    "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d": {
-      "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32b42fe6fb8d",
+    "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973": {
+      "artifactId": "TS_GP_PF_SPF_Y.SPF450000:7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e:32e516e75973",
       "sha256": "7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e",
       "sourceKey": "TS_GP_PF_SPF_Y.SPF450000",
-      "sourceUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF450000/data?format=json&start_date=2010-01-01&end_date=2026-09-30",
-      "responseUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF450000/data?format=json&start_date=2010-01-01&end_date=2026-09-30",
+      "sourceUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF450000/data?format=json&start_date=2010-01-01&end_date=2026-10-21",
+      "responseUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF450000/data?format=json&start_date=2010-01-01&end_date=2026-10-21",
       "path": "/source-evidence/7bea0115397203fcd32fac18eadbd90cd1bbfcdac1c18b7bb01495037c3ba32e.json",
       "bytes": 4190,
       "contentType": "application/json;charset=utf-8",
-      "retrievedAt": "2026-09-30T22:08:49.554Z",
-      "parserVersion": "update-data.mjs:sha256:b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1:environment:fa62c8b03b0d33878b4074671762e28c81fef2ee53bc911b48b2be715a86fe83",
+      "retrievedAt": "2026-10-21T17:50:02.821Z",
+      "parserVersion": "update-data.mjs:sha256:b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1:environment:0b82600ff974d33c843540a4274973bbd27490e929465916b01a0d09da5f9744",
       "parserPath": "/source-evidence/parser-b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1.txt",
       "parserDependencies": [
         {
@@ -4603,9 +4613,14 @@
           "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
         },
         {
+          "file": "scripts/lib/data-transaction.mjs",
+          "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+          "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+        },
+        {
           "file": "scripts/lib/data-writer.mjs",
-          "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-          "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
         },
         {
           "file": "scripts/lib/ingestion-validation.mjs",
@@ -4639,8 +4654,8 @@
         },
         {
           "file": "scripts/lib/services-headline.mjs",
-          "sha256": "cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5",
-          "sourcePath": "/source-evidence/parser-cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5.txt"
+          "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+          "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
         },
         {
           "file": "scripts/lib/sheet-utils.mjs",
@@ -4659,8 +4674,8 @@
         },
         {
           "file": "scripts/parse-sbp-excel.mjs",
-          "sha256": "a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a",
-          "sourcePath": "/source-evidence/parser-a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a.txt"
+          "sha256": "9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61",
+          "sourcePath": "/source-evidence/parser-9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61.txt"
         },
         {
           "file": "scripts/pdf-text.mjs",
@@ -4674,17 +4689,17 @@
         }
       ]
     },
-    "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863": {
-      "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:1c26f7123863",
+    "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a": {
+      "artifactId": "TS_GP_PF_SPF_Y.SPF010000:5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead:63424247275a",
       "sha256": "5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead",
       "sourceKey": "TS_GP_PF_SPF_Y.SPF010000",
-      "sourceUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF010000/data?format=json&start_date=2010-01-01&end_date=2026-09-30",
-      "responseUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF010000/data?format=json&start_date=2010-01-01&end_date=2026-09-30",
+      "sourceUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF010000/data?format=json&start_date=2010-01-01&end_date=2026-10-21",
+      "responseUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF010000/data?format=json&start_date=2010-01-01&end_date=2026-10-21",
       "path": "/source-evidence/5db9fc09e417ba39bff518921b62df9808e7095d6e4217ba60c0faca8f5a8ead.json",
       "bytes": 4160,
       "contentType": "application/json;charset=utf-8",
-      "retrievedAt": "2026-09-30T22:08:50.011Z",
-      "parserVersion": "update-data.mjs:sha256:b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1:environment:fa62c8b03b0d33878b4074671762e28c81fef2ee53bc911b48b2be715a86fe83",
+      "retrievedAt": "2026-10-21T17:50:03.454Z",
+      "parserVersion": "update-data.mjs:sha256:b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1:environment:0b82600ff974d33c843540a4274973bbd27490e929465916b01a0d09da5f9744",
       "parserPath": "/source-evidence/parser-b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1.txt",
       "parserDependencies": [
         {
@@ -4708,9 +4723,14 @@
           "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
         },
         {
+          "file": "scripts/lib/data-transaction.mjs",
+          "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+          "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+        },
+        {
           "file": "scripts/lib/data-writer.mjs",
-          "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-          "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
         },
         {
           "file": "scripts/lib/ingestion-validation.mjs",
@@ -4744,8 +4764,8 @@
         },
         {
           "file": "scripts/lib/services-headline.mjs",
-          "sha256": "cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5",
-          "sourcePath": "/source-evidence/parser-cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5.txt"
+          "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+          "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
         },
         {
           "file": "scripts/lib/sheet-utils.mjs",
@@ -4764,8 +4784,8 @@
         },
         {
           "file": "scripts/parse-sbp-excel.mjs",
-          "sha256": "a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a",
-          "sourcePath": "/source-evidence/parser-a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a.txt"
+          "sha256": "9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61",
+          "sourcePath": "/source-evidence/parser-9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61.txt"
         },
         {
           "file": "scripts/pdf-text.mjs",
@@ -4779,17 +4799,17 @@
         }
       ]
     },
-    "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6": {
-      "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:ef82dfd393d6",
+    "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6": {
+      "artifactId": "TS_GP_PF_SPF_Y.SPF050000:2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052:509a52870ea6",
       "sha256": "2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052",
       "sourceKey": "TS_GP_PF_SPF_Y.SPF050000",
-      "sourceUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF050000/data?format=json&start_date=2010-01-01&end_date=2026-09-30",
-      "responseUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF050000/data?format=json&start_date=2010-01-01&end_date=2026-09-30",
+      "sourceUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF050000/data?format=json&start_date=2010-01-01&end_date=2026-10-21",
+      "responseUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF050000/data?format=json&start_date=2010-01-01&end_date=2026-10-21",
       "path": "/source-evidence/2bb4cae98d95c63b238c2c50ad5a8da6e37423d2f9cfc522e72a79cc7ae76052.json",
       "bytes": 4128,
       "contentType": "application/json;charset=utf-8",
-      "retrievedAt": "2026-09-30T22:08:50.434Z",
-      "parserVersion": "update-data.mjs:sha256:b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1:environment:fa62c8b03b0d33878b4074671762e28c81fef2ee53bc911b48b2be715a86fe83",
+      "retrievedAt": "2026-10-21T17:50:04.098Z",
+      "parserVersion": "update-data.mjs:sha256:b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1:environment:0b82600ff974d33c843540a4274973bbd27490e929465916b01a0d09da5f9744",
       "parserPath": "/source-evidence/parser-b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1.txt",
       "parserDependencies": [
         {
@@ -4813,9 +4833,14 @@
           "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
         },
         {
+          "file": "scripts/lib/data-transaction.mjs",
+          "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+          "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+        },
+        {
           "file": "scripts/lib/data-writer.mjs",
-          "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-          "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
         },
         {
           "file": "scripts/lib/ingestion-validation.mjs",
@@ -4849,8 +4874,8 @@
         },
         {
           "file": "scripts/lib/services-headline.mjs",
-          "sha256": "cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5",
-          "sourcePath": "/source-evidence/parser-cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5.txt"
+          "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+          "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
         },
         {
           "file": "scripts/lib/sheet-utils.mjs",
@@ -4869,8 +4894,8 @@
         },
         {
           "file": "scripts/parse-sbp-excel.mjs",
-          "sha256": "a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a",
-          "sourcePath": "/source-evidence/parser-a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a.txt"
+          "sha256": "9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61",
+          "sourcePath": "/source-evidence/parser-9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61.txt"
         },
         {
           "file": "scripts/pdf-text.mjs",
@@ -4884,17 +4909,17 @@
         }
       ]
     },
-    "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e": {
-      "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:556c9e5b8c0e",
+    "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0": {
+      "artifactId": "TS_GP_PF_SPF_Y.SPF090000:22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693:51570dde10e0",
       "sha256": "22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693",
       "sourceKey": "TS_GP_PF_SPF_Y.SPF090000",
-      "sourceUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF090000/data?format=json&start_date=2010-01-01&end_date=2026-09-30",
-      "responseUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF090000/data?format=json&start_date=2010-01-01&end_date=2026-09-30",
+      "sourceUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF090000/data?format=json&start_date=2010-01-01&end_date=2026-10-21",
+      "responseUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF090000/data?format=json&start_date=2010-01-01&end_date=2026-10-21",
       "path": "/source-evidence/22811d6cc3f7a66c57a221eee335556c78bba368d90260dee9d4d5ef87f44693.json",
       "bytes": 4181,
       "contentType": "application/json;charset=utf-8",
-      "retrievedAt": "2026-09-30T22:08:50.875Z",
-      "parserVersion": "update-data.mjs:sha256:b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1:environment:fa62c8b03b0d33878b4074671762e28c81fef2ee53bc911b48b2be715a86fe83",
+      "retrievedAt": "2026-10-21T17:50:04.734Z",
+      "parserVersion": "update-data.mjs:sha256:b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1:environment:0b82600ff974d33c843540a4274973bbd27490e929465916b01a0d09da5f9744",
       "parserPath": "/source-evidence/parser-b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1.txt",
       "parserDependencies": [
         {
@@ -4918,9 +4943,14 @@
           "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
         },
         {
+          "file": "scripts/lib/data-transaction.mjs",
+          "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+          "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+        },
+        {
           "file": "scripts/lib/data-writer.mjs",
-          "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-          "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
         },
         {
           "file": "scripts/lib/ingestion-validation.mjs",
@@ -4954,8 +4984,8 @@
         },
         {
           "file": "scripts/lib/services-headline.mjs",
-          "sha256": "cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5",
-          "sourcePath": "/source-evidence/parser-cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5.txt"
+          "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+          "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
         },
         {
           "file": "scripts/lib/sheet-utils.mjs",
@@ -4974,8 +5004,8 @@
         },
         {
           "file": "scripts/parse-sbp-excel.mjs",
-          "sha256": "a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a",
-          "sourcePath": "/source-evidence/parser-a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a.txt"
+          "sha256": "9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61",
+          "sourcePath": "/source-evidence/parser-9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61.txt"
         },
         {
           "file": "scripts/pdf-text.mjs",
@@ -4989,17 +5019,17 @@
         }
       ]
     },
-    "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3": {
-      "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:2a121688a0c3",
+    "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216": {
+      "artifactId": "TS_GP_PF_SPF_Y.SPF130000:e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c:630fb7590216",
       "sha256": "e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c",
       "sourceKey": "TS_GP_PF_SPF_Y.SPF130000",
-      "sourceUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF130000/data?format=json&start_date=2010-01-01&end_date=2026-09-30",
-      "responseUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF130000/data?format=json&start_date=2010-01-01&end_date=2026-09-30",
+      "sourceUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF130000/data?format=json&start_date=2010-01-01&end_date=2026-10-21",
+      "responseUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF130000/data?format=json&start_date=2010-01-01&end_date=2026-10-21",
       "path": "/source-evidence/e3f8189aa5e1dc5b62f74c8ba779cd4d7aaa8165bde5cd8f3fa98058b1b3976c.json",
       "bytes": 4227,
       "contentType": "application/json;charset=utf-8",
-      "retrievedAt": "2026-09-30T22:08:51.318Z",
-      "parserVersion": "update-data.mjs:sha256:b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1:environment:fa62c8b03b0d33878b4074671762e28c81fef2ee53bc911b48b2be715a86fe83",
+      "retrievedAt": "2026-10-21T17:50:05.323Z",
+      "parserVersion": "update-data.mjs:sha256:b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1:environment:0b82600ff974d33c843540a4274973bbd27490e929465916b01a0d09da5f9744",
       "parserPath": "/source-evidence/parser-b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1.txt",
       "parserDependencies": [
         {
@@ -5023,9 +5053,14 @@
           "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
         },
         {
+          "file": "scripts/lib/data-transaction.mjs",
+          "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+          "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+        },
+        {
           "file": "scripts/lib/data-writer.mjs",
-          "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-          "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
         },
         {
           "file": "scripts/lib/ingestion-validation.mjs",
@@ -5059,8 +5094,8 @@
         },
         {
           "file": "scripts/lib/services-headline.mjs",
-          "sha256": "cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5",
-          "sourcePath": "/source-evidence/parser-cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5.txt"
+          "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+          "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
         },
         {
           "file": "scripts/lib/sheet-utils.mjs",
@@ -5079,8 +5114,8 @@
         },
         {
           "file": "scripts/parse-sbp-excel.mjs",
-          "sha256": "a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a",
-          "sourcePath": "/source-evidence/parser-a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a.txt"
+          "sha256": "9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61",
+          "sourcePath": "/source-evidence/parser-9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61.txt"
         },
         {
           "file": "scripts/pdf-text.mjs",
@@ -5094,17 +5129,17 @@
         }
       ]
     },
-    "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4": {
-      "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8c1b9ef7a4",
+    "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762": {
+      "artifactId": "TS_GP_PF_SPF_Y.SPF170000:c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87:0d8d30f3b762",
       "sha256": "c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87",
       "sourceKey": "TS_GP_PF_SPF_Y.SPF170000",
-      "sourceUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF170000/data?format=json&start_date=2010-01-01&end_date=2026-09-30",
-      "responseUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF170000/data?format=json&start_date=2010-01-01&end_date=2026-09-30",
+      "sourceUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF170000/data?format=json&start_date=2010-01-01&end_date=2026-10-21",
+      "responseUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF170000/data?format=json&start_date=2010-01-01&end_date=2026-10-21",
       "path": "/source-evidence/c6b09a44c50ecaf477acd3c61582fec94ded5421a980ebf56f2fe5bb1abcdc87.json",
       "bytes": 4258,
       "contentType": "application/json;charset=utf-8",
-      "retrievedAt": "2026-09-30T22:08:51.760Z",
-      "parserVersion": "update-data.mjs:sha256:b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1:environment:fa62c8b03b0d33878b4074671762e28c81fef2ee53bc911b48b2be715a86fe83",
+      "retrievedAt": "2026-10-21T17:50:05.948Z",
+      "parserVersion": "update-data.mjs:sha256:b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1:environment:0b82600ff974d33c843540a4274973bbd27490e929465916b01a0d09da5f9744",
       "parserPath": "/source-evidence/parser-b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1.txt",
       "parserDependencies": [
         {
@@ -5128,9 +5163,14 @@
           "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
         },
         {
+          "file": "scripts/lib/data-transaction.mjs",
+          "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+          "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+        },
+        {
           "file": "scripts/lib/data-writer.mjs",
-          "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-          "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
         },
         {
           "file": "scripts/lib/ingestion-validation.mjs",
@@ -5164,8 +5204,8 @@
         },
         {
           "file": "scripts/lib/services-headline.mjs",
-          "sha256": "cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5",
-          "sourcePath": "/source-evidence/parser-cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5.txt"
+          "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+          "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
         },
         {
           "file": "scripts/lib/sheet-utils.mjs",
@@ -5184,8 +5224,8 @@
         },
         {
           "file": "scripts/parse-sbp-excel.mjs",
-          "sha256": "a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a",
-          "sourcePath": "/source-evidence/parser-a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a.txt"
+          "sha256": "9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61",
+          "sourcePath": "/source-evidence/parser-9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61.txt"
         },
         {
           "file": "scripts/pdf-text.mjs",
@@ -5199,17 +5239,17 @@
         }
       ]
     },
-    "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a": {
-      "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:e6eba5f37d6a",
+    "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00": {
+      "artifactId": "TS_GP_PF_SPF_Y.SPF250000:a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5:29efd1ac8a00",
       "sha256": "a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5",
       "sourceKey": "TS_GP_PF_SPF_Y.SPF250000",
-      "sourceUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF250000/data?format=json&start_date=2010-01-01&end_date=2026-09-30",
-      "responseUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF250000/data?format=json&start_date=2010-01-01&end_date=2026-09-30",
+      "sourceUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF250000/data?format=json&start_date=2010-01-01&end_date=2026-10-21",
+      "responseUrl": "https://easydata.sbp.org.pk/api/v1/series/TS_GP_PF_SPF_Y.SPF250000/data?format=json&start_date=2010-01-01&end_date=2026-10-21",
       "path": "/source-evidence/a763d6bde42cd7d6225a7149082f2544ba48bc11a9d0234ed54bbc5b456fc1b5.json",
       "bytes": 4346,
       "contentType": "application/json;charset=utf-8",
-      "retrievedAt": "2026-09-30T22:08:52.172Z",
-      "parserVersion": "update-data.mjs:sha256:b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1:environment:fa62c8b03b0d33878b4074671762e28c81fef2ee53bc911b48b2be715a86fe83",
+      "retrievedAt": "2026-10-21T17:50:06.532Z",
+      "parserVersion": "update-data.mjs:sha256:b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1:environment:0b82600ff974d33c843540a4274973bbd27490e929465916b01a0d09da5f9744",
       "parserPath": "/source-evidence/parser-b0474b6e87ded8cb9e1124738d94e51c69499fb1e06551c89fe3f63d359c16f1.txt",
       "parserDependencies": [
         {
@@ -5233,9 +5273,14 @@
           "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
         },
         {
+          "file": "scripts/lib/data-transaction.mjs",
+          "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+          "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+        },
+        {
           "file": "scripts/lib/data-writer.mjs",
-          "sha256": "449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56",
-          "sourcePath": "/source-evidence/parser-449f0ea6ac9f2bf29a445bd84ebc9f0e88c059734c07f3b8edfc6f5144c50e56.txt"
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
         },
         {
           "file": "scripts/lib/ingestion-validation.mjs",
@@ -5269,8 +5314,8 @@
         },
         {
           "file": "scripts/lib/services-headline.mjs",
-          "sha256": "cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5",
-          "sourcePath": "/source-evidence/parser-cc46645e29d38e6a9b187c3eb7442845c2fc7ee6f1822b0ea83749d964b72ce5.txt"
+          "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+          "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
         },
         {
           "file": "scripts/lib/sheet-utils.mjs",
@@ -5289,8 +5334,8 @@
         },
         {
           "file": "scripts/parse-sbp-excel.mjs",
-          "sha256": "a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a",
-          "sourcePath": "/source-evidence/parser-a3d233d101879afbcae65d0dd01b24cd9fe56bbd520939455dea72ba84691e0a.txt"
+          "sha256": "9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61",
+          "sourcePath": "/source-evidence/parser-9b1bdfe02e84c85061c9f91dcca1bdf4fbffea03c29d74546e165397af7f0b61.txt"
         },
         {
           "file": "scripts/pdf-text.mjs",
