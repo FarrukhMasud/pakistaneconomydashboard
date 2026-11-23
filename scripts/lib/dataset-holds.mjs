@@ -1,4 +1,20 @@
 import { datasetPreviewHash, evaluateUpdatePreview, previewHash } from './preview-validation.mjs';
+import { readFile } from 'node:fs/promises';
+import { resolve, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
+
+export async function isDatasetHeld(dataset, data, {
+  readHold = async id => JSON.parse(await readFile(resolve(root, '.github', 'data-reviews', `${id}.json`), 'utf8')),
+} = {}) {
+  if (data.publication?.status !== 'withheld' || !data.publication.pendingPreviewHash) return false;
+  if (!/^[a-z0-9-]+$/.test(dataset)) throw new Error('Invalid held dataset identifier');
+  const hold = await readHold(dataset);
+  if (hold.dataset !== dataset) throw new Error('Dataset hold identifier mismatch');
+  checkDatasetHold(hold, data);
+  return true;
+}
 
 const WITHHELD_METADATA = new Set([
   'title', 'dataSource', 'sourceUrl', 'lastUpdated', 'lastChecked',

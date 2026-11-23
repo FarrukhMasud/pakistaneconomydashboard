@@ -25,16 +25,15 @@
   "dates": {
     "observation": null,
     "publication": null,
-    "verification": "2026-10-21T17:50:01.310Z",
-    "dashboardUpdated": "2026-10-21"
+    "verification": "2026-11-23T20:36:48.745Z",
+    "dashboardUpdated": "2026-11-23"
   },
-  "lastUpdated": "2026-10-21",
-  "lastChecked": "2026-10-21",
+  "lastUpdated": "2026-11-23",
+  "lastChecked": "2026-11-23",
   "licence": "Consult the issuing institution for reuse terms. Source attribution does not establish a redistribution licence.",
   "data": {
-    "title": "Foreign Direct Investment",
+    "title": "fdi",
     "dataSource": "SBP",
-    "sourceUrl": "https://archive.sbp.org.pk/ecodata/NetinflowSummary.xls",
     "reviewRequired": true,
     "reviewReason": "Foreign Direct Investment is temporarily withheld pending two-person review of material historical revisions in official-source data. Other independently verified datasets are published separately.",
     "publication": {
@@ -46,7 +45,7 @@
       ],
       "pendingPreviewHash": "438c7515445ef040bc83150f93aacce21530b470018a04e7618bc5fdbb191fd5"
     },
-    "lastUpdated": "2026-10-21",
-    "lastChecked": "2026-10-21"
+    "lastUpdated": "2026-11-23",
+    "lastChecked": "2026-11-23"
   }
 }

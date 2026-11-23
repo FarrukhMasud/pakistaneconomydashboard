@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "status": "passed",
-  "checkedAt": "2026-10-21T18:24:46.821Z",
+  "checkedAt": "2026-11-23T20:38:07.583Z",
   "datasets": {
     "reserves": {
       "status": "passed",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
-      "contentHash": "e2cf00509e6014b545469330fdbd8274318bcf8f57bc64ed0b772b4aca931ad2",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
+      "contentHash": "80f383b8fc85b1e4a2d2748d0bf600f5f2fd44d45b6d61ba5c8b29bcc2964436",
       "checks": [
         {
           "id": "audit-sanity.mjs",
@@ -24,8 +24,8 @@
     },
     "exchange-rates": {
       "status": "passed",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
-      "contentHash": "fd98dea0d290bd9797a38c016f1ff824ad555e62e4b35e445227f431234e6e48",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
+      "contentHash": "afb305484c08a1d2f5da112fb261c99a03628b606498caaec15dde39330d6b81",
       "checks": [
         {
           "id": "audit-sanity.mjs",
@@ -43,8 +43,8 @@
     },
     "remittances": {
       "status": "passed",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
-      "contentHash": "f157553ecf5d9f1560cacaf85dbcb434715adb6b9e3f895e74d593f5b64414ac",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
+      "contentHash": "73545886803cd150b6e7e386ef462806d181bf2752796ed3590c5c6e360fe31b",
       "checks": [
         {
           "id": "audit-sanity.mjs",
@@ -62,8 +62,8 @@
     },
     "trade": {
       "status": "passed",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
-      "contentHash": "74daa25c5fba3ff8d9afabf4f22665deea6f48baa41af6627093d973be6d43b0",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
+      "contentHash": "abd7e762c6c145eea5d74850318224d113c2c407405367dd125ee8994ba937dc",
       "checks": [
         {
           "id": "audit-sanity.mjs",
@@ -81,8 +81,8 @@
     },
     "fdi": {
       "status": "pending",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
-      "contentHash": "a43cf867ae238db842b9fdefa51a527923c8b011ea6fefef611a9fa17621bc9f",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
+      "contentHash": "de11891ed8b88197a19c3d66ab9014eabecc4f19bd501c9bf4399b0320ccfcd8",
       "checks": [
         {
           "id": "audit-sanity.mjs",
@@ -100,8 +100,8 @@
     },
     "services": {
       "status": "passed",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
-      "contentHash": "bb51fa0ca4d8943f0f50ef22765cc6bdaed960ec13ddeea196157c552b64e1de",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
+      "contentHash": "6c5e8b51666ef6d927c42eae9a32dca5b90362084a04388e62b364c4c11a9aab",
       "checks": [
         {
           "id": "audit-sanity.mjs",
@@ -119,8 +119,8 @@
     },
     "inflation": {
       "status": "passed",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
-      "contentHash": "ece7d23dcaaec8cbeb4608cec202a84c42338f22f888caec854d6e5e7e05bdd8",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
+      "contentHash": "4c19fbaa6fa100ab31519e0abfb3316a3974be983ac878ef7fcf07a3725c0b9a",
       "checks": [
         {
           "id": "audit-sanity.mjs",
@@ -138,8 +138,8 @@
     },
     "monetary": {
       "status": "passed",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
-      "contentHash": "9b0c4c7e2d32565799717477737c22c737c419066a74986e081a77bfc346ec03",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
+      "contentHash": "d5090574c4d2d6bca010d4c43ce459524f4e2bdaac9564d5950affad0235adf0",
       "checks": [
         {
           "id": "audit-sanity.mjs",
@@ -156,9 +156,9 @@
       ]
     },
     "fiscal": {
-      "status": "passed",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
-      "contentHash": "c7118851b31b1d8262077276802537cdb642893633778a65d3c4f9eee7089415",
+      "status": "pending",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
+      "contentHash": "1119fd2b12730c31829e16efac64a2ee45e37c68556fa7d80dfc1c4d550cf414",
       "checks": [
         {
           "id": "audit-sanity.mjs",
@@ -176,8 +176,8 @@
     },
     "fbr-tax": {
       "status": "passed",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
-      "contentHash": "759f7a2aaefbfa41d6aad32015683a23b684577dfd328bd2f03be91a64df1e81",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
+      "contentHash": "66472ce03f90573aabb35806ae88d5d08590628866bc1d9f2f4009e01144bb7b",
       "checks": [
         {
           "id": "audit-sanity.mjs",
@@ -195,7 +195,7 @@
     },
     "imf-tracker": {
       "status": "pending",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
       "contentHash": "728531331d8accd8ad245d2b85e0f40c5a14273d683fedc9a44c758636b373a9",
       "checks": [
         {
@@ -214,7 +214,7 @@
     },
     "monetary-policy": {
       "status": "pending",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
       "contentHash": "2a07daa7699b53f0ae93685eed572cb95746399c366f864d48a2fcc66782e1a2",
       "checks": [
         {
@@ -233,7 +233,7 @@
     },
     "circular-debt": {
       "status": "pending",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
       "contentHash": "619099dc05f69d3aee4a3965bb90463e097cd87a63caffda3807a14dec1efb43",
       "checks": [
         {
@@ -252,8 +252,8 @@
     },
     "external-debt": {
       "status": "passed",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
-      "contentHash": "c1cda8881917a5173f269b62f1c2ab4c92bbc16db831a9a774e65d3688919dca",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
+      "contentHash": "b42b43fe2e3b896196a38362292aac224270b3878257c4bd677fb91295fdaed7",
       "checks": [
         {
           "id": "audit-sanity.mjs",
@@ -271,8 +271,8 @@
     },
     "reserves-adequacy": {
       "status": "passed",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
-      "contentHash": "caab2855badf9cf7d3bdd54c19f54e6c7b07a8152e1e639c934d7bd2535c44ef",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
+      "contentHash": "d875196e9eda75e0e2620b11dea2383b305567b0805d1655540c720fa43dae5c",
       "checks": [
         {
           "id": "audit-sanity.mjs",
@@ -290,7 +290,7 @@
     },
     "budget-federal": {
       "status": "pending",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
       "contentHash": "f4c4dd85d3ec57dca28845af236016d13764ef7af3ffc0cf6a429949c5da9da7",
       "checks": [
         {
@@ -309,7 +309,7 @@
     },
     "budget-provincial": {
       "status": "pending",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
       "contentHash": "23cb78559898ebc457165510f2f69de2ce9a8a255339b68e9dedd6a8819f135a",
       "checks": [
         {
@@ -328,8 +328,8 @@
     },
     "peer-comparison": {
       "status": "passed",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
-      "contentHash": "b66a94a4de511e1e6933772e13f402c0d4e8fb09fa44a746c5afbf0598a1bf99",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
+      "contentHash": "ac10e78b3ff54842648ce2b6c8f742a13ad9867d14f3d855393d3ab69a8f08bc",
       "checks": [
         {
           "id": "audit-sanity.mjs",
@@ -347,7 +347,7 @@
     },
     "economic-events": {
       "status": "pending",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
       "contentHash": "26782250279df342ba838aa9d5fe96660267c26c2d42bbfdc4928d15847979d3",
       "checks": [
         {
@@ -366,7 +366,7 @@
     },
     "explainers": {
       "status": "pending",
-      "checkedAt": "2026-10-21T18:24:46.821Z",
+      "checkedAt": "2026-11-23T20:38:07.583Z",
       "contentHash": "b833d767b31f3a39ae9a189ec62407c26d940673a379584fbf1a8108eb19cf04",
       "checks": [
         {

@@ -279,6 +279,37 @@ This runs these steps:
 Use `npm run update:local` to skip the git commit & push (and therefore
 the Cloudflare auto-deploy).
 
+#### Temporary refresh without the SBP API
+
+When EasyData is unavailable, explicitly select official downloadable files:
+
+```bash
+npm run update:local -- --official-files --month 2026-10
+```
+
+No SBP API key or EasyData request is used in this mode. `--month` selects the
+Inflation Monitor issue (defaults to the previous completed calendar month).
+Remittances and monetary aggregates use the latest dated Excel tables linked
+from SBP's Economic Data page; monthly FDI uses the BOP workbook. Public finance
+uses the September 2026 Statistical Bulletin's consolidated annual table,
+currently through FY26, converting billion rupees to the canonical million.
+That bulletin URL must be reviewed before using file mode for a later annual release.
+
+File mode updates the latest printed monthly/annual period, plus the latest two
+monetary months; it retains earlier observations with their original evidence.
+Monetary growth is explicitly calculated from stocks exactly 52 weeks (364 days)
+apart, not from fiscal-year-to-date flows in the summary PDF. Every new figure
+retains its immutable file and exact Excel cell or PDF coordinates; calculations
+retain both inputs. Missing dates, changed layouts, inconsistent totals and
+unsuccessful downloads stop publication. Existing review holds still apply.
+
+Freshness checks follow the configured file sources only after verifying that
+the latest series are backed by those files. Earlier API failures remain in the
+acquisition ledger; they are not rewritten as successful API checks. All normal
+tests, evidence audits, anomaly reviews and release gates still run. Run
+`npm run ci:audit` before committing and pushing. Omit `--official-files` to
+return to normal API-based refreshes once EasyData is working again.
+
 > **FBR monthly data:** `update-fbr.mjs` auto-refreshes the *closed* fiscal
 > year from FBR's official PDF (exact, internally validated — the parsed
 > monthly nets must sum to the printed full-year total or the file is left

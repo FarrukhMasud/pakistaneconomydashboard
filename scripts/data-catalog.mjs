@@ -1,5 +1,6 @@
 import { periodEndDate, buildReleaseRow } from './lib/release-calendar.mjs';
 import { officialDomain } from './lib/source-evidence.mjs';
+import { officialFileSourceKeys } from './lib/dataset-validation.mjs';
 
 export const LIVE_URL = 'https://economyofpakistan.com';
 
@@ -100,6 +101,8 @@ export const DATASETS = [
   },
   {
     id: 'remittances',
+    fileSources: ['Homeremit_Arch.xlsx'],
+    fileSourceUrl: 'https://www.sbp.org.pk/assets/document/Homeremit_Arch.xlsx',
     sourceType: 'official-primary',
     label: "Workers' Remittances",
     file: 'remittances.json',
@@ -132,6 +135,8 @@ export const DATASETS = [
   },
   {
     id: 'fdi',
+    fileSources: ['Balancepayment_BPM6.xls', 'Netinflow.xls', 'NetinflowSummary.xls'],
+    fileSourceUrl: 'https://www.sbp.org.pk/assets/document/Balancepayment_BPM6.xls',
     sourceType: 'official-primary',
     label: 'Foreign Direct Investment',
     file: 'fdi.json',
@@ -168,6 +173,8 @@ export const DATASETS = [
   },
   {
     id: 'inflation',
+    fileSources: ['Inflation_Monitor.pdf'],
+    fileSourceUrl: 'https://www.sbp.org.pk/our-operations/publications/inflation-monitor/369',
     sourceType: 'official-primary',
     label: 'Inflation',
     file: 'inflation.json',
@@ -184,6 +191,8 @@ export const DATASETS = [
   },
   {
     id: 'monetary',
+    fileSources: ['BroadMoney_M2_Arch.xls', 'ReserveMoney_Arch.xls'],
+    fileSourceUrl: 'https://www.sbp.org.pk/assets/document/BroadMoney_M2_Arch.xls',
     sourceType: 'official-primary',
     label: 'Monetary Sector',
     file: 'monetary.json',
@@ -200,6 +209,8 @@ export const DATASETS = [
   },
   {
     id: 'fiscal',
+    fileSources: ['GDP_table.xlsx', 'MSB_SEP_2026_Chap10.pdf'],
+    fileSourceUrl: 'https://www.sbp.org.pk/assets/documents/bulletin/MSB_SEP_2026_Chap10.pdf',
     sourceType: 'official-primary',
     label: 'Public Finance & GDP',
     file: 'fiscal.json',
@@ -479,14 +490,15 @@ export function getDatasetFreshness(dataset, data, { now = new Date(), checks = 
   };
   const authenticity = withheld ? 'unavailable'
     : hasReceipt(evidence) && ['official-primary', 'official-derived'].includes(sourceType) ? sourceType : 'unverified';
-  const sourceKeys = new Set([dataset.sourceFile, ...(dataset.apiSeries || [])].filter(Boolean)
+  const fileSources = officialFileSourceKeys(dataset, data);
+  const sourceKeys = new Set((fileSources || [dataset.sourceFile, ...(dataset.apiSeries || [])]).filter(Boolean)
     .flatMap(key => key.includes('*') ? Object.keys(checks).filter(candidate => candidate.startsWith(key.split('*')[0])) : [key]));
   const gatherEvidence = value => {
     if (!value || typeof value !== 'object') return;
     if (value.artifactId && value.sourceKey) sourceKeys.add(value.sourceKey);
     for (const item of Object.values(value)) gatherEvidence(item);
   };
-  gatherEvidence(data);
+  if (!fileSources) gatherEvidence(data);
   const keys = [...sourceKeys];
   const checkDates = keys.filter(key => checks[key]?.status === 'success').map(key => checks[key].checkedAt).filter(Boolean).sort();
   const verifiedAt = checkDates.at(-1) || verificationDate(data);
@@ -505,9 +517,9 @@ export function getDatasetFreshness(dataset, data, { now = new Date(), checks = 
     id: dataset.id,
     label: dataset.label,
     file: dataset.file,
-    source: dataset.source,
-    sourceUrl: dataset.sourceUrl,
-    sourceFile: dataset.sourceFile || null,
+    source: fileSources ? 'State Bank of Pakistan (official downloadable files)' : dataset.source,
+    sourceUrl: fileSources ? dataset.fileSourceUrl : dataset.sourceUrl,
+    sourceFile: fileSources?.[0] || dataset.sourceFile || null,
     sourceType,
     authenticity,
     publication,
@@ -521,8 +533,8 @@ export function getDatasetFreshness(dataset, data, { now = new Date(), checks = 
     sourceCheck: sourceFailed ? 'failed' : keys.length && keys.every(key => checks[key]?.status === 'success') ? 'success' : 'not-recorded',
     sourceLabel: data.sourceLabel || data.fytd?.sourceLabel || null,
     verifiedFrom: Array.isArray(data.verifiedFrom) ? data.verifiedFrom : null,
-    apiSeries: dataset.apiSeries || null,
-    parser: dataset.parser,
+    apiSeries: fileSources ? null : dataset.apiSeries || null,
+    parser: fileSources ? 'update-official-files.mjs' : dataset.parser,
     cadence: dataset.cadence,
     expectedLag: dataset.expectedLag,
     critical: dataset.critical,

@@ -91,7 +91,7 @@ async function buildNotes() {
     notes['inflation.cpiPath'] = note({
       text: `Headline CPI inflation peaked at ${num(peak.value)}% year-on-year in ${monthLabel(peak.date)} and stood at ${num(latest.value)}% in ${monthLabel(latest.date)}. This is the most widely tracked inflation measure in Pakistan.`,
       derivation: `Maximum and latest observation of the national CPI year-on-year series across ${cpi.length} months from ${monthLabel(cpi[0].date)}.`,
-      sources: cite('pbs-cpi', 'sbp-easydata'),
+      sources: cite('pbs-cpi', 'sbp-easydata', ...(inflation.sourceMode === 'official-files' ? ['Inflation_Monitor.pdf'] : [])),
       asOf: latest.date,
     });
   }
@@ -193,7 +193,7 @@ async function buildNotes() {
     notes['fiscal.revenueGap'] = note({
       text: `In ${revenue.fy} total revenue of ₨${num(revenue.value / 1_000_000, 1)}tn covered ${num(coverage)}% of total expenditure of ₨${num(expenditure.value / 1_000_000, 1)}tn. The separately reported primary balance was a ${primary.value >= 0 ? 'surplus' : 'deficit'} of ₨${num(Math.abs(primary.value) / 1_000_000, 2)}tn. All fiscal figures are for Pakistan's July–June fiscal year.`,
       derivation: 'Total revenue divided by total expenditure for the latest fiscal year in the SBP summary of public finance, with the reported primary balance for the same year.',
-      sources: cite('sbp-easydata', 'finance-division'),
+      sources: cite(fiscal.sourceMode === 'official-files' ? 'MSB_SEP_2026_Chap10.pdf' : 'sbp-easydata', 'finance-division'),
       asOf: revenue.fy,
     });
   }

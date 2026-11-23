@@ -14,6 +14,46 @@
  */
 
 export const SOURCE_DOCS = {
+  'Homeremit_Arch.xlsx': {
+    id: 'sbp-remittances-file',
+    institution: 'State Bank of Pakistan',
+    title: "Country-wise Workers' Remittances - monthly archive",
+    url: 'https://www.sbp.org.pk/assets/document/Homeremit_Arch.xlsx',
+    landingUrl: 'https://www.sbp.org.pk/economic-data',
+    sourceType: 'official-primary', cadence: 'monthly',
+  },
+  'BroadMoney_M2_Arch.xls': {
+    id: 'sbp-broad-money-file',
+    institution: 'State Bank of Pakistan',
+    title: 'Broad Money (M2) - weekly stocks archive',
+    url: 'https://www.sbp.org.pk/assets/document/BroadMoney_M2_Arch.xls',
+    landingUrl: 'https://www.sbp.org.pk/economic-data',
+    sourceType: 'official-primary', cadence: 'weekly',
+  },
+  'ReserveMoney_Arch.xls': {
+    id: 'sbp-reserve-money-file',
+    institution: 'State Bank of Pakistan',
+    title: 'Reserve Money - weekly stocks archive',
+    url: 'https://www.sbp.org.pk/assets/document/ReserveMoney_Arch.xls',
+    landingUrl: 'https://www.sbp.org.pk/economic-data',
+    sourceType: 'official-primary', cadence: 'weekly',
+  },
+  'Inflation_Monitor.pdf': {
+    id: 'sbp-inflation-monitor-file',
+    institution: 'State Bank of Pakistan / Pakistan Bureau of Statistics',
+    title: 'Inflation Monitor - Table 7.6, year-on-year inflation',
+    url: 'https://www.sbp.org.pk/our-operations/publications/inflation-monitor/369',
+    landingUrl: 'https://www.sbp.org.pk/our-operations/publications/inflation-monitor/369',
+    sourceType: 'official-primary', cadence: 'monthly',
+  },
+  'MSB_SEP_2026_Chap10.pdf': {
+    id: 'sbp-public-finance-file',
+    institution: 'State Bank of Pakistan / Ministry of Finance',
+    title: 'September 2026 Statistical Bulletin - Consolidated Fiscal Operations',
+    url: 'https://www.sbp.org.pk/assets/documents/bulletin/MSB_SEP_2026_Chap10.pdf',
+    landingUrl: 'https://www.sbp.org.pk/economic-data',
+    sourceType: 'official-primary', cadence: 'annual',
+  },
   'exp_import_BOP.xls': {
     id: 'sbp-exp-import-bop',
     institution: 'State Bank of Pakistan',

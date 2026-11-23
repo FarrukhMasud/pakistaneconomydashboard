@@ -40,6 +40,7 @@ import { fileURLToPath } from 'url';
 import { createInterface } from 'readline';
 import { writeDataFile as writeCanonicalData } from './lib/data-writer.mjs';
 import { collectSourceReceipts, recordSourceFailure } from './lib/source-evidence.mjs';
+import { isDatasetHeld } from './lib/dataset-holds.mjs';
 import {
   parseApiSeries, monthlyApiRows, mergeApiFields, sourceNumber, officialUrl,
   sumComplete, consecutiveMonths, assertReconciled, requireSourceUnit, retainHistory, retainFieldHistory, fdiMonthlyComparison,
@@ -212,21 +213,29 @@ function logResult(section, status, detail = '') {
   results[status].push(detail ? `${section}: ${detail}` : section);
 }
 
+function acquisitionMetadata(label, options) {
+  return {
+    dataSource: options.officialFiles ? 'SBP official downloadable Excel/PDF tables' : label,
+    sourceMode: options.officialFiles ? 'official-files' : 'api',
+  };
+}
+
 // ─── Update Functions ───
 
-async function updateRemittances(apiKey) {
+async function updateRemittances(apiKey, options = {}) {
+  const fetchData = options.fetchSeries || fetchSeriesRequired;
   console.log('\n💸 Updating Remittances...');
   const start = fiveYearsAgo(), end = today();
 
   try {
     const [totalData, usaData, ukData, saudiData, uaeData, otherGccData, euData] = await Promise.all([
-      fetchSeriesRequired(SERIES.remittances_total, apiKey, start, end),
-      fetchSeriesRequired(SERIES.remit_usa, apiKey, start, end),
-      fetchSeriesRequired(SERIES.remit_uk, apiKey, start, end),
-      fetchSeriesRequired(SERIES.remit_saudi, apiKey, start, end),
-      fetchSeriesRequired(SERIES.remit_uae, apiKey, start, end),
-      fetchSeriesRequired(SERIES.remit_other_gcc, apiKey, start, end),
-      fetchSeriesRequired(SERIES.remit_eu, apiKey, start, end),
+      fetchData(SERIES.remittances_total, apiKey, start, end),
+      fetchData(SERIES.remit_usa, apiKey, start, end),
+      fetchData(SERIES.remit_uk, apiKey, start, end),
+      fetchData(SERIES.remit_saudi, apiKey, start, end),
+      fetchData(SERIES.remit_uae, apiKey, start, end),
+      fetchData(SERIES.remit_other_gcc, apiKey, start, end),
+      fetchData(SERIES.remit_eu, apiKey, start, end),
     ]);
 
     const existing = await readJson('remittances.json');
@@ -260,7 +269,7 @@ async function updateRemittances(apiKey) {
         reconciliation,
         sourceCountries,
         missingValuePolicy: 'Null means missing or suppressed; zero is an explicitly reported zero. Corridor totals require all 12 consecutive months. Selected corridors are not an exhaustive total.',
-        dataSource: 'SBP EasyData API',
+        ...acquisitionMetadata('SBP EasyData API', options),
         lastUpdated: today(),
         dataCoverage: `${monthly[0].date} – ${monthly.at(-1).date}`,
       });
@@ -275,19 +284,20 @@ async function updateRemittances(apiKey) {
   }
 }
 
-async function updateInflation(apiKey) {
-  console.log('\n📈 Updating Inflation data from SBP EasyData API...');
+async function updateInflation(apiKey, options = {}) {
+  const fetchData = options.fetchSeries || fetchSeriesRequired;
+  console.log(`\n📈 Updating Inflation data from ${options.officialFiles ? 'official SBP files' : 'SBP EasyData API'}...`);
 
   try {
     const existing = await readJson('inflation.json');
     const result = {
       ...existing,
-      dataSource: 'SBP EasyData API - Inflation Snapshot (Base: 2015-16)',
+      ...acquisitionMetadata('SBP EasyData API - Inflation Snapshot (Base: 2015-16)', options),
       lastUpdated: today(),
     };
 
     for (const [id, s] of Object.entries(INFLATION_SERIES)) {
-      const rows = await fetchSeriesRequired(s.key, apiKey, fiveYearsAgo(), today());
+      const rows = await fetchData(s.key, apiKey, fiveYearsAgo(), today());
       requireSourceUnit(rows, 'percent');
       const data = retainHistory(existing[id]?.data || [], monthlyApiRows(rows));
       result[id] = { name: s.name, seriesKey: s.key, data };
@@ -302,15 +312,20 @@ async function updateInflation(apiKey) {
   }
 }
 
-async function updatePublicFinance(apiKey) {
-  console.log('\n🏛️ Updating Public Finance data from SBP EasyData API...');
+async function updatePublicFinance(apiKey, options = {}) {
+  const fetchData = options.fetchSeries || fetchSeriesRequired;
+  console.log(`\n🏛️ Updating Public Finance data from ${options.officialFiles ? 'official SBP files' : 'SBP EasyData API'}...`);
 
   try {
     const existing = await readJson('fiscal.json');
+    if (await isDatasetHeld('fiscal', existing)) {
+      logResult('Public Finance', 'skipped', 'withheld pending the recorded two-person review');
+      return;
+    }
     const pfResult = {};
 
     for (const [id, s] of Object.entries(PUBLIC_FINANCE_SERIES)) {
-      const rows = await fetchSeriesRequired(s.key, apiKey, '2010-01-01', today());
+      const rows = await fetchData(s.key, apiKey, '2010-01-01', today());
       requireSourceUnit(rows, 'PKR million');
       const data = rows.map(r => {
           const dateStr = getDate(r);
@@ -327,7 +342,7 @@ async function updatePublicFinance(apiKey) {
 
     existing.publicFinance = pfResult;
     existing.lastUpdated = today();
-    existing.dataSource = 'SBP EasyData API - Summary of Public Finance + GDP Table';
+    Object.assign(existing, acquisitionMetadata('SBP EasyData API - Summary of Public Finance + GDP Table', options));
     await writeJson('fiscal.json', existing);
     logResult('Public Finance', 'updated', `${Object.keys(PUBLIC_FINANCE_SERIES).length} series`);
   } catch (err) {
@@ -363,22 +378,27 @@ async function updateReserves(apiKey) {
   }
 }
 
-async function updateMonetary(apiKey) {
-  console.log('\n🏛️ Updating Monetary Sector data from SBP EasyData API...');
+async function updateMonetary(apiKey, options = {}) {
+  const fetchData = options.fetchSeries || fetchSeriesRequired;
+  console.log(`\n🏛️ Updating Monetary Sector data from ${options.officialFiles ? 'official SBP files' : 'SBP EasyData API'}...`);
 
   try {
     const existing = await readJson('monetary.json');
     const result = {
       ...existing,
-      dataSource: 'SBP EasyData API - Monetary & Financial Sector',
+      ...acquisitionMetadata('SBP EasyData API - Monetary & Financial Sector', options),
       lastUpdated: today(),
     };
 
     for (const [id, s] of Object.entries(MONETARY_SERIES)) {
-      const rows = await fetchSeriesRequired(s.key, apiKey, fiveYearsAgo(), today());
+      const rows = await fetchData(s.key, apiKey, fiveYearsAgo(), today());
       requireSourceUnit(rows, /_yoy$/.test(id) ? 'percent' : 'PKR million');
       const data = retainHistory(existing[id]?.data || [], monthlyApiRows(rows, { weekly: true }).map(row => ({ ...row, value: round2(row.value) })));
-      result[id] = { name: s.name, seriesKey: s.key, aggregation: 'last-calendar-observation-in-month', data };
+      result[id] = {
+        name: s.name, seriesKey: s.key, aggregation: 'last-calendar-observation-in-month',
+        ...(options.officialFiles && /_yoy$/.test(id) ? { methodology: 'Growth over exactly 52 weeks (364 days), calculated from the two archived weekly stock cells; not fiscal-year-to-date growth.' } : {}),
+        data,
+      };
       console.log(`    ${s.name}: ${data.length} monthly observations`);
     }
 
@@ -390,15 +410,20 @@ async function updateMonetary(apiKey) {
   }
 }
 
-async function updateFdiMonthly(apiKey) {
-  console.log('\n💰 Updating monthly FDI from SBP EasyData API...');
+async function updateFdiMonthly(apiKey, options = {}) {
+  const fetchData = options.fetchSeries || fetchSeriesRequired;
+  console.log(`\n💰 Updating monthly FDI from ${options.officialFiles ? 'official SBP files' : 'SBP EasyData API'}...`);
 
   try {
     const existing = await readJson('fdi.json');
+    if (await isDatasetHeld('fdi', existing)) {
+      logResult('FDI Monthly', 'skipped', 'withheld pending the recorded two-person review');
+      return;
+    }
     const seriesData = {};
 
     for (const [field, s] of Object.entries(FDI_MONTHLY_SERIES)) {
-      const rows = await fetchSeriesRequired(s.key, apiKey, fiveYearsAgo(), today());
+      const rows = await fetchData(s.key, apiKey, fiveYearsAgo(), today());
       requireSourceUnit(rows, 'US$ million');
       seriesData[field] = rows;
       console.log(`    ${s.name}: ${seriesData[field].length} monthly observations`);
@@ -433,7 +458,8 @@ async function updateFdiMonthly(apiKey) {
       monthly,
       monthlyReconciliation: reconciliation,
       monthlyComparison,
-      monthlyDataSource: 'SBP EasyData API - BOP BPM6',
+      sourceMode: options.officialFiles ? 'official-files' : 'api',
+      monthlyDataSource: options.officialFiles ? 'SBP downloadable BOP BPM6 table' : 'SBP EasyData API - BOP BPM6',
       monthlySeries: FDI_MONTHLY_SERIES,
       monthlyDataCoverage,
       lastUpdated: today(),
@@ -593,14 +619,22 @@ async function main() {
   const args = process.argv.slice(2);
   const isManual = args.includes('--manual');
   const sectionFilter = args.find((a, i) => args[i - 1] === '--section');
+  const officialFiles = args.includes('--official-files');
+  const month = args[args.indexOf('--month') + 1];
+  if (args.includes('--month') && (!officialFiles || !month || month.startsWith('--'))) throw new Error('--month requires --official-files and a YYYY-MM value');
 
   if (isManual) {
     throw new Error('Unverifiable guided manual ingestion is disabled. Use an official source artifact and an explicit parser.');
   }
 
-  const apiKey = getApiKey();
+  const apiKey = officialFiles ? null : getApiKey();
+  const options = { officialFiles };
+  if (officialFiles) {
+    const { createOfficialFileSource } = await import('./update-official-files.mjs');
+    options.fetchSeries = createOfficialFileSource({ month: args.includes('--month') ? month : undefined });
+  }
 
-  if (!apiKey) {
+  if (!officialFiles && !apiKey) {
     console.log(`
 ⚠️  No SBP API key found.
 
@@ -619,7 +653,7 @@ To use this script, get a free API key from SBP EasyData:
     process.exit(1);
   }
 
-  console.log('\n🔑 SBP API credentials loaded');
+  console.log(officialFiles ? '\nUsing official downloadable files; SBP EasyData API is not called.' : '\n🔑 SBP API credentials loaded');
   console.log(`📅 Range: ${fiveYearsAgo()} → ${today()}`);
   if (sectionFilter) console.log(`🎯 Section: ${sectionFilter}`);
 
@@ -639,11 +673,11 @@ To use this script, get a free API key from SBP EasyData:
       console.error(`\n❌ Unknown section: "${sectionFilter}". Available: ${Object.keys(updaters).join(', ')}`);
       process.exit(1);
     }
-    await fn(apiKey);
+    await fn(apiKey, options);
   } else {
     // Run all updaters
     for (const [, fn] of Object.entries(updaters)) {
-      await fn(apiKey);
+      await fn(apiKey, options);
     }
   }
 

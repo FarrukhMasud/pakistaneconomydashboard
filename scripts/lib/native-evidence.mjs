@@ -11,6 +11,10 @@ const SUMS = new Set(['sum', 'sum of remainder sectors', 'sum of remainder count
 export function calculateEvidence(derivation, inputs) {
   if (!inputs.length || inputs.some(value => !Number.isFinite(value))) throw new Error('Incomplete derived inputs');
   if (SUMS.has(derivation)) return inputs.reduce((a, b) => a + b, 0);
+  if (derivation === '52-week growth: (current / prior - 1) * 100') {
+    if (inputs.length !== 2 || inputs[1] <= 0) throw new Error('52-week growth requires a current stock and positive prior stock');
+    return (inputs[0] / inputs[1] - 1) * 100;
+  }
   if (derivation === 'US$ million divided by 1000' || derivation === 'US$ million divided by 1000 to US$ billion') {
     if (inputs.length !== 1) throw new Error('Reserve conversion requires exactly one input');
     return inputs[0] / 1000;

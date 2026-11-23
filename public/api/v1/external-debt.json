@@ -20,8 +20,8 @@
   "freshnessStatus": "needs-review",
   "validation": {
     "status": "passed",
-    "checkedAt": "2026-10-21T18:24:46.821Z",
-    "contentHash": "c1cda8881917a5173f269b62f1c2ab4c92bbc16db831a9a774e65d3688919dca",
+    "checkedAt": "2026-11-23T20:38:07.583Z",
+    "contentHash": "b42b43fe2e3b896196a38362292aac224270b3878257c4bd677fb91295fdaed7",
     "checks": [
       {
         "id": "audit-sanity.mjs",
@@ -38,14 +38,14 @@
     ]
   },
   "cadence": "Event-driven",
-  "latestObservation": "2026-06-30",
+  "latestObservation": "2026-09-30",
   "dates": {
-    "observation": "2026-06-30",
+    "observation": "2026-09-30",
     "publication": null,
-    "verification": "2026-10-21T17:50:26.707Z",
-    "dashboardUpdated": "2026-09-30"
+    "verification": "2026-11-23T20:37:57.183Z",
+    "dashboardUpdated": "2026-11-23"
   },
-  "lastUpdated": "2026-09-30",
+  "lastUpdated": "2026-11-23",
   "lastChecked": null,
   "licence": "Consult the issuing institution for reuse terms. Source attribution does not establish a redistribution licence.",
   "data": {
@@ -60,9 +60,9 @@
       "onSbpBooks": null
     },
     "stock": {
-      "totalExternalDebtAndLiabilities": 138.85,
-      "imfOutstanding": 11.05,
-      "asOf": "2026-06-30",
+      "totalExternalDebtAndLiabilities": 143.049,
+      "imfOutstanding": 10.866,
+      "asOf": "2026-09-30",
       "unit": "US$ billion",
       "sourceType": "official-primary",
       "status": "provisional"
@@ -74,9 +74,9 @@
       "principal": null,
       "interest": null
     },
-    "observationDate": "2026-06-30",
+    "observationDate": "2026-09-30",
     "sourceUrl": "https://www.sbp.org.pk/assets/document/pakdebt.pdf",
-    "lastUpdated": "2026-09-30",
+    "lastUpdated": "2026-11-23",
     "methodologyNote": null,
     "publicationEvidence": {
       "stock": {
@@ -84,10 +84,10 @@
         "method": "automated",
         "sourceKey": "pakdebt.pdf",
         "sourceUrl": "https://www.sbp.org.pk/assets/document/pakdebt.pdf",
-        "artifactId": "pakdebt.pdf:40a0cb00185222ee0ad2cd329184b23831ab80e62514ac35530972bdc318753d:82ab57125f48",
-        "evidenceHash": "40a0cb00185222ee0ad2cd329184b23831ab80e62514ac35530972bdc318753d",
-        "contentHash": "d9b298813d29d682bbdb1fb9ee3e89c86a7fdf04ba79498c6762b5de577ee4f0",
-        "location": "Outstanding table: total external debt and liabilities and From IMF rows; 2026-06-30 column",
+        "artifactId": "pakdebt.pdf:3eb4668e9b80f5410b80c374f0d34ec7220dba6cc7bf21fd14d02d2227bd8c9c:a5ccaee94ecf",
+        "evidenceHash": "3eb4668e9b80f5410b80c374f0d34ec7220dba6cc7bf21fd14d02d2227bd8c9c",
+        "contentHash": "9797776bfbed952acb6e7d5e44fc07fa3038bdb8c634ff83dfd60c119a154d12",
+        "location": "Outstanding table: total external debt and liabilities and From IMF rows; 2026-09-30 column",
         "status": "provisional"
       },
       "observationDate": {
@@ -95,10 +95,10 @@
         "method": "automated",
         "sourceKey": "pakdebt.pdf",
         "sourceUrl": "https://www.sbp.org.pk/assets/document/pakdebt.pdf",
-        "artifactId": "pakdebt.pdf:40a0cb00185222ee0ad2cd329184b23831ab80e62514ac35530972bdc318753d:82ab57125f48",
-        "evidenceHash": "40a0cb00185222ee0ad2cd329184b23831ab80e62514ac35530972bdc318753d",
-        "contentHash": "b2318f09c7219e46c4c367e04169c013ca42a34415b713bba66b8e12646dffce",
-        "location": "Outstanding table date header; latest column 2026-06-30",
+        "artifactId": "pakdebt.pdf:3eb4668e9b80f5410b80c374f0d34ec7220dba6cc7bf21fd14d02d2227bd8c9c:a5ccaee94ecf",
+        "evidenceHash": "3eb4668e9b80f5410b80c374f0d34ec7220dba6cc7bf21fd14d02d2227bd8c9c",
+        "contentHash": "befb97cd8878f4b7a37514af7a9d1b502249a4ffa38af41eded6a88744baf3ff",
+        "location": "Outstanding table date header; latest column 2026-09-30",
         "status": "provisional"
       }
     },
@@ -118,16 +118,16 @@
     "reviewReason": "Official outstanding debt stock is available. Fiscal-year repayments, rollover assumptions and bond schedules are withheld because exact official evidence and required independent approvals are absent.",
     "sourceEvidence": {
       "pakdebt.pdf": {
-        "artifactId": "pakdebt.pdf:40a0cb00185222ee0ad2cd329184b23831ab80e62514ac35530972bdc318753d:82ab57125f48",
-        "sha256": "40a0cb00185222ee0ad2cd329184b23831ab80e62514ac35530972bdc318753d",
+        "artifactId": "pakdebt.pdf:3eb4668e9b80f5410b80c374f0d34ec7220dba6cc7bf21fd14d02d2227bd8c9c:a5ccaee94ecf",
+        "sha256": "3eb4668e9b80f5410b80c374f0d34ec7220dba6cc7bf21fd14d02d2227bd8c9c",
         "sourceKey": "pakdebt.pdf",
         "sourceUrl": "https://www.sbp.org.pk/assets/document/pakdebt.pdf",
         "responseUrl": "https://www.sbp.org.pk/assets/document/pakdebt.pdf",
-        "path": "/source-evidence/40a0cb00185222ee0ad2cd329184b23831ab80e62514ac35530972bdc318753d.pdf",
-        "bytes": 344625,
+        "path": "/source-evidence/3eb4668e9b80f5410b80c374f0d34ec7220dba6cc7bf21fd14d02d2227bd8c9c.pdf",
+        "bytes": 146600,
         "contentType": "application/pdf",
-        "retrievedAt": "2026-09-30T21:48:41.428Z",
-        "parserVersion": "enforce-publication-policy.mjs:sha256:6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a:environment:e00ef7f60ce57a892626f2ecc7feb8ac81298224387388e2737157a2dd369780",
+        "retrievedAt": "2026-11-23T20:29:51.389Z",
+        "parserVersion": "enforce-publication-policy.mjs:sha256:6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a:environment:d8c0f2eee0fdd13b649a6bd3d566e5a44fe6c5cb1b3b79d3bc278fb5bcaf3d23",
         "parserPath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt",
         "parserDependencies": [
           {
@@ -142,13 +142,23 @@
           },
           {
             "file": "scripts/data-catalog.mjs",
-            "sha256": "26d33dcbb6726e8f81c50953a6803275cb4d99aeefbed5f2c59389fd6ab25246",
-            "sourcePath": "/source-evidence/parser-26d33dcbb6726e8f81c50953a6803275cb4d99aeefbed5f2c59389fd6ab25246.txt"
+            "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+            "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+          },
+          {
+            "file": "scripts/lib/data-writer.mjs",
+            "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+            "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+          },
+          {
+            "file": "scripts/lib/dataset-validation.mjs",
+            "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+            "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
           },
           {
             "file": "scripts/lib/ingestion-validation.mjs",
-            "sha256": "82ebfac64a4f74671e077fcc3cc2709f096f1d30d2e9f9150b1fa6ef84a7bdd7",
-            "sourcePath": "/source-evidence/parser-82ebfac64a4f74671e077fcc3cc2709f096f1d30d2e9f9150b1fa6ef84a7bdd7.txt"
+            "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+            "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
           },
           {
             "file": "scripts/lib/publication-policy.mjs",

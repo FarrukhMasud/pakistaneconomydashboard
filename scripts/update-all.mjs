@@ -221,6 +221,13 @@ async function main() {
 
   const args = process.argv.slice(2);
   const skipDownload = args.includes('--skip-download');
+  const officialFiles = args.includes('--official-files');
+  const sourceArgs = officialFiles ? ['--official-files'] : [];
+  if (args.includes('--month')) {
+    const month = args[args.indexOf('--month') + 1];
+    if (!officialFiles || !/^\d{4}-\d{2}$/.test(month || '')) throw new Error('--month requires --official-files and a YYYY-MM value');
+    sourceArgs.push('--month', month);
+  }
   const summary = { downloaded: 0, failed: 0, skipped: 0 };
   if (!runScript(resolve(__dirname, 'migrate-source-evidence.mjs'), 'Source receipt migration')) throw new Error('Source receipt migration failed');
 
@@ -259,9 +266,9 @@ async function main() {
 
     // Step 3: Run SBP API update for remittances + inflation + monetary
     console.log('\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
-    console.log('💸 Step 3: Updating remittances + inflation + monetary via SBP API...');
+    console.log(`💸 Step 3: Updating remittances + inflation + monetary via ${officialFiles ? 'official files' : 'SBP API'}...`);
     console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
-    const apiOk = runScript(resolve(__dirname, 'update-data.mjs'), 'update-data.mjs (SBP API)');
+    const apiOk = runScript(resolve(__dirname, 'update-data.mjs'), `update-data.mjs (${officialFiles ? 'official files' : 'SBP API'})`, sourceArgs);
 
     // Step 3b: Refresh FBR tax collection from official FBR month-wise PDFs
     console.log('\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
@@ -374,7 +381,7 @@ async function main() {
   console.log('╚══════════════════════════════════════════════════╝');
   console.log(`\n  📥 Downloads: ${summary.downloaded} succeeded, ${summary.failed} failed, ${summary.skipped} skipped`);
   console.log(`  📊 Excel parse: ${parseOk ? '✅ Success' : '❌ Failed'}`);
-  console.log(`  💸 SBP API:     ${apiOk ? '✅ Success' : '⚠️  Failed (needs SBP_API_KEY in .env)'}`);
+  console.log(`  💸 ${officialFiles ? 'SBP files' : 'SBP API'}:   ${apiOk ? '✅ Success' : '❌ Failed'}`);
   console.log(`  🧾 FBR PDF:     ${fbrOk ? '✅ Success' : '⚠️  Failed (kept existing FBR data)'}`);
   console.log(`  🌐 Peers:       ${peersOk ? '✅ Success' : '⚠️  Failed (kept existing peer data)'}`);
   console.log(`  📊 KPI regen:   ${kpiOk ? '✅ Success' : '⚠️  Failed'}`);

@@ -24,7 +24,9 @@ export function sourceNumber(raw, { required = true, context = 'source cell' } =
   }
   if (typeof raw === 'number' && Number.isFinite(raw)) return raw;
   if (typeof raw === 'string') {
-    const text = raw.trim();
+    const original = raw.trim();
+    const accounting = /^\([\d,.]+\)$/.test(original);
+    const text = accounting ? `-${original.slice(1, -1)}` : original;
     if (/^[+-]?(?:(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d*)?|\.\d+)$/.test(text)) {
       const value = Number(text.replaceAll(',', ''));
       if (Number.isFinite(value)) return value;

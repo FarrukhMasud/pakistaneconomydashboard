@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { checkDatasetHold, heldDataset } from '../lib/dataset-holds.mjs';
+import { checkDatasetHold, heldDataset, isDatasetHeld } from '../lib/dataset-holds.mjs';
 import { datasetPreviewHash, previewHash } from '../lib/preview-validation.mjs';
 
 const proposedData = { monthly: [{ date: '2026-04', net_fdi: 111 }], dataSource: 'SBP' };
@@ -51,4 +51,14 @@ test('a modified held snapshot cannot inherit the old review binding', () => {
   assert.throws(() => checkDatasetHold({
     ...hold, proposedData: { ...proposedData, monthly: [{ date: '2026-04', net_fdi: 112 }] },
   }, heldDataset(hold)), /stale review binding/);
+});
+
+test('refreshes retain only valid existing holds without reacquiring held observations', async () => {
+  let reads = 0;
+  const options = { readHold: async () => { reads++; return hold; } };
+  assert.equal(await isDatasetHeld('fdi', proposedData, options), false);
+  assert.equal(reads, 0);
+  assert.equal(await isDatasetHeld('fdi', heldDataset(hold), options), true);
+  await assert.rejects(isDatasetHeld('fdi', { ...heldDataset(hold), monthly: proposedData.monthly }, options), /must be removed/);
+  await assert.rejects(isDatasetHeld('fiscal', heldDataset(hold), options), /identifier mismatch/);
 });

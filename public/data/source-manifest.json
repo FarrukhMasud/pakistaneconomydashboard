@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-21T18:25:22.343Z",
+  "generatedAt": "2026-11-23T20:38:45.567Z",
   "sources": [
     {
       "id": "reserves",
@@ -31,6 +31,10 @@
     },
     {
       "id": "remittances",
+      "fileSources": [
+        "Homeremit_Arch.xlsx"
+      ],
+      "fileSourceUrl": "https://www.sbp.org.pk/assets/document/Homeremit_Arch.xlsx",
       "sourceType": "official-primary",
       "label": "Workers' Remittances",
       "file": "remittances.json",
@@ -67,6 +71,12 @@
     },
     {
       "id": "fdi",
+      "fileSources": [
+        "Balancepayment_BPM6.xls",
+        "Netinflow.xls",
+        "NetinflowSummary.xls"
+      ],
+      "fileSourceUrl": "https://www.sbp.org.pk/assets/document/Balancepayment_BPM6.xls",
       "sourceType": "official-primary",
       "label": "Foreign Direct Investment",
       "file": "fdi.json",
@@ -99,6 +109,10 @@
     },
     {
       "id": "inflation",
+      "fileSources": [
+        "Inflation_Monitor.pdf"
+      ],
+      "fileSourceUrl": "https://www.sbp.org.pk/our-operations/publications/inflation-monitor/369",
       "sourceType": "official-primary",
       "label": "Inflation",
       "file": "inflation.json",
@@ -115,6 +129,11 @@
     },
     {
       "id": "monetary",
+      "fileSources": [
+        "BroadMoney_M2_Arch.xls",
+        "ReserveMoney_Arch.xls"
+      ],
+      "fileSourceUrl": "https://www.sbp.org.pk/assets/document/BroadMoney_M2_Arch.xls",
       "sourceType": "official-primary",
       "label": "Monetary Sector",
       "file": "monetary.json",
@@ -132,6 +151,11 @@
     },
     {
       "id": "fiscal",
+      "fileSources": [
+        "GDP_table.xlsx",
+        "MSB_SEP_2026_Chap10.pdf"
+      ],
+      "fileSourceUrl": "https://www.sbp.org.pk/assets/documents/bulletin/MSB_SEP_2026_Chap10.pdf",
       "sourceType": "official-primary",
       "label": "Public Finance & GDP",
       "file": "fiscal.json",

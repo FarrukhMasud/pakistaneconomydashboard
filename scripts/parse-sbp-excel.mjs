@@ -39,6 +39,7 @@ import {
 import { recordProvenance, flushProvenance, retainPublishedProvenance } from './lib/provenance-store.mjs';
 import { writeDataFile } from './lib/data-writer.mjs';
 import { withDataTransaction } from './lib/data-transaction.mjs';
+import { isDatasetHeld } from './lib/dataset-holds.mjs';
 import { collectSourceReceipts } from './lib/source-evidence.mjs';
 import {
   resolveFdiCountryColumns,
@@ -448,6 +449,11 @@ async function updateTrade({ loadWorkbook = readExcel, readData = readJson, writ
 
 async function updateFdi({ loadWorkbook = readExcel, readData = readJson, writeData = writeJson } = {}) {
   console.log('\n💰 Parsing FDI Data...');
+  const existing = await readData('fdi.json');
+  if (await isDatasetHeld('fdi', existing)) {
+    console.log('  Skipped: FDI remains withheld pending its recorded two-person review.');
+    return { withheld: true };
+  }
 
   // --- By Sector (Netinflow.xls / Sector sheet) ---
   // SBP publishes two sector cuts: Foreign_Dir.xls carries broad ISIC letter
@@ -889,7 +895,6 @@ async function updateFdi({ loadWorkbook = readExcel, readData = readJson, writeD
     console.log(`  📊 Completed fiscal year ${year} published as annual: $${entry.net_fdi}M (${entry.status})`);
   }
 
-  const existing = await readData('fdi.json');
   // NetinflowSummary lags the July FY rollover; keep completed years already
   // published from a closed Jul-Jun Netinflow.xls so they do not disappear.
   for (const entry of existing.annual || []) {
@@ -953,6 +958,11 @@ async function updateFdi({ loadWorkbook = readExcel, readData = readJson, writeD
 
 async function updateGdpFiscal({ loadWorkbook = readExcel, readData = readJson, writeData = writeJson } = {}) {
   console.log('\n📈 Parsing GDP Data (GDP_table.xlsx)...');
+  const existing = await readData('fiscal.json');
+  if (await isDatasetHeld('fiscal', existing)) {
+    console.log('  Skipped: fiscal/GDP remains withheld pending its recorded two-person review.');
+    return null;
+  }
 
   const wb = await loadWorkbook('GDP_table.xlsx');
   const rows = getSheet(wb, 'Annual');
@@ -976,7 +986,6 @@ async function updateGdpFiscal({ loadWorkbook = readExcel, readData = readJson, 
   const growthUnit = requireUnit([growthRow], /GDP\s+Growth\s+Rate\s*\(\s*(?:%|percent)\s*\)/i);
   console.log(`  GDP rows: header@${headerRowIdx}, growth@${growthRowIdx}`);
 
-  const existing = await readData('fiscal.json');
   const map = new Map();
   for (const e of existing.annual || []) map.set(e.year, { ...e });
 
@@ -2863,8 +2872,8 @@ async function main() {
   console.log('📋 Parse Summary');
   console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
   console.log(`  ✅ trade.json       — ${summary.trade} monthly data points`);
-  console.log(`  ✅ fdi.json         — ${summary.fdi?.sectors} sectors, ${summary.fdi?.countries} countries, ${summary.fdi?.years} FY`);
-  console.log(`  ✅ fiscal.json      — ${summary.fiscal} fiscal years`);
+  console.log(summary.fdi?.withheld ? '  fdi.json: held pending review' : `  ✅ fdi.json         — ${summary.fdi?.sectors} sectors, ${summary.fdi?.countries} countries, ${summary.fdi?.years} FY`);
+  console.log(summary.fiscal === null ? '  fiscal.json: held pending review' : `  ✅ fiscal.json      — ${summary.fiscal} fiscal years`);
   console.log(`  ✅ kpi-summary.json — derived from canonical data files`);
   if (summary.exchangeRates) {
     console.log(`  ✅ exchange-rates.json — ${summary.exchangeRates} months`);

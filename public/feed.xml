@@ -5,48 +5,41 @@
     <link>https://economyofpakistan.com</link>
     <description>Latest official figures for reserves, inflation, remittances, FBR tax, the rupee and other headline KPIs — with the change, not just a freshness flag.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 21 Oct 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 00:00:00 GMT</lastBuildDate>
     <item>
-      <title>Foreign Reserves (Total): 26.86 USD bn, +0.07 USD bn (9 Oct 2026)</title>
+      <title>Foreign Reserves (Total): 26.77 USD bn, -0.06 USD bn (13 Nov 2026)</title>
       <link>https://economyofpakistan.com/external/reserves</link>
-      <guid isPermaLink="false">kpi-reserves-2026-10-09-26.86</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-      <description>vs week ending 2 Oct 2026 · SBP · SBP: $21.47B · Banks: $5.39B</description>
+      <guid isPermaLink="false">kpi-reserves-2026-11-13-26.77</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>vs week ending 6 Nov 2026 · SBP · SBP: $21.59B · Banks: $5.19B</description>
     </item>
     <item>
-      <title>PKR / USD: 277.59 PKR, -0.33 PKR (Sep 2026)</title>
+      <title>PKR / USD: 277.24 PKR, -0.35 PKR (Oct 2026)</title>
       <link>https://economyofpakistan.com/external/exchange</link>
-      <guid isPermaLink="false">kpi-exchange-rate-2026-09-277.59</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-      <description>vs Aug 2026 · SBP</description>
+      <guid isPermaLink="false">kpi-exchange-rate-2026-10-277.24</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>vs Sep 2026 · SBP</description>
     </item>
     <item>
-      <title>Remittances (Monthly): 3.59 USD bn, -0.07 USD bn (Sep 2026)</title>
+      <title>Remittances (Monthly): 3.89 USD bn, +0.3 USD bn (Oct 2026)</title>
       <link>https://economyofpakistan.com/external/remittances</link>
-      <guid isPermaLink="false">kpi-remittances-2026-09-3.59</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-      <description>vs Aug 2026 · SBP</description>
+      <guid isPermaLink="false">kpi-remittances-2026-10-3.89</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>vs Sep 2026 · SBP</description>
     </item>
     <item>
-      <title>IT &amp; Telecom Exports: 1.25 USD bn, +17.66% (Jul-Sep FY2027)</title>
+      <title>IT &amp; Telecom Exports: 1.70 USD bn, +17.58% (Jul-Oct FY2027)</title>
       <link>https://economyofpakistan.com/external/services</link>
-      <guid isPermaLink="false">kpi-it_exports-Jul-Sep FY27-1.25</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-      <description>vs Jul-Sep FY26 · SBP</description>
+      <guid isPermaLink="false">kpi-it_exports-Jul-Oct FY27-1.7</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>vs Jul-Oct FY26 · SBP</description>
     </item>
     <item>
-      <title>GDP Growth Rate: 3.7 %, +0.52pp (FY2026)</title>
-      <link>https://economyofpakistan.com/fiscal/fiscal</link>
-      <guid isPermaLink="false">kpi-gdp-growth-FY2026-3.7</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-      <description>vs FY2025 · PBS via SBP</description>
-    </item>
-    <item>
-      <title>CPI Inflation (YoY): 10.3 %, -0.8pp (Sep 2026)</title>
+      <title>CPI Inflation (YoY): 9.6 %, -0.7pp (Oct 2026)</title>
       <link>https://economyofpakistan.com/prices/inflation</link>
-      <guid isPermaLink="false">kpi-inflation-2026-09-10.3</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-      <description>vs Aug 2026 · PBS</description>
+      <guid isPermaLink="false">kpi-inflation-2026-10-9.6</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>vs Sep 2026 · PBS</description>
     </item>
   </channel>
 </rss>
