@@ -59700,21 +59700,1271 @@
           "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
         }
       ]
+    },
+    {
+      "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
+      "sha256": "a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665",
+      "sourceKey": "exp_import_BOP.xls",
+      "sourceUrl": "https://www.sbp.org.pk/assets/document/exp_import_BOP_Arch.xls",
+      "responseUrl": "https://www.sbp.org.pk/assets/document/exp_import_BOP_Arch.xls",
+      "path": "/source-evidence/a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665.xls",
+      "bytes": 316416,
+      "contentType": "application/vnd.ms-excel",
+      "retrievedAt": "2026-12-18T18:50:01.483Z",
+      "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
+      "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/data-catalog.mjs",
+          "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+          "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+        },
+        {
+          "file": "scripts/enforce-publication-policy.mjs",
+          "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+          "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+        },
+        {
+          "file": "scripts/lib/data-transaction.mjs",
+          "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+          "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-holds.mjs",
+          "sha256": "355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a",
+          "sourcePath": "/source-evidence/parser-355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-validation.mjs",
+          "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+          "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+        },
+        {
+          "file": "scripts/lib/ingestion-validation.mjs",
+          "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+          "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+        },
+        {
+          "file": "scripts/lib/preview-validation.mjs",
+          "sha256": "d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71",
+          "sourcePath": "/source-evidence/parser-d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71.txt"
+        },
+        {
+          "file": "scripts/lib/provenance-store.mjs",
+          "sha256": "2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6",
+          "sourcePath": "/source-evidence/parser-2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6.txt"
+        },
+        {
+          "file": "scripts/lib/publication-policy.mjs",
+          "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+          "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+        },
+        {
+          "file": "scripts/lib/release-calendar.mjs",
+          "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+          "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+        },
+        {
+          "file": "scripts/lib/reserves-parser.mjs",
+          "sha256": "7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489",
+          "sourcePath": "/source-evidence/parser-7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489.txt"
+        },
+        {
+          "file": "scripts/lib/sbp-resolvers.mjs",
+          "sha256": "cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59",
+          "sourcePath": "/source-evidence/parser-cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59.txt"
+        },
+        {
+          "file": "scripts/lib/services-headline.mjs",
+          "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+          "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
+        },
+        {
+          "file": "scripts/lib/sheet-utils.mjs",
+          "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+          "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+        },
+        {
+          "file": "scripts/lib/source-docs.mjs",
+          "sha256": "8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00",
+          "sourcePath": "/source-evidence/parser-8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        },
+        {
+          "file": "scripts/pdf-text.mjs",
+          "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+          "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+        },
+        {
+          "file": "scripts/update-fbr.mjs",
+          "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+          "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+        }
+      ]
+    },
+    {
+      "artifactId": "Netinflow.xls:f74511e8af0b7cdbe80f9bfc53282cf6ba7c81a117537df70f005b30c235da07:a409f70cc191",
+      "sha256": "f74511e8af0b7cdbe80f9bfc53282cf6ba7c81a117537df70f005b30c235da07",
+      "sourceKey": "Netinflow.xls",
+      "sourceUrl": "https://www.sbp.org.pk/assets/document/Netinflow.xls",
+      "responseUrl": "https://www.sbp.org.pk/assets/document/Netinflow.xls",
+      "path": "/source-evidence/f74511e8af0b7cdbe80f9bfc53282cf6ba7c81a117537df70f005b30c235da07.xls",
+      "bytes": 81920,
+      "contentType": "application/vnd.ms-excel",
+      "retrievedAt": "2026-12-18T18:50:05.973Z",
+      "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
+      "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/data-catalog.mjs",
+          "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+          "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+        },
+        {
+          "file": "scripts/enforce-publication-policy.mjs",
+          "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+          "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+        },
+        {
+          "file": "scripts/lib/data-transaction.mjs",
+          "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+          "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-holds.mjs",
+          "sha256": "355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a",
+          "sourcePath": "/source-evidence/parser-355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-validation.mjs",
+          "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+          "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+        },
+        {
+          "file": "scripts/lib/ingestion-validation.mjs",
+          "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+          "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+        },
+        {
+          "file": "scripts/lib/preview-validation.mjs",
+          "sha256": "d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71",
+          "sourcePath": "/source-evidence/parser-d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71.txt"
+        },
+        {
+          "file": "scripts/lib/provenance-store.mjs",
+          "sha256": "2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6",
+          "sourcePath": "/source-evidence/parser-2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6.txt"
+        },
+        {
+          "file": "scripts/lib/publication-policy.mjs",
+          "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+          "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+        },
+        {
+          "file": "scripts/lib/release-calendar.mjs",
+          "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+          "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+        },
+        {
+          "file": "scripts/lib/reserves-parser.mjs",
+          "sha256": "7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489",
+          "sourcePath": "/source-evidence/parser-7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489.txt"
+        },
+        {
+          "file": "scripts/lib/sbp-resolvers.mjs",
+          "sha256": "cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59",
+          "sourcePath": "/source-evidence/parser-cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59.txt"
+        },
+        {
+          "file": "scripts/lib/services-headline.mjs",
+          "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+          "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
+        },
+        {
+          "file": "scripts/lib/sheet-utils.mjs",
+          "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+          "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+        },
+        {
+          "file": "scripts/lib/source-docs.mjs",
+          "sha256": "8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00",
+          "sourcePath": "/source-evidence/parser-8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        },
+        {
+          "file": "scripts/pdf-text.mjs",
+          "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+          "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+        },
+        {
+          "file": "scripts/update-fbr.mjs",
+          "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+          "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+        }
+      ]
+    },
+    {
+      "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
+      "sha256": "1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0",
+      "sourceKey": "Balancepayment_BPM6.xls",
+      "sourceUrl": "https://www.sbp.org.pk/assets/document/Balancepayment_BPM6.xls",
+      "responseUrl": "https://www.sbp.org.pk/assets/document/Balancepayment_BPM6.xls",
+      "path": "/source-evidence/1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0.xls",
+      "bytes": 60416,
+      "contentType": "application/vnd.ms-excel",
+      "retrievedAt": "2026-12-18T18:50:08.788Z",
+      "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
+      "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/data-catalog.mjs",
+          "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+          "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+        },
+        {
+          "file": "scripts/enforce-publication-policy.mjs",
+          "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+          "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+        },
+        {
+          "file": "scripts/lib/data-transaction.mjs",
+          "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+          "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-holds.mjs",
+          "sha256": "355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a",
+          "sourcePath": "/source-evidence/parser-355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-validation.mjs",
+          "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+          "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+        },
+        {
+          "file": "scripts/lib/ingestion-validation.mjs",
+          "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+          "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+        },
+        {
+          "file": "scripts/lib/preview-validation.mjs",
+          "sha256": "d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71",
+          "sourcePath": "/source-evidence/parser-d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71.txt"
+        },
+        {
+          "file": "scripts/lib/provenance-store.mjs",
+          "sha256": "2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6",
+          "sourcePath": "/source-evidence/parser-2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6.txt"
+        },
+        {
+          "file": "scripts/lib/publication-policy.mjs",
+          "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+          "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+        },
+        {
+          "file": "scripts/lib/release-calendar.mjs",
+          "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+          "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+        },
+        {
+          "file": "scripts/lib/reserves-parser.mjs",
+          "sha256": "7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489",
+          "sourcePath": "/source-evidence/parser-7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489.txt"
+        },
+        {
+          "file": "scripts/lib/sbp-resolvers.mjs",
+          "sha256": "cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59",
+          "sourcePath": "/source-evidence/parser-cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59.txt"
+        },
+        {
+          "file": "scripts/lib/services-headline.mjs",
+          "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+          "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
+        },
+        {
+          "file": "scripts/lib/sheet-utils.mjs",
+          "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+          "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+        },
+        {
+          "file": "scripts/lib/source-docs.mjs",
+          "sha256": "8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00",
+          "sourcePath": "/source-evidence/parser-8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        },
+        {
+          "file": "scripts/pdf-text.mjs",
+          "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+          "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+        },
+        {
+          "file": "scripts/update-fbr.mjs",
+          "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+          "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+        }
+      ]
+    },
+    {
+      "artifactId": "forex.pdf:bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15:6baa92f47343",
+      "sha256": "bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15",
+      "sourceKey": "forex.pdf",
+      "sourceUrl": "https://www.sbp.org.pk/assets/document/forex.pdf",
+      "responseUrl": "https://www.sbp.org.pk/assets/document/forex.pdf",
+      "path": "/source-evidence/bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15.pdf",
+      "bytes": 164766,
+      "contentType": "application/pdf",
+      "retrievedAt": "2026-12-18T18:50:10.273Z",
+      "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
+      "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/data-catalog.mjs",
+          "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+          "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+        },
+        {
+          "file": "scripts/enforce-publication-policy.mjs",
+          "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+          "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+        },
+        {
+          "file": "scripts/lib/data-transaction.mjs",
+          "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+          "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-holds.mjs",
+          "sha256": "355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a",
+          "sourcePath": "/source-evidence/parser-355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-validation.mjs",
+          "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+          "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+        },
+        {
+          "file": "scripts/lib/ingestion-validation.mjs",
+          "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+          "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+        },
+        {
+          "file": "scripts/lib/preview-validation.mjs",
+          "sha256": "d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71",
+          "sourcePath": "/source-evidence/parser-d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71.txt"
+        },
+        {
+          "file": "scripts/lib/provenance-store.mjs",
+          "sha256": "2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6",
+          "sourcePath": "/source-evidence/parser-2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6.txt"
+        },
+        {
+          "file": "scripts/lib/publication-policy.mjs",
+          "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+          "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+        },
+        {
+          "file": "scripts/lib/release-calendar.mjs",
+          "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+          "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+        },
+        {
+          "file": "scripts/lib/reserves-parser.mjs",
+          "sha256": "7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489",
+          "sourcePath": "/source-evidence/parser-7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489.txt"
+        },
+        {
+          "file": "scripts/lib/sbp-resolvers.mjs",
+          "sha256": "cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59",
+          "sourcePath": "/source-evidence/parser-cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59.txt"
+        },
+        {
+          "file": "scripts/lib/services-headline.mjs",
+          "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+          "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
+        },
+        {
+          "file": "scripts/lib/sheet-utils.mjs",
+          "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+          "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+        },
+        {
+          "file": "scripts/lib/source-docs.mjs",
+          "sha256": "8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00",
+          "sourcePath": "/source-evidence/parser-8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        },
+        {
+          "file": "scripts/pdf-text.mjs",
+          "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+          "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+        },
+        {
+          "file": "scripts/update-fbr.mjs",
+          "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+          "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+        }
+      ]
+    },
+    {
+      "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
+      "sha256": "4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba",
+      "sourceKey": "IBF_Arch.xls",
+      "sourceUrl": "https://www.sbp.org.pk/assets/document/IBF_Arch.xls",
+      "responseUrl": "https://www.sbp.org.pk/assets/document/IBF_Arch.xls",
+      "path": "/source-evidence/4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba.xls",
+      "bytes": 3266560,
+      "contentType": "application/vnd.ms-excel",
+      "retrievedAt": "2026-12-18T18:50:22.341Z",
+      "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
+      "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/data-catalog.mjs",
+          "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+          "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+        },
+        {
+          "file": "scripts/enforce-publication-policy.mjs",
+          "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+          "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+        },
+        {
+          "file": "scripts/lib/data-transaction.mjs",
+          "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+          "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-holds.mjs",
+          "sha256": "355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a",
+          "sourcePath": "/source-evidence/parser-355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-validation.mjs",
+          "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+          "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+        },
+        {
+          "file": "scripts/lib/ingestion-validation.mjs",
+          "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+          "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+        },
+        {
+          "file": "scripts/lib/preview-validation.mjs",
+          "sha256": "d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71",
+          "sourcePath": "/source-evidence/parser-d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71.txt"
+        },
+        {
+          "file": "scripts/lib/provenance-store.mjs",
+          "sha256": "2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6",
+          "sourcePath": "/source-evidence/parser-2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6.txt"
+        },
+        {
+          "file": "scripts/lib/publication-policy.mjs",
+          "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+          "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+        },
+        {
+          "file": "scripts/lib/release-calendar.mjs",
+          "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+          "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+        },
+        {
+          "file": "scripts/lib/reserves-parser.mjs",
+          "sha256": "7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489",
+          "sourcePath": "/source-evidence/parser-7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489.txt"
+        },
+        {
+          "file": "scripts/lib/sbp-resolvers.mjs",
+          "sha256": "cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59",
+          "sourcePath": "/source-evidence/parser-cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59.txt"
+        },
+        {
+          "file": "scripts/lib/services-headline.mjs",
+          "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+          "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
+        },
+        {
+          "file": "scripts/lib/sheet-utils.mjs",
+          "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+          "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+        },
+        {
+          "file": "scripts/lib/source-docs.mjs",
+          "sha256": "8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00",
+          "sourcePath": "/source-evidence/parser-8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        },
+        {
+          "file": "scripts/pdf-text.mjs",
+          "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+          "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+        },
+        {
+          "file": "scripts/update-fbr.mjs",
+          "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+          "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+        }
+      ]
+    },
+    {
+      "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
+      "sha256": "39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e",
+      "sourceKey": "ExportsImports-Goods.pdf",
+      "sourceUrl": "https://www.sbp.org.pk/assets/document/ExportsImports-Goods.pdf",
+      "responseUrl": "https://www.sbp.org.pk/assets/document/ExportsImports-Goods.pdf",
+      "path": "/source-evidence/39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e.pdf",
+      "bytes": 290906,
+      "contentType": "application/pdf",
+      "retrievedAt": "2026-12-18T18:50:35.997Z",
+      "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
+      "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/data-catalog.mjs",
+          "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+          "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+        },
+        {
+          "file": "scripts/enforce-publication-policy.mjs",
+          "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+          "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+        },
+        {
+          "file": "scripts/lib/data-transaction.mjs",
+          "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+          "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-holds.mjs",
+          "sha256": "355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a",
+          "sourcePath": "/source-evidence/parser-355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-validation.mjs",
+          "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+          "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+        },
+        {
+          "file": "scripts/lib/ingestion-validation.mjs",
+          "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+          "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+        },
+        {
+          "file": "scripts/lib/preview-validation.mjs",
+          "sha256": "d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71",
+          "sourcePath": "/source-evidence/parser-d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71.txt"
+        },
+        {
+          "file": "scripts/lib/provenance-store.mjs",
+          "sha256": "2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6",
+          "sourcePath": "/source-evidence/parser-2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6.txt"
+        },
+        {
+          "file": "scripts/lib/publication-policy.mjs",
+          "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+          "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+        },
+        {
+          "file": "scripts/lib/release-calendar.mjs",
+          "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+          "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+        },
+        {
+          "file": "scripts/lib/reserves-parser.mjs",
+          "sha256": "7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489",
+          "sourcePath": "/source-evidence/parser-7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489.txt"
+        },
+        {
+          "file": "scripts/lib/sbp-resolvers.mjs",
+          "sha256": "cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59",
+          "sourcePath": "/source-evidence/parser-cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59.txt"
+        },
+        {
+          "file": "scripts/lib/services-headline.mjs",
+          "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+          "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
+        },
+        {
+          "file": "scripts/lib/sheet-utils.mjs",
+          "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+          "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+        },
+        {
+          "file": "scripts/lib/source-docs.mjs",
+          "sha256": "8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00",
+          "sourcePath": "/source-evidence/parser-8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        },
+        {
+          "file": "scripts/pdf-text.mjs",
+          "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+          "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+        },
+        {
+          "file": "scripts/update-fbr.mjs",
+          "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+          "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+        }
+      ]
+    },
+    {
+      "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+      "sha256": "56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da",
+      "sourceKey": "Homeremit_Arch.xlsx",
+      "sourceUrl": "https://www.sbp.org.pk/assets/document/Homeremit_Arch.xlsx",
+      "responseUrl": "https://www.sbp.org.pk/assets/document/Homeremit_Arch.xlsx",
+      "path": "/source-evidence/56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da.xlsx",
+      "bytes": 212879,
+      "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "retrievedAt": "2026-12-18T18:52:03.648Z",
+      "parserVersion": "update-official-files.mjs:sha256:ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5:environment:626384052f59b85c7f80fa574f5ba71c366ce60c9d64f023a67335f42e53c4cc",
+      "parserPath": "/source-evidence/parser-ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/data-catalog.mjs",
+          "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+          "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+        },
+        {
+          "file": "scripts/enforce-publication-policy.mjs",
+          "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+          "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-validation.mjs",
+          "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+          "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+        },
+        {
+          "file": "scripts/lib/ingestion-validation.mjs",
+          "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+          "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+        },
+        {
+          "file": "scripts/lib/publication-policy.mjs",
+          "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+          "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+        },
+        {
+          "file": "scripts/lib/release-calendar.mjs",
+          "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+          "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+        },
+        {
+          "file": "scripts/lib/sheet-utils.mjs",
+          "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+          "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        },
+        {
+          "file": "scripts/pdf-text.mjs",
+          "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+          "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+        },
+        {
+          "file": "scripts/update-fbr.mjs",
+          "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+          "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+        }
+      ]
+    },
+    {
+      "artifactId": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787",
+      "sha256": "3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa",
+      "sourceKey": "Inflation_Monitor.pdf",
+      "sourceUrl": "https://www.sbp.org.pk/assets/document/publications/Inflation_Monitor_-_November_2026.pdf",
+      "responseUrl": "https://www.sbp.org.pk/assets/document/publications/Inflation_Monitor_-_November_2026.pdf",
+      "path": "/source-evidence/3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa.pdf",
+      "bytes": 1956714,
+      "contentType": "application/pdf",
+      "retrievedAt": "2026-12-18T18:52:14.222Z",
+      "parserVersion": "update-official-files.mjs:sha256:ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5:environment:626384052f59b85c7f80fa574f5ba71c366ce60c9d64f023a67335f42e53c4cc",
+      "parserPath": "/source-evidence/parser-ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/data-catalog.mjs",
+          "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+          "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+        },
+        {
+          "file": "scripts/enforce-publication-policy.mjs",
+          "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+          "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-validation.mjs",
+          "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+          "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+        },
+        {
+          "file": "scripts/lib/ingestion-validation.mjs",
+          "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+          "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+        },
+        {
+          "file": "scripts/lib/publication-policy.mjs",
+          "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+          "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+        },
+        {
+          "file": "scripts/lib/release-calendar.mjs",
+          "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+          "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+        },
+        {
+          "file": "scripts/lib/sheet-utils.mjs",
+          "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+          "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        },
+        {
+          "file": "scripts/pdf-text.mjs",
+          "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+          "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+        },
+        {
+          "file": "scripts/update-fbr.mjs",
+          "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+          "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+        }
+      ]
+    },
+    {
+      "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
+      "sha256": "d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e",
+      "sourceKey": "BroadMoney_M2_Arch.xls",
+      "sourceUrl": "https://www.sbp.org.pk/assets/document/BroadMoney_M2_Arch.xls",
+      "responseUrl": "https://www.sbp.org.pk/assets/document/BroadMoney_M2_Arch.xls",
+      "path": "/source-evidence/d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e.xls",
+      "bytes": 1072128,
+      "contentType": "application/vnd.ms-excel",
+      "retrievedAt": "2026-12-18T18:52:21.775Z",
+      "parserVersion": "update-official-files.mjs:sha256:ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5:environment:626384052f59b85c7f80fa574f5ba71c366ce60c9d64f023a67335f42e53c4cc",
+      "parserPath": "/source-evidence/parser-ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/data-catalog.mjs",
+          "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+          "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+        },
+        {
+          "file": "scripts/enforce-publication-policy.mjs",
+          "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+          "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-validation.mjs",
+          "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+          "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+        },
+        {
+          "file": "scripts/lib/ingestion-validation.mjs",
+          "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+          "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+        },
+        {
+          "file": "scripts/lib/publication-policy.mjs",
+          "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+          "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+        },
+        {
+          "file": "scripts/lib/release-calendar.mjs",
+          "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+          "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+        },
+        {
+          "file": "scripts/lib/sheet-utils.mjs",
+          "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+          "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        },
+        {
+          "file": "scripts/pdf-text.mjs",
+          "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+          "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+        },
+        {
+          "file": "scripts/update-fbr.mjs",
+          "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+          "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+        }
+      ]
+    },
+    {
+      "artifactId": "ReserveMoney_Arch.xls:0ac9951a3850909ff80dd7e7f79e19f33108e368699471c2508491d856058347:2faf5d1a6d2f",
+      "sha256": "0ac9951a3850909ff80dd7e7f79e19f33108e368699471c2508491d856058347",
+      "sourceKey": "ReserveMoney_Arch.xls",
+      "sourceUrl": "https://www.sbp.org.pk/assets/document/ReserveMoney_Arch.xls",
+      "responseUrl": "https://www.sbp.org.pk/assets/document/ReserveMoney_Arch.xls",
+      "path": "/source-evidence/0ac9951a3850909ff80dd7e7f79e19f33108e368699471c2508491d856058347.xls",
+      "bytes": 617472,
+      "contentType": "application/vnd.ms-excel",
+      "retrievedAt": "2026-12-18T18:52:24.299Z",
+      "parserVersion": "update-official-files.mjs:sha256:ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5:environment:626384052f59b85c7f80fa574f5ba71c366ce60c9d64f023a67335f42e53c4cc",
+      "parserPath": "/source-evidence/parser-ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/data-catalog.mjs",
+          "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+          "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+        },
+        {
+          "file": "scripts/enforce-publication-policy.mjs",
+          "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+          "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-validation.mjs",
+          "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+          "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+        },
+        {
+          "file": "scripts/lib/ingestion-validation.mjs",
+          "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+          "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+        },
+        {
+          "file": "scripts/lib/publication-policy.mjs",
+          "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+          "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+        },
+        {
+          "file": "scripts/lib/release-calendar.mjs",
+          "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+          "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+        },
+        {
+          "file": "scripts/lib/sheet-utils.mjs",
+          "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+          "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        },
+        {
+          "file": "scripts/pdf-text.mjs",
+          "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+          "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+        },
+        {
+          "file": "scripts/update-fbr.mjs",
+          "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+          "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+        }
+      ]
+    },
+    {
+      "artifactId": "NY.GDP.MKTP.KD.ZG:fd33dfa156a027a535fff94240aba5e1e5e75276aacb0d67bff6e0cab791cc25:d4055ba00bf3",
+      "sha256": "fd33dfa156a027a535fff94240aba5e1e5e75276aacb0d67bff6e0cab791cc25",
+      "sourceKey": "NY.GDP.MKTP.KD.ZG",
+      "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
+      "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000",
+      "path": "/source-evidence/fd33dfa156a027a535fff94240aba5e1e5e75276aacb0d67bff6e0cab791cc25.json",
+      "bytes": 99492,
+      "contentType": "application/json;charset=utf-8",
+      "retrievedAt": "2026-12-18T18:53:07.932Z",
+      "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
+      "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        }
+      ]
+    },
+    {
+      "artifactId": "FP.CPI.TOTL.ZG:b5d60714eb16e47a642d72bc341da9462ba5c9d404ad00a2a34d16d2a0360d32:83ea35d24a04",
+      "sha256": "b5d60714eb16e47a642d72bc341da9462ba5c9d404ad00a2a34d16d2a0360d32",
+      "sourceKey": "FP.CPI.TOTL.ZG",
+      "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
+      "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000",
+      "path": "/source-evidence/b5d60714eb16e47a642d72bc341da9462ba5c9d404ad00a2a34d16d2a0360d32.json",
+      "bytes": 105111,
+      "contentType": "application/json;charset=utf-8",
+      "retrievedAt": "2026-12-18T18:53:38.522Z",
+      "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
+      "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        }
+      ]
+    },
+    {
+      "artifactId": "NE.EXP.GNFS.ZS:33761fb02e6df2fffad2fc3284c74eb84cfa2c0ecf9003d305ed388ca617de6c:cf97bc62cd4d",
+      "sha256": "33761fb02e6df2fffad2fc3284c74eb84cfa2c0ecf9003d305ed388ca617de6c",
+      "sourceKey": "NE.EXP.GNFS.ZS",
+      "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
+      "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000",
+      "path": "/source-evidence/33761fb02e6df2fffad2fc3284c74eb84cfa2c0ecf9003d305ed388ca617de6c.json",
+      "bytes": 106858,
+      "contentType": "application/json;charset=utf-8",
+      "retrievedAt": "2026-12-18T18:54:28.011Z",
+      "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
+      "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        }
+      ]
+    },
+    {
+      "artifactId": "FI.RES.TOTL.MO:b54c3b21a2619c6bf2a717b159596a9e08ab1695703f7c895b1bfba81476faf8:99531de5312d",
+      "sha256": "b54c3b21a2619c6bf2a717b159596a9e08ab1695703f7c895b1bfba81476faf8",
+      "sourceKey": "FI.RES.TOTL.MO",
+      "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
+      "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/FI.RES.TOTL.MO?format=json&per_page=20000",
+      "path": "/source-evidence/b54c3b21a2619c6bf2a717b159596a9e08ab1695703f7c895b1bfba81476faf8.json",
+      "bytes": 103375,
+      "contentType": "application/json;charset=utf-8",
+      "retrievedAt": "2026-12-18T18:58:02.258Z",
+      "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
+      "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        }
+      ]
+    },
+    {
+      "artifactId": "BN.CAB.XOKA.GD.ZS:46c6e7e5f5cd17344baa3b4a8be1d7ce381f31df9c62a786d9c5948662573510:d93fa7f1581b",
+      "sha256": "46c6e7e5f5cd17344baa3b4a8be1d7ce381f31df9c62a786d9c5948662573510",
+      "sourceKey": "BN.CAB.XOKA.GD.ZS",
+      "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
+      "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=20000",
+      "path": "/source-evidence/46c6e7e5f5cd17344baa3b4a8be1d7ce381f31df9c62a786d9c5948662573510.json",
+      "bytes": 104657,
+      "contentType": "application/json;charset=utf-8",
+      "retrievedAt": "2026-12-18T18:59:21.727Z",
+      "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
+      "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        }
+      ]
+    },
+    {
+      "artifactId": "GC.TAX.TOTL.GD.ZS:202a8f09237c84a79b4d6e476a575aa9c7ed7ca747f54f3c9308f361f816764c:1b7882065ea6",
+      "sha256": "202a8f09237c84a79b4d6e476a575aa9c7ed7ca747f54f3c9308f361f816764c",
+      "sourceKey": "GC.TAX.TOTL.GD.ZS",
+      "sourceUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=20000",
+      "responseUrl": "https://api.worldbank.org/v2/country/PAK%3BIND%3BBGD%3BLKA%3BEGY%3BTUR%3BVNM/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=20000",
+      "path": "/source-evidence/202a8f09237c84a79b4d6e476a575aa9c7ed7ca747f54f3c9308f361f816764c.json",
+      "bytes": 96962,
+      "contentType": "application/json;charset=utf-8",
+      "retrievedAt": "2026-12-18T19:02:26.685Z",
+      "parserVersion": "update-peer-comparison.mjs:sha256:bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac:environment:f96af1b670c4069ed97e76f1af0d49b2f5017f2dcf1d3c605831eb603397548c",
+      "parserPath": "/source-evidence/parser-bafc4456f95a0a5c009e227b75e4d366b7b3c40b07a57cd1c1901b2b69375eac.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        }
+      ]
     }
   ],
   "sources": {
     "pakdebt.pdf": "pakdebt.pdf:3eb4668e9b80f5410b80c374f0d34ec7220dba6cc7bf21fd14d02d2227bd8c9c:a5ccaee94ecf",
     "fbr-monthwise-FY2024-25.pdf": "fbr-monthwise-FY2024-25.pdf:32892f31d4487e3503c8dd2e4239d634e72a3bea845a2ba54d9cb667c2b004f9:e0b06fc210c3",
-    "exp_import_BOP.xls": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
+    "exp_import_BOP.xls": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
     "Foreign_Dir.xls": "Foreign_Dir.xls:a9351fced10b41cf485f190c5fc6fe966ffcfc8f80008b6cda0ffd486d79d600:cead7d6d1dc3",
-    "Netinflow.xls": "Netinflow.xls:72d36c00d8cd874bdad8ff1984250bc657336079cdb9e054cfe3ebef8631ffab:a409f70cc191",
+    "Netinflow.xls": "Netinflow.xls:f74511e8af0b7cdbe80f9bfc53282cf6ba7c81a117537df70f005b30c235da07:a409f70cc191",
     "NetinflowSummary.xls": "NetinflowSummary.xls:29b6045f71cb22f4da2fd1120875e10b92cdc96fa7bc228d7886467f09e56f99:7490f3fbd3fd",
     "GDP_table.xlsx": "GDP_table.xlsx:56f63a60df11e73b050eb9968f79d7f55351cbe9ed4253cce9c3d511df3ef8b8:e3cec6439d37",
-    "Balancepayment_BPM6.xls": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
-    "forex.pdf": "forex.pdf:4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9:6baa92f47343",
-    "IBF_Arch.xls": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+    "Balancepayment_BPM6.xls": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
+    "forex.pdf": "forex.pdf:bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15:6baa92f47343",
+    "IBF_Arch.xls": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
     "dt.xls": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:63a0438dd601",
-    "ExportsImports-Goods.pdf": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+    "ExportsImports-Goods.pdf": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
     "Export_Receipts_by_all_Countries.xls": "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:c78c827ea550",
     "Import-Payments-by-All-Countries.xlsx": "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:326e930715c1",
     "TS_GP_BOP_WR_M.WR0010": "TS_GP_BOP_WR_M.WR0010:e7f8c856cf2c6a4c898b5a4b046f72f155294206f82fd1747f904134e8ed83cd:8bdfa92afe5f",
@@ -59728,12 +60978,12 @@
     "TS_GP_BAM_M2_W.M000070": "TS_GP_BAM_M2_W.M000070:f236b32a243961df1dc34af91219bf22e5eb1f4e1386bea61237b35e9eae6f8b:30ef6dc36aee",
     "TS_GP_BOP_BPM6SUM_M.P00330": "TS_GP_BOP_BPM6SUM_M.P00330:29180845511adbb88345f75727457c6c8320cbc68adf566f9004128f43278f25:0be8405a9b0e",
     "TS_GP_PF_SPF_Y.SPF370000": "TS_GP_PF_SPF_Y.SPF370000:462afbb2444107c17a3c2143a2335c88880f1dc4a577d7aa5c725d7dfe5c9c9b:1b71fb497dc5",
-    "NY.GDP.MKTP.KD.ZG": "NY.GDP.MKTP.KD.ZG:1a00c1d83699326bea13ddd1a90aeeead2136c99862f510f0cd3a7408631fafb:d4055ba00bf3",
-    "FP.CPI.TOTL.ZG": "FP.CPI.TOTL.ZG:027e6512a3fa1db79c4422256ba9301ebd28ff536f581dfca3597235ca29d7a9:83ea35d24a04",
-    "NE.EXP.GNFS.ZS": "NE.EXP.GNFS.ZS:32fae74583f1eddee0e30d8ad7852be052f285a4644e2bcc01d4ddb3eb000fcf:cf97bc62cd4d",
-    "FI.RES.TOTL.MO": "FI.RES.TOTL.MO:58ebf0e6b81fe4d0e2f844bd508935e69d1986167c727a6e30dc2e6fd2597e77:99531de5312d",
-    "BN.CAB.XOKA.GD.ZS": "BN.CAB.XOKA.GD.ZS:e91ef423aacd41cc7390222e0d1f8f116b835860cf2eafac45a3344564b85b70:d93fa7f1581b",
-    "GC.TAX.TOTL.GD.ZS": "GC.TAX.TOTL.GD.ZS:f98cbc9126462e1e0ccffb3c4376c6fddf2625392031e4556260f51f48516721:1b7882065ea6",
+    "NY.GDP.MKTP.KD.ZG": "NY.GDP.MKTP.KD.ZG:fd33dfa156a027a535fff94240aba5e1e5e75276aacb0d67bff6e0cab791cc25:d4055ba00bf3",
+    "FP.CPI.TOTL.ZG": "FP.CPI.TOTL.ZG:b5d60714eb16e47a642d72bc341da9462ba5c9d404ad00a2a34d16d2a0360d32:83ea35d24a04",
+    "NE.EXP.GNFS.ZS": "NE.EXP.GNFS.ZS:33761fb02e6df2fffad2fc3284c74eb84cfa2c0ecf9003d305ed388ca617de6c:cf97bc62cd4d",
+    "FI.RES.TOTL.MO": "FI.RES.TOTL.MO:b54c3b21a2619c6bf2a717b159596a9e08ab1695703f7c895b1bfba81476faf8:99531de5312d",
+    "BN.CAB.XOKA.GD.ZS": "BN.CAB.XOKA.GD.ZS:46c6e7e5f5cd17344baa3b4a8be1d7ce381f31df9c62a786d9c5948662573510:d93fa7f1581b",
+    "GC.TAX.TOTL.GD.ZS": "GC.TAX.TOTL.GD.ZS:202a8f09237c84a79b4d6e476a575aa9c7ed7ca747f54f3c9308f361f816764c:1b7882065ea6",
     "TS_GP_BAM_M2_W.M000500": "TS_GP_BAM_M2_W.M000500:68dcf03e35df6c90f02dfff3f0034395ef57abb61631b2337bd46a8cf4c0f6bd:b464f433f7d5",
     "TS_GP_BOP_BPM6SUM_M.P00340": "TS_GP_BOP_BPM6SUM_M.P00340:4ebf872e41ec6107f797ceb1adba599df4f446916b8fe101b3700dc64ac5b51b:3665a6369059",
     "TS_GP_BOP_BPM6SUM_M.P00350": "TS_GP_BOP_BPM6SUM_M.P00350:8254bf536a4aea004e355b9c68197c67a745c006671dad77768a6774f864e203:7242570620a3",
@@ -59759,21 +61009,21 @@
     "TS_GP_BAM_M2_W.M000080": "TS_GP_BAM_M2_W.M000080:7d7fba96ab4e3d59a45d23e9573c04ab5a4e98b5f33687ea50f4e9b8e874c7b0:42383792d90f",
     "TS_GP_BAM_M2_W.M000150": "TS_GP_BAM_M2_W.M000150:adcdb8cfaffd34a8e95e18b11525c6d826e9c414ef6f5f6641e73f4485f8b824:909cb121cc1d",
     "TS_GP_BAM_RM_W.R000050": "TS_GP_BAM_RM_W.R000050:ae772017a7daf7789f04d73c4867db5e7fa6d397cfeb97a7c5482d9e4c8a02ce:9ebfcedfab94",
-    "Homeremit_Arch.xlsx": "Homeremit_Arch.xlsx:a8a3f8c523953927479ec09921149d6cbbd6477be13ba7e0e6bbcc81f4e27866:f4be6544b587",
-    "Inflation_Monitor.pdf": "Inflation_Monitor.pdf:a8160d518327ec39a41312bc98dbecb2cf2c44262cbadba718b305d8140ddc90:222cba64906b",
-    "BroadMoney_M2_Arch.xls": "BroadMoney_M2_Arch.xls:0fbe4371781fc4ee6aca96853e632f3471e1c6371c407d924b5943cba003b02b:87ed0c9e3670",
-    "ReserveMoney_Arch.xls": "ReserveMoney_Arch.xls:feb2f1bc350ffcb807a3e47f11a380c8314a1d902d1d48c68f5c4582fea1a123:2faf5d1a6d2f",
+    "Homeremit_Arch.xlsx": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+    "Inflation_Monitor.pdf": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787",
+    "BroadMoney_M2_Arch.xls": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
+    "ReserveMoney_Arch.xls": "ReserveMoney_Arch.xls:0ac9951a3850909ff80dd7e7f79e19f33108e368699471c2508491d856058347:2faf5d1a6d2f",
     "MSB_SEP_2026_Chap10.pdf": "MSB_SEP_2026_Chap10.pdf:3a22a6c36e6ba02d1251dc7877d9a2623384f82c4e497b32671785b9bd3b0727:a3c770529856"
   },
   "checks": {
     "pakdebt.pdf": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:57.183Z",
+      "checkedAt": "2026-12-18T19:02:29.741Z",
       "artifactId": "pakdebt.pdf:3eb4668e9b80f5410b80c374f0d34ec7220dba6cc7bf21fd14d02d2227bd8c9c:a5ccaee94ecf"
     },
     "fbr-monthwise-FY2024-25.pdf": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:53.482Z",
+      "checkedAt": "2026-12-18T18:52:34.127Z",
       "artifactId": "fbr-monthwise-FY2024-25.pdf:32892f31d4487e3503c8dd2e4239d634e72a3bea845a2ba54d9cb667c2b004f9:e0b06fc210c3"
     },
     "sbp-mps-july-2026": {
@@ -59788,107 +61038,107 @@
     },
     "exp_import_BOP.xls": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:36:43.182Z",
-      "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946"
+      "checkedAt": "2026-12-18T18:51:08.592Z",
+      "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946"
     },
     "Foreign_Dir.xls": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:36:46.082Z",
+      "checkedAt": "2026-12-18T18:51:10.001Z",
       "artifactId": "Foreign_Dir.xls:a9351fced10b41cf485f190c5fc6fe966ffcfc8f80008b6cda0ffd486d79d600:cead7d6d1dc3"
     },
     "Netinflow.xls": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:36:47.788Z",
-      "artifactId": "Netinflow.xls:72d36c00d8cd874bdad8ff1984250bc657336079cdb9e054cfe3ebef8631ffab:a409f70cc191"
+      "checkedAt": "2026-12-18T18:51:10.945Z",
+      "artifactId": "Netinflow.xls:f74511e8af0b7cdbe80f9bfc53282cf6ba7c81a117537df70f005b30c235da07:a409f70cc191"
     },
     "NetinflowSummary.xls": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:36:48.745Z",
+      "checkedAt": "2026-12-18T18:51:11.979Z",
       "artifactId": "NetinflowSummary.xls:29b6045f71cb22f4da2fd1120875e10b92cdc96fa7bc228d7886467f09e56f99:7490f3fbd3fd"
     },
     "GDP_table.xlsx": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:36:49.446Z",
+      "checkedAt": "2026-12-18T18:51:12.728Z",
       "artifactId": "GDP_table.xlsx:56f63a60df11e73b050eb9968f79d7f55351cbe9ed4253cce9c3d511df3ef8b8:e3cec6439d37"
     },
     "Balancepayment_BPM6.xls": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:36:50.428Z",
-      "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b"
+      "checkedAt": "2026-12-18T18:51:14.268Z",
+      "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b"
     },
     "forex.pdf": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:36:51.677Z",
-      "artifactId": "forex.pdf:4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9:6baa92f47343"
+      "checkedAt": "2026-12-18T18:51:15.769Z",
+      "artifactId": "forex.pdf:bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15:6baa92f47343"
     },
     "IBF_Arch.xls": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:20.161Z",
-      "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee"
+      "checkedAt": "2026-12-18T18:51:55.412Z",
+      "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee"
     },
     "dt.xls": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:05.892Z",
+      "checkedAt": "2026-12-18T18:51:36.552Z",
       "artifactId": "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:63a0438dd601"
     },
     "ExportsImports-Goods.pdf": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:08.610Z",
-      "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e"
+      "checkedAt": "2026-12-18T18:51:39.382Z",
+      "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e"
     },
     "Export_Receipts_by_all_Countries.xls": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:09.841Z",
+      "checkedAt": "2026-12-18T18:51:40.626Z",
       "artifactId": "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:c78c827ea550"
     },
     "Import-Payments-by-All-Countries.xlsx": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:10.308Z",
+      "checkedAt": "2026-12-18T18:51:41.069Z",
       "artifactId": "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:326e930715c1"
     },
     "TS_GP_BOP_WR_M.WR0010": {
       "status": "failed",
-      "checkedAt": "2026-11-23T20:09:47.747Z",
+      "checkedAt": "2026-12-18T18:50:53.992Z",
       "reason": "SBP API 403 for TS_GP_BOP_WR_M.WR0010"
     },
     "TS_GP_BOP_WR_M.WR0030": {
       "status": "failed",
-      "checkedAt": "2026-11-23T20:09:47.537Z",
+      "checkedAt": "2026-12-18T18:50:53.927Z",
       "reason": "SBP API 403 for TS_GP_BOP_WR_M.WR0030"
     },
     "TS_GP_BOP_WR_M.WR0100": {
       "status": "failed",
-      "checkedAt": "2026-11-23T20:09:47.310Z",
+      "checkedAt": "2026-12-18T18:50:53.959Z",
       "reason": "SBP API 403 for TS_GP_BOP_WR_M.WR0100"
     },
     "TS_GP_BOP_WR_M.WR0020": {
       "status": "failed",
-      "checkedAt": "2026-11-23T20:09:47.828Z",
+      "checkedAt": "2026-12-18T18:50:53.812Z",
       "reason": "SBP API 403 for TS_GP_BOP_WR_M.WR0020"
     },
     "TS_GP_BOP_WR_M.WR0150": {
       "status": "failed",
-      "checkedAt": "2026-11-23T20:09:47.708Z",
+      "checkedAt": "2026-12-18T18:50:53.854Z",
       "reason": "SBP API 403 for TS_GP_BOP_WR_M.WR0150"
     },
     "TS_GP_BOP_WR_M.WR0040": {
       "status": "failed",
-      "checkedAt": "2026-11-23T20:09:47.602Z",
+      "checkedAt": "2026-12-18T18:50:53.716Z",
       "reason": "SBP API 403 for TS_GP_BOP_WR_M.WR0040"
     },
     "TS_GP_BOP_WR_M.WR0050": {
       "status": "failed",
-      "checkedAt": "2026-11-23T20:09:47.786Z",
+      "checkedAt": "2026-12-18T18:50:53.771Z",
       "reason": "SBP API 403 for TS_GP_BOP_WR_M.WR0050"
     },
     "TS_GP_PT_CPI_M.P00011516": {
       "status": "failed",
-      "checkedAt": "2026-11-23T20:09:47.391Z",
+      "checkedAt": "2026-12-18T18:50:53.890Z",
       "reason": "SBP API 403 for TS_GP_PT_CPI_M.P00011516"
     },
     "TS_GP_BAM_M2_W.M000070": {
       "status": "failed",
-      "checkedAt": "2026-11-23T20:09:47.478Z",
+      "checkedAt": "2026-12-18T18:50:54.024Z",
       "reason": "SBP API 403 for TS_GP_BAM_M2_W.M000070"
     },
     "TS_GP_BOP_BPM6SUM_M.P00330": {
@@ -59903,33 +61153,33 @@
     },
     "NY.GDP.MKTP.KD.ZG": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:54.726Z",
-      "artifactId": "NY.GDP.MKTP.KD.ZG:1a00c1d83699326bea13ddd1a90aeeead2136c99862f510f0cd3a7408631fafb:d4055ba00bf3"
+      "checkedAt": "2026-12-18T18:53:07.932Z",
+      "artifactId": "NY.GDP.MKTP.KD.ZG:fd33dfa156a027a535fff94240aba5e1e5e75276aacb0d67bff6e0cab791cc25:d4055ba00bf3"
     },
     "FP.CPI.TOTL.ZG": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:54.856Z",
-      "artifactId": "FP.CPI.TOTL.ZG:027e6512a3fa1db79c4422256ba9301ebd28ff536f581dfca3597235ca29d7a9:83ea35d24a04"
+      "checkedAt": "2026-12-18T18:53:38.522Z",
+      "artifactId": "FP.CPI.TOTL.ZG:b5d60714eb16e47a642d72bc341da9462ba5c9d404ad00a2a34d16d2a0360d32:83ea35d24a04"
     },
     "NE.EXP.GNFS.ZS": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:54.962Z",
-      "artifactId": "NE.EXP.GNFS.ZS:32fae74583f1eddee0e30d8ad7852be052f285a4644e2bcc01d4ddb3eb000fcf:cf97bc62cd4d"
+      "checkedAt": "2026-12-18T18:54:28.011Z",
+      "artifactId": "NE.EXP.GNFS.ZS:33761fb02e6df2fffad2fc3284c74eb84cfa2c0ecf9003d305ed388ca617de6c:cf97bc62cd4d"
     },
     "FI.RES.TOTL.MO": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:55.079Z",
-      "artifactId": "FI.RES.TOTL.MO:58ebf0e6b81fe4d0e2f844bd508935e69d1986167c727a6e30dc2e6fd2597e77:99531de5312d"
+      "checkedAt": "2026-12-18T18:58:02.258Z",
+      "artifactId": "FI.RES.TOTL.MO:b54c3b21a2619c6bf2a717b159596a9e08ab1695703f7c895b1bfba81476faf8:99531de5312d"
     },
     "BN.CAB.XOKA.GD.ZS": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:55.193Z",
-      "artifactId": "BN.CAB.XOKA.GD.ZS:e91ef423aacd41cc7390222e0d1f8f116b835860cf2eafac45a3344564b85b70:d93fa7f1581b"
+      "checkedAt": "2026-12-18T18:59:21.727Z",
+      "artifactId": "BN.CAB.XOKA.GD.ZS:46c6e7e5f5cd17344baa3b4a8be1d7ce381f31df9c62a786d9c5948662573510:d93fa7f1581b"
     },
     "GC.TAX.TOTL.GD.ZS": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:55.304Z",
-      "artifactId": "GC.TAX.TOTL.GD.ZS:f98cbc9126462e1e0ccffb3c4376c6fddf2625392031e4556260f51f48516721:1b7882065ea6"
+      "checkedAt": "2026-12-18T19:02:26.685Z",
+      "artifactId": "GC.TAX.TOTL.GD.ZS:202a8f09237c84a79b4d6e476a575aa9c7ed7ca747f54f3c9308f361f816764c:1b7882065ea6"
     },
     "TS_GP_BAM_M2_W.M000500": {
       "status": "success",
@@ -60058,23 +61308,23 @@
     },
     "Homeremit_Arch.xlsx": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:27.564Z",
-      "artifactId": "Homeremit_Arch.xlsx:a8a3f8c523953927479ec09921149d6cbbd6477be13ba7e0e6bbcc81f4e27866:f4be6544b587"
+      "checkedAt": "2026-12-18T18:52:03.648Z",
+      "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587"
     },
     "Inflation_Monitor.pdf": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:34.794Z",
-      "artifactId": "Inflation_Monitor.pdf:a8160d518327ec39a41312bc98dbecb2cf2c44262cbadba718b305d8140ddc90:222cba64906b"
+      "checkedAt": "2026-12-18T18:52:14.222Z",
+      "artifactId": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787"
     },
     "BroadMoney_M2_Arch.xls": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:40.785Z",
-      "artifactId": "BroadMoney_M2_Arch.xls:0fbe4371781fc4ee6aca96853e632f3471e1c6371c407d924b5943cba003b02b:87ed0c9e3670"
+      "checkedAt": "2026-12-18T18:52:21.775Z",
+      "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670"
     },
     "ReserveMoney_Arch.xls": {
       "status": "success",
-      "checkedAt": "2026-11-23T20:37:42.666Z",
-      "artifactId": "ReserveMoney_Arch.xls:feb2f1bc350ffcb807a3e47f11a380c8314a1d902d1d48c68f5c4582fea1a123:2faf5d1a6d2f"
+      "checkedAt": "2026-12-18T18:52:24.299Z",
+      "artifactId": "ReserveMoney_Arch.xls:0ac9951a3850909ff80dd7e7f79e19f33108e368699471c2508491d856058347:2faf5d1a6d2f"
     },
     "MSB_SEP_2026_Chap10.pdf": {
       "status": "success",

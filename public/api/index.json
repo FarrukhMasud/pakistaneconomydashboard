@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T20:38:45.992Z",
+  "generatedAt": "2026-12-18T19:14:32.272Z",
   "version": "v1",
   "title": "economyofpakistan.com static data API",
   "description": "Every dataset the dashboard renders, published as stable JSON and CSV. No key, no rate limit, no scraping required. Please cite the issuing institution listed on each endpoint.",
@@ -30,7 +30,7 @@
       "label": "Foreign Exchange Reserves",
       "json": "/api/v1/reserves.json",
       "csv": "/api/v1/reserves.csv",
-      "rows": 25,
+      "rows": 29,
       "seriesKey": "weekly",
       "source": "State Bank of Pakistan",
       "sourceUrl": "https://www.sbp.org.pk/assets/document/forex.pdf",
@@ -44,8 +44,8 @@
       "freshnessStatus": "latest-available",
       "validation": {
         "status": "passed",
-        "checkedAt": "2026-11-23T20:38:07.583Z",
-        "contentHash": "80f383b8fc85b1e4a2d2748d0bf600f5f2fd44d45b6d61ba5c8b29bcc2964436",
+        "checkedAt": "2026-12-18T19:13:57.242Z",
+        "contentHash": "0d5a43c8622f3f68122155bd399b953b6a1346fed09feb1a437800c9f6070bef",
         "checks": [
           {
             "id": "audit-sanity.mjs",
@@ -62,12 +62,12 @@
         ]
       },
       "cadence": "Weekly",
-      "latestObservation": "2026-11-13",
+      "latestObservation": "2026-12-11",
       "dates": {
-        "observation": "2026-11-13",
+        "observation": "2026-12-11",
         "publication": null,
-        "verification": "2026-11-23T20:36:51.677Z",
-        "dashboardUpdated": "2026-11-23"
+        "verification": "2026-12-18T18:51:15.769Z",
+        "dashboardUpdated": "2026-12-18"
       }
     },
     {
@@ -75,7 +75,7 @@
       "label": "Monthly Average Exchange Rates",
       "json": "/api/v1/exchange-rates.json",
       "csv": "/api/v1/exchange-rates.csv",
-      "rows": 70,
+      "rows": 71,
       "seriesKey": "monthly",
       "source": "State Bank of Pakistan",
       "sourceUrl": "https://www.sbp.org.pk/assets/document/IBF_Arch.xls",
@@ -89,8 +89,8 @@
       "freshnessStatus": "latest-available",
       "validation": {
         "status": "passed",
-        "checkedAt": "2026-11-23T20:38:07.583Z",
-        "contentHash": "afb305484c08a1d2f5da112fb261c99a03628b606498caaec15dde39330d6b81",
+        "checkedAt": "2026-12-18T19:13:57.242Z",
+        "contentHash": "6780919bd7dd07d5f83fb2c284d673064410f27a7464e2db79feb5ab747d916f",
         "checks": [
           {
             "id": "audit-sanity.mjs",
@@ -107,12 +107,12 @@
         ]
       },
       "cadence": "Monthly",
-      "latestObservation": "2026-10",
+      "latestObservation": "2026-11",
       "dates": {
-        "observation": "2026-10",
+        "observation": "2026-11",
         "publication": null,
-        "verification": "2026-11-23T20:37:20.161Z",
-        "dashboardUpdated": "2026-11-23"
+        "verification": "2026-12-18T18:51:55.412Z",
+        "dashboardUpdated": "2026-12-18"
       }
     },
     {
@@ -120,7 +120,7 @@
       "label": "Workers' Remittances",
       "json": "/api/v1/remittances.json",
       "csv": "/api/v1/remittances.csv",
-      "rows": 62,
+      "rows": 63,
       "seriesKey": "monthly",
       "source": "State Bank of Pakistan (official downloadable files)",
       "sourceUrl": "https://www.sbp.org.pk/assets/document/Homeremit_Arch.xlsx",
@@ -134,8 +134,8 @@
       "freshnessStatus": "latest-available",
       "validation": {
         "status": "passed",
-        "checkedAt": "2026-11-23T20:38:07.583Z",
-        "contentHash": "73545886803cd150b6e7e386ef462806d181bf2752796ed3590c5c6e360fe31b",
+        "checkedAt": "2026-12-18T19:13:57.242Z",
+        "contentHash": "d37639c7ce3e5427461ed51e3b5db82be413b72d9ec3a6ca3fd0feb501f2d625",
         "checks": [
           {
             "id": "audit-sanity.mjs",
@@ -152,12 +152,12 @@
         ]
       },
       "cadence": "Monthly",
-      "latestObservation": "2026-10",
+      "latestObservation": "2026-11",
       "dates": {
-        "observation": "2026-10",
+        "observation": "2026-11",
         "publication": null,
-        "verification": "2026-11-23T20:37:27.564Z",
-        "dashboardUpdated": "2026-11-23"
+        "verification": "2026-12-18T18:52:03.648Z",
+        "dashboardUpdated": "2026-12-18"
       }
     },
     {
@@ -165,7 +165,7 @@
       "label": "Trade in Goods",
       "json": "/api/v1/trade.json",
       "csv": "/api/v1/trade.csv",
-      "rows": 70,
+      "rows": 71,
       "seriesKey": "monthly",
       "source": "State Bank of Pakistan",
       "sourceUrl": "https://www.sbp.org.pk/assets/document/exp_import_BOP_Arch.xls",
@@ -186,8 +186,8 @@
       "freshnessStatus": "latest-available",
       "validation": {
         "status": "passed",
-        "checkedAt": "2026-11-23T20:38:07.583Z",
-        "contentHash": "abd7e762c6c145eea5d74850318224d113c2c407405367dd125ee8994ba937dc",
+        "checkedAt": "2026-12-18T19:13:57.242Z",
+        "contentHash": "e54bdee0e4b4edeedb50ab2b4f7c75a2d8146a0c36a26034e7cea19820128879",
         "checks": [
           {
             "id": "audit-sanity.mjs",
@@ -204,12 +204,12 @@
         ]
       },
       "cadence": "Monthly",
-      "latestObservation": "2026-10",
+      "latestObservation": "2026-11",
       "dates": {
-        "observation": "2026-10",
+        "observation": "2026-11",
         "publication": null,
-        "verification": "2026-11-23T20:37:10.308Z",
-        "dashboardUpdated": "2026-11-23"
+        "verification": "2026-12-18T18:51:41.069Z",
+        "dashboardUpdated": "2026-12-18"
       }
     },
     {
@@ -243,7 +243,7 @@
       "dates": {
         "observation": null,
         "publication": null,
-        "verification": "2026-11-23T20:36:48.745Z",
+        "verification": "2026-12-18T18:51:11.979Z",
         "dashboardUpdated": "2026-11-23"
       }
     },
@@ -252,7 +252,7 @@
       "label": "IT & Services Trade",
       "json": "/api/v1/services.json",
       "csv": "/api/v1/services.csv",
-      "rows": 5,
+      "rows": 6,
       "seriesKey": "monthlySeries",
       "source": "State Bank of Pakistan",
       "sourceUrl": "https://www.sbp.org.pk/assets/document/ExportsImports-Goods.pdf",
@@ -269,8 +269,8 @@
       "freshnessStatus": "latest-available",
       "validation": {
         "status": "passed",
-        "checkedAt": "2026-11-23T20:38:07.583Z",
-        "contentHash": "6c5e8b51666ef6d927c42eae9a32dca5b90362084a04388e62b364c4c11a9aab",
+        "checkedAt": "2026-12-18T19:13:57.242Z",
+        "contentHash": "f55f12b61dc75e9561304090b43031558f89584bbd5fa8a361213541ee05f995",
         "checks": [
           {
             "id": "audit-sanity.mjs",
@@ -287,12 +287,12 @@
         ]
       },
       "cadence": "Monthly/FYTD",
-      "latestObservation": "2026-10",
+      "latestObservation": "2026-11",
       "dates": {
-        "observation": "2026-10",
+        "observation": "2026-11",
         "publication": null,
-        "verification": "2026-11-23T20:37:08.610Z",
-        "dashboardUpdated": "2026-11-23"
+        "verification": "2026-12-18T18:51:39.382Z",
+        "dashboardUpdated": "2026-12-18"
       }
     },
     {
@@ -300,7 +300,7 @@
       "label": "Inflation",
       "json": "/api/v1/inflation.json",
       "csv": "/api/v1/inflation.csv",
-      "rows": 558,
+      "rows": 567,
       "seriesKey": "series",
       "source": "State Bank of Pakistan (official downloadable files)",
       "sourceUrl": "https://www.sbp.org.pk/our-operations/publications/inflation-monitor/369",
@@ -314,8 +314,8 @@
       "freshnessStatus": "latest-available",
       "validation": {
         "status": "passed",
-        "checkedAt": "2026-11-23T20:38:07.583Z",
-        "contentHash": "4c19fbaa6fa100ab31519e0abfb3316a3974be983ac878ef7fcf07a3725c0b9a",
+        "checkedAt": "2026-12-18T19:13:57.242Z",
+        "contentHash": "9d13aa3adfc7483651f14edc08d4b6003b7241985503ce5dcd15ff647ee1d2f9",
         "checks": [
           {
             "id": "audit-sanity.mjs",
@@ -332,12 +332,12 @@
         ]
       },
       "cadence": "Monthly",
-      "latestObservation": "2026-10",
+      "latestObservation": "2026-11",
       "dates": {
-        "observation": "2026-10",
+        "observation": "2026-11",
         "publication": null,
-        "verification": "2026-11-23T20:37:34.794Z",
-        "dashboardUpdated": "2026-11-23"
+        "verification": "2026-12-18T18:52:14.222Z",
+        "dashboardUpdated": "2026-12-18"
       }
     },
     {
@@ -345,7 +345,7 @@
       "label": "Monetary Sector",
       "json": "/api/v1/monetary.json",
       "csv": "/api/v1/monetary.csv",
-      "rows": 558,
+      "rows": 567,
       "seriesKey": "series",
       "source": "State Bank of Pakistan (official downloadable files)",
       "sourceUrl": "https://www.sbp.org.pk/assets/document/BroadMoney_M2_Arch.xls",
@@ -359,8 +359,8 @@
       "freshnessStatus": "latest-available",
       "validation": {
         "status": "passed",
-        "checkedAt": "2026-11-23T20:38:07.583Z",
-        "contentHash": "d5090574c4d2d6bca010d4c43ce459524f4e2bdaac9564d5950affad0235adf0",
+        "checkedAt": "2026-12-18T19:13:57.242Z",
+        "contentHash": "055e39d679fe3afe2743a02fa9ccd01ae614102aa736511e03fe5038e71a7294",
         "checks": [
           {
             "id": "audit-sanity.mjs",
@@ -377,12 +377,12 @@
         ]
       },
       "cadence": "Weekly/Monthly",
-      "latestObservation": "2026-11",
+      "latestObservation": "2026-12",
       "dates": {
-        "observation": "2026-11",
+        "observation": "2026-12",
         "publication": null,
-        "verification": "2026-11-23T20:37:42.666Z",
-        "dashboardUpdated": "2026-11-23"
+        "verification": "2026-12-18T18:52:24.299Z",
+        "dashboardUpdated": "2026-12-18"
       }
     },
     {
@@ -416,7 +416,7 @@
       "dates": {
         "observation": null,
         "publication": null,
-        "verification": "2026-11-23T20:36:49.446Z",
+        "verification": "2026-12-18T18:51:12.728Z",
         "dashboardUpdated": "2026-11-23"
       }
     },
@@ -445,7 +445,7 @@
       "freshnessStatus": "overdue",
       "validation": {
         "status": "passed",
-        "checkedAt": "2026-11-23T20:38:07.583Z",
+        "checkedAt": "2026-12-18T19:13:57.242Z",
         "contentHash": "66472ce03f90573aabb35806ae88d5d08590628866bc1d9f2f4009e01144bb7b",
         "checks": [
           {
@@ -467,7 +467,7 @@
       "dates": {
         "observation": "2025-06",
         "publication": null,
-        "verification": "2026-11-23T20:37:53.482Z",
+        "verification": "2026-12-18T18:52:34.127Z",
         "dashboardUpdated": "2026-09-30"
       }
     },
@@ -633,7 +633,7 @@
       "freshnessStatus": "needs-review",
       "validation": {
         "status": "passed",
-        "checkedAt": "2026-11-23T20:38:07.583Z",
+        "checkedAt": "2026-12-18T19:13:57.242Z",
         "contentHash": "b42b43fe2e3b896196a38362292aac224270b3878257c4bd677fb91295fdaed7",
         "checks": [
           {
@@ -655,7 +655,7 @@
       "dates": {
         "observation": "2026-09-30",
         "publication": null,
-        "verification": "2026-11-23T20:37:57.183Z",
+        "verification": "2026-12-18T19:02:29.741Z",
         "dashboardUpdated": "2026-11-23"
       }
     },
@@ -684,8 +684,8 @@
       "freshnessStatus": "latest-available",
       "validation": {
         "status": "passed",
-        "checkedAt": "2026-11-23T20:38:07.583Z",
-        "contentHash": "d875196e9eda75e0e2620b11dea2383b305567b0805d1655540c720fa43dae5c",
+        "checkedAt": "2026-12-18T19:13:57.242Z",
+        "contentHash": "9e36acda950dcff283748250bd7e1c6f01e5e4d25807a78cbffdebce45a13ea0",
         "checks": [
           {
             "id": "audit-sanity.mjs",
@@ -702,12 +702,12 @@
         ]
       },
       "cadence": "Weekly",
-      "latestObservation": "2026-11-13",
+      "latestObservation": "2026-12-11",
       "dates": {
-        "observation": "2026-11-13",
+        "observation": "2026-12-11",
         "publication": null,
-        "verification": "2026-11-23T20:36:51.677Z",
-        "dashboardUpdated": "2026-11-23"
+        "verification": "2026-12-18T18:51:15.769Z",
+        "dashboardUpdated": "2026-12-18"
       }
     },
     {
@@ -791,40 +791,30 @@
       "seriesKey": null,
       "source": "World Bank Open Data API",
       "sourceUrl": "https://data.worldbank.org",
-      "sourceType": "official-primary",
+      "sourceType": "unavailable",
       "publication": {
         "policy": "official-only",
-        "status": "published",
-        "reason": null
+        "status": "withheld",
+        "reason": "Peer Economy Comparison is temporarily withheld pending two-person review of material historical revisions in official-source data. Other independently verified datasets are published separately.",
+        "withheldFields": [
+          ""
+        ],
+        "pendingPreviewHash": "8ea86d653bfced92bd33ff31bb700e2fa523b3f2fc264ddf98a6e4ec99eaa438"
       },
-      "authenticity": "unverified",
-      "freshnessStatus": "latest-available",
+      "authenticity": "unavailable",
+      "freshnessStatus": "withheld",
       "validation": {
-        "status": "passed",
-        "checkedAt": "2026-11-23T20:38:07.583Z",
-        "contentHash": "ac10e78b3ff54842648ce2b6c8f742a13ad9867d14f3d855393d3ab69a8f08bc",
-        "checks": [
-          {
-            "id": "audit-sanity.mjs",
-            "status": "passed"
-          },
-          {
-            "id": "audit-publication.mjs",
-            "status": "passed"
-          },
-          {
-            "id": "audit-evidence.mjs",
-            "status": "passed"
-          }
-        ]
+        "status": "pending",
+        "checkedAt": null,
+        "checks": []
       },
       "cadence": "Annual",
-      "latestObservation": "2025",
+      "latestObservation": null,
       "dates": {
-        "observation": "2025",
+        "observation": null,
         "publication": null,
-        "verification": "2026-11-23T20:37:55.304Z",
-        "dashboardUpdated": "2026-10-19"
+        "verification": "2026-12-18",
+        "dashboardUpdated": "2026-12-18"
       }
     },
     {

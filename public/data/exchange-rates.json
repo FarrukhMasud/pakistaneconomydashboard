@@ -6,9 +6,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 782,
@@ -18,9 +18,9 @@
           "rawValue": 160.15355172413794
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 782,
@@ -30,9 +30,9 @@
           "rawValue": 194.85334667037012
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 782,
@@ -42,9 +42,9 @@
           "rawValue": 218.29615050192317
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 782,
@@ -65,9 +65,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 783,
@@ -77,9 +77,9 @@
           "rawValue": 159.13134301270426
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 783,
@@ -89,9 +89,9 @@
           "rawValue": 192.54057876413245
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 783,
@@ -101,9 +101,9 @@
           "rawValue": 220.64386210931178
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 783,
@@ -124,9 +124,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 784,
@@ -136,9 +136,9 @@
           "rawValue": 156.0297648902822
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 784,
@@ -148,9 +148,9 @@
           "rawValue": 185.73097629124587
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 784,
@@ -160,9 +160,9 @@
           "rawValue": 216.19477087062936
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 784,
@@ -183,9 +183,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 785,
@@ -195,9 +195,9 @@
           "rawValue": 153.07685213464697
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 785,
@@ -207,9 +207,9 @@
           "rawValue": 182.869423919753
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 785,
@@ -219,9 +219,9 @@
           "rawValue": 211.8364195219782
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 785,
@@ -242,9 +242,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 786,
@@ -254,9 +254,9 @@
           "rawValue": 153.2927801724137
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 786,
@@ -266,9 +266,9 @@
           "rawValue": 185.9755476747687
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 786,
@@ -278,9 +278,9 @@
           "rawValue": 215.51577494230781
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 786,
@@ -301,9 +301,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 787,
@@ -313,9 +313,9 @@
           "rawValue": 156.16379310344834
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 787,
@@ -325,9 +325,9 @@
           "rawValue": 188.05437174410778
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 787,
@@ -337,9 +337,9 @@
           "rawValue": 218.99135510489512
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 787,
@@ -360,9 +360,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 788,
@@ -372,9 +372,9 @@
           "rawValue": 159.6015708812259
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 788,
@@ -384,9 +384,9 @@
           "rawValue": 188.6462638559672
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 788,
@@ -396,9 +396,9 @@
           "rawValue": 220.62829360897445
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 788,
@@ -419,9 +419,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 789,
@@ -431,9 +431,9 @@
           "rawValue": 164.0997413793105
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 789,
@@ -443,9 +443,9 @@
           "rawValue": 193.15188007314808
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 789,
@@ -455,9 +455,9 @@
           "rawValue": 226.47646533557676
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 789,
@@ -478,9 +478,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 790,
@@ -490,9 +490,9 @@
           "rawValue": 168.056739811912
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 790,
@@ -502,9 +502,9 @@
           "rawValue": 197.76653626767668
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 790,
@@ -514,9 +514,9 @@
           "rawValue": 230.82908162674843
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 790,
@@ -537,9 +537,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 791,
@@ -549,9 +549,9 @@
           "rawValue": 171.69479310344838
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 791,
@@ -561,9 +561,9 @@
           "rawValue": 199.04346304444434
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 791,
@@ -573,9 +573,9 @@
           "rawValue": 234.78746396538463
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 791,
@@ -596,9 +596,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 792,
@@ -608,9 +608,9 @@
           "rawValue": 173.02550156818182
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 792,
@@ -620,9 +620,9 @@
           "rawValue": 197.33378938804714
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 792,
@@ -632,9 +632,9 @@
           "rawValue": 232.8761896005244
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 792,
@@ -655,9 +655,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 793,
@@ -667,9 +667,9 @@
           "rawValue": 177.1763568215891
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 793,
@@ -679,9 +679,9 @@
           "rawValue": 200.13595254830886
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 793,
@@ -691,9 +691,9 @@
           "rawValue": 235.652807650502
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 793,
@@ -714,9 +714,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 794,
@@ -726,9 +726,9 @@
           "rawValue": 176.31084482758632
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 794,
@@ -738,9 +738,9 @@
           "rawValue": 199.51138744907414
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 794,
@@ -750,9 +750,9 @@
           "rawValue": 238.99730607211535
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 794,
@@ -773,9 +773,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 795,
@@ -785,9 +785,9 @@
           "rawValue": 175.4822758620688
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 795,
@@ -797,9 +797,9 @@
           "rawValue": 198.75120447222207
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 795,
@@ -809,9 +809,9 @@
           "rawValue": 237.3761480096153
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 795,
@@ -832,9 +832,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 796,
@@ -844,9 +844,9 @@
           "rawValue": 179.6172727272727
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 796,
@@ -856,9 +856,9 @@
           "rawValue": 197.7858950336702
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 796,
@@ -868,9 +868,9 @@
           "rawValue": 236.4081685227272
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 796,
@@ -891,9 +891,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 797,
@@ -903,9 +903,9 @@
           "rawValue": 184.48133433283354
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 797,
@@ -915,9 +915,9 @@
           "rawValue": 199.10779574879248
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 797,
@@ -927,9 +927,9 @@
           "rawValue": 238.3636613434783
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 797,
@@ -950,9 +950,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 798,
@@ -962,9 +962,9 @@
           "rawValue": 195.500402
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 798,
@@ -974,9 +974,9 @@
           "rawValue": 206.702427
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 798,
@@ -986,9 +986,9 @@
           "rawValue": 242.939814
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 798,
@@ -1009,9 +1009,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 799,
@@ -1021,9 +1021,9 @@
           "rawValue": 204.367422
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 799,
@@ -1033,9 +1033,9 @@
           "rawValue": 215.962173
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 799,
@@ -1045,9 +1045,9 @@
           "rawValue": 251.771834
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 799,
@@ -1068,9 +1068,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 800,
@@ -1080,9 +1080,9 @@
           "rawValue": 219.437089
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 800,
@@ -1092,9 +1092,9 @@
           "rawValue": 223.53398
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 800,
@@ -1104,9 +1104,9 @@
           "rawValue": 263.141274
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 800,
@@ -1127,9 +1127,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 801,
@@ -1139,9 +1139,9 @@
           "rawValue": 220.886305
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 801,
@@ -1151,9 +1151,9 @@
           "rawValue": 223.472425
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 801,
@@ -1163,9 +1163,9 @@
           "rawValue": 264.577637
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 801,
@@ -1186,9 +1186,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 802,
@@ -1198,9 +1198,9 @@
           "rawValue": 230.465862
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 802,
@@ -1210,9 +1210,9 @@
           "rawValue": 228.148571
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 802,
@@ -1222,9 +1222,9 @@
           "rawValue": 260.737183
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 802,
@@ -1245,9 +1245,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 803,
@@ -1257,9 +1257,9 @@
           "rawValue": 220.57243
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 803,
@@ -1269,9 +1269,9 @@
           "rawValue": 216.934791
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 803,
@@ -1281,9 +1281,9 @@
           "rawValue": 248.920155
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 803,
@@ -1304,9 +1304,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 804,
@@ -1316,9 +1316,9 @@
           "rawValue": 222.31045435139578
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 804,
@@ -1328,9 +1328,9 @@
           "rawValue": 226.61218404761902
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 804,
@@ -1340,9 +1340,9 @@
           "rawValue": 260.897194532967
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 804,
@@ -1363,9 +1363,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 805,
@@ -1375,9 +1375,9 @@
           "rawValue": 224.7624059561128
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 805,
@@ -1387,9 +1387,9 @@
           "rawValue": 237.78839076599323
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 805,
@@ -1399,9 +1399,9 @@
           "rawValue": 273.47290086101407
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 805,
@@ -1422,9 +1422,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 806,
@@ -1434,9 +1434,9 @@
           "rawValue": 234.13595238095226
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 806,
@@ -1446,9 +1446,9 @@
           "rawValue": 252.30362326278652
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 806,
@@ -1458,9 +1458,9 @@
           "rawValue": 286.37200880952383
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 806,
@@ -1481,9 +1481,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 807,
@@ -1493,9 +1493,9 @@
           "rawValue": 266.6764367241382
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 807,
@@ -1505,9 +1505,9 @@
           "rawValue": 285.7135007361112
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 807,
@@ -1517,9 +1517,9 @@
           "rawValue": 322.2801284134616
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 807,
@@ -1540,9 +1540,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 808,
@@ -1552,9 +1552,9 @@
           "rawValue": 280.2024794745484
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 808,
@@ -1564,9 +1564,9 @@
           "rawValue": 299.539622601411
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 808,
@@ -1576,9 +1576,9 @@
           "rawValue": 339.54758684981664
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 808,
@@ -1599,9 +1599,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 809,
@@ -1611,9 +1611,9 @@
           "rawValue": 284.9456592292089
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 809,
@@ -1623,9 +1623,9 @@
           "rawValue": 311.86432005446625
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 809,
@@ -1635,9 +1635,9 @@
           "rawValue": 354.1467629355207
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 809,
@@ -1658,9 +1658,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 810,
@@ -1670,9 +1670,9 @@
           "rawValue": 285.4859717868338
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 810,
@@ -1682,9 +1682,9 @@
           "rawValue": 310.29602792929245
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 810,
@@ -1694,9 +1694,9 @@
           "rawValue": 356.15497414335647
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 810,
@@ -1717,9 +1717,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 811,
@@ -1729,9 +1729,9 @@
           "rawValue": 286.58406533575317
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 811,
@@ -1741,9 +1741,9 @@
           "rawValue": 310.0580172417152
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 811,
@@ -1753,9 +1753,9 @@
           "rawValue": 361.3825435728746
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 811,
@@ -1776,9 +1776,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 812,
@@ -1788,9 +1788,9 @@
           "rawValue": 281.0072050000015
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 812,
@@ -1800,9 +1800,9 @@
           "rawValue": 310.98510200000317
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 812,
@@ -1812,9 +1812,9 @@
           "rawValue": 362.2215499999976
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 812,
@@ -1835,9 +1835,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 813,
@@ -1847,9 +1847,9 @@
           "rawValue": 293.80805642633237
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 813,
@@ -1859,9 +1859,9 @@
           "rawValue": 320.45432188552195
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 813,
@@ -1871,9 +1871,9 @@
           "rawValue": 373.2801543924822
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 813,
@@ -1894,9 +1894,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 814,
@@ -1906,9 +1906,9 @@
           "rawValue": 297.75417241379324
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 814,
@@ -1918,9 +1918,9 @@
           "rawValue": 318.23694584259255
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 814,
@@ -1930,9 +1930,9 @@
           "rawValue": 369.55370531730756
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 814,
@@ -1953,9 +1953,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 815,
@@ -1965,9 +1965,9 @@
           "rawValue": 280.3567570532916
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 815,
@@ -1977,9 +1977,9 @@
           "rawValue": 295.96844666666635
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 815,
@@ -1989,9 +1989,9 @@
           "rawValue": 340.9992998251746
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 815,
@@ -2012,9 +2012,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 816,
@@ -2024,9 +2024,9 @@
           "rawValue": 285.52072249589514
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 816,
@@ -2036,9 +2036,9 @@
           "rawValue": 308.5362605731924
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 816,
@@ -2048,9 +2048,9 @@
           "rawValue": 354.3721137316851
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 816,
@@ -2071,9 +2071,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 817,
@@ -2083,9 +2083,9 @@
           "rawValue": 283.29607068965515
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 817,
@@ -2095,9 +2095,9 @@
           "rawValue": 308.9377592175926
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 817,
@@ -2107,9 +2107,9 @@
           "rawValue": 358.40784046153846
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 817,
@@ -2130,9 +2130,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 818,
@@ -2142,9 +2142,9 @@
           "rawValue": 280.32061128526624
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 818,
@@ -2154,9 +2154,9 @@
           "rawValue": 305.73378369949523
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 818,
@@ -2166,9 +2166,9 @@
           "rawValue": 355.93995220716766
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 818,
@@ -2189,9 +2189,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 819,
@@ -2201,9 +2201,9 @@
           "rawValue": 279.1816696914697
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 819,
@@ -2213,9 +2213,9 @@
           "rawValue": 301.2190000292396
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 819,
@@ -2225,9 +2225,9 @@
           "rawValue": 352.467403522267
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 819,
@@ -2248,9 +2248,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 820,
@@ -2260,9 +2260,9 @@
           "rawValue": 278.70496551724136
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 820,
@@ -2272,9 +2272,9 @@
           "rawValue": 302.8719922407408
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 820,
@@ -2284,9 +2284,9 @@
           "rawValue": 354.0160252355773
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 820,
@@ -2307,9 +2307,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 821,
@@ -2319,9 +2319,9 @@
           "rawValue": 278.1424500907438
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 821,
@@ -2331,9 +2331,9 @@
           "rawValue": 298.18730273879146
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 821,
@@ -2343,9 +2343,9 @@
           "rawValue": 347.91374592105285
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 821,
@@ -2366,9 +2366,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 822,
@@ -2378,9 +2378,9 @@
           "rawValue": 278.25008210180624
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 822,
@@ -2390,9 +2390,9 @@
           "rawValue": 300.56304572751316
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 822,
@@ -2402,9 +2402,9 @@
           "rawValue": 351.2041024404759
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 822,
@@ -2425,9 +2425,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 823,
@@ -2437,9 +2437,9 @@
           "rawValue": 278.4387221095334
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 823,
@@ -2449,9 +2449,9 @@
           "rawValue": 299.95340458060986
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 823,
@@ -2461,9 +2461,9 @@
           "rawValue": 354.08403010181047
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 823,
@@ -2484,9 +2484,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 824,
@@ -2496,9 +2496,9 @@
           "rawValue": 278.3912396551722
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 824,
@@ -2508,9 +2508,9 @@
           "rawValue": 301.66485105555523
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 824,
@@ -2520,9 +2520,9 @@
           "rawValue": 357.5542362980773
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 824,
@@ -2543,9 +2543,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 825,
@@ -2555,9 +2555,9 @@
           "rawValue": 278.54031198686357
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 825,
@@ -2567,9 +2567,9 @@
           "rawValue": 306.7176082363318
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 825,
@@ -2579,9 +2579,9 @@
           "rawValue": 360.2328738461544
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 825,
@@ -2602,9 +2602,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 826,
@@ -2614,9 +2614,9 @@
           "rawValue": 278.2436206896549
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 826,
@@ -2626,9 +2626,9 @@
           "rawValue": 308.8204554583332
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 826,
@@ -2638,9 +2638,9 @@
           "rawValue": 367.4088638750002
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 826,
@@ -2661,9 +2661,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 827,
@@ -2673,9 +2673,9 @@
           "rawValue": 277.67040479760146
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 827,
@@ -2685,9 +2685,9 @@
           "rawValue": 302.6987822584539
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 827,
@@ -2697,9 +2697,9 @@
           "rawValue": 362.500521542642
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 827,
@@ -2720,9 +2720,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 828,
@@ -2732,9 +2732,9 @@
           "rawValue": 277.80932676518876
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 828,
@@ -2744,9 +2744,9 @@
           "rawValue": 295.28129675925936
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 828,
@@ -2756,9 +2756,9 @@
           "rawValue": 354.1188764102562
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 828,
@@ -2779,9 +2779,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 829,
@@ -2791,9 +2791,9 @@
           "rawValue": 278.12036124794736
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 829,
@@ -2803,9 +2803,9 @@
           "rawValue": 291.1501098500885
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 829,
@@ -2815,9 +2815,9 @@
           "rawValue": 351.48811814560423
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 829,
@@ -2838,9 +2838,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 830,
@@ -2850,9 +2850,9 @@
           "rawValue": 278.64426332288383
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 830,
@@ -2862,9 +2862,9 @@
           "rawValue": 288.29985422979803
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 830,
@@ -2874,9 +2874,9 @@
           "rawValue": 344.0113175349652
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 830,
@@ -2897,9 +2897,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 831,
@@ -2909,9 +2909,9 @@
           "rawValue": 279.30426497277705
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 831,
@@ -2921,9 +2921,9 @@
           "rawValue": 290.65926561890865
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 831,
@@ -2933,9 +2933,9 @@
           "rawValue": 349.8582610981779
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 831,
@@ -2956,9 +2956,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 832,
@@ -2968,9 +2968,9 @@
           "rawValue": 280.08361161524516
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 832,
@@ -2980,9 +2980,9 @@
           "rawValue": 302.72816450292385
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 832,
@@ -2992,9 +2992,9 @@
           "rawValue": 361.53128255566804
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 832,
@@ -3015,9 +3015,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 833,
@@ -3027,9 +3027,9 @@
           "rawValue": 280.71379310344804
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 833,
@@ -3039,9 +3039,9 @@
           "rawValue": 316.1291068564817
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 833,
@@ -3051,9 +3051,9 @@
           "rawValue": 369.4887021009614
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 833,
@@ -3074,9 +3074,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 834,
@@ -3086,9 +3086,9 @@
           "rawValue": 281.6662931034478
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 834,
@@ -3098,9 +3098,9 @@
           "rawValue": 317.57859888425924
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 834,
@@ -3110,9 +3110,9 @@
           "rawValue": 376.20327843749953
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 834,
@@ -3133,9 +3133,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 835,
@@ -3145,9 +3145,9 @@
           "rawValue": 283.0001359022556
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 835,
@@ -3157,9 +3157,9 @@
           "rawValue": 325.85589562753034
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 835,
@@ -3169,9 +3169,9 @@
           "rawValue": 383.3032172421055
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 835,
@@ -3192,9 +3192,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 836,
@@ -3204,9 +3204,9 @@
           "rawValue": 284.21329545454523
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 836,
@@ -3216,9 +3216,9 @@
           "rawValue": 331.98180877185337
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 836,
@@ -3228,9 +3228,9 @@
           "rawValue": 383.5864782545454
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 836,
@@ -3251,9 +3251,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 837,
@@ -3263,9 +3263,9 @@
           "rawValue": 282.24473214285695
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 837,
@@ -3275,9 +3275,9 @@
           "rawValue": 328.1042425721153
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 837,
@@ -3287,9 +3287,9 @@
           "rawValue": 378.9693169650004
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 837,
@@ -3310,9 +3310,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 838,
@@ -3322,9 +3322,9 @@
           "rawValue": 281.64727272727254
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 838,
@@ -3334,9 +3334,9 @@
           "rawValue": 330.3399636101399
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 838,
@@ -3346,9 +3346,9 @@
           "rawValue": 380.2365536954545
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 838,
@@ -3369,9 +3369,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 839,
@@ -3381,9 +3381,9 @@
           "rawValue": 281.2675931677021
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 839,
@@ -3393,9 +3393,9 @@
           "rawValue": 327.4521823954849
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 839,
@@ -3405,9 +3405,9 @@
           "rawValue": 375.82463551304363
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 839,
@@ -3428,9 +3428,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 840,
@@ -3440,9 +3440,9 @@
           "rawValue": 280.87298214285727
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 840,
@@ -3452,9 +3452,9 @@
           "rawValue": 324.4943531346156
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 840,
@@ -3464,9 +3464,9 @@
           "rawValue": 368.72015116
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 840,
@@ -3487,9 +3487,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 841,
@@ -3499,9 +3499,9 @@
           "rawValue": 280.54096022727254
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 841,
@@ -3511,9 +3511,9 @@
           "rawValue": 328.30730762237744
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 841,
@@ -3523,9 +3523,9 @@
           "rawValue": 375.18218998636365
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 841,
@@ -3546,9 +3546,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 842,
@@ -3558,9 +3558,9 @@
           "rawValue": 280.15352227891174
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 842,
@@ -3570,9 +3570,9 @@
           "rawValue": 328.7348499633699
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 842,
@@ -3582,9 +3582,9 @@
           "rawValue": 378.66040895238126
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 842,
@@ -3605,9 +3605,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 843,
@@ -3617,9 +3617,9 @@
           "rawValue": 279.80700734127004
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 843,
@@ -3629,9 +3629,9 @@
           "rawValue": 330.9922837019232
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 843,
@@ -3641,9 +3641,9 @@
           "rawValue": 380.1855384888887
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 843,
@@ -3664,9 +3664,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 844,
@@ -3676,9 +3676,9 @@
           "rawValue": 279.5112857142858
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 844,
@@ -3688,9 +3688,9 @@
           "rawValue": 323.18617553365374
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 844,
@@ -3700,9 +3700,9 @@
           "rawValue": 372.88608204500014
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 844,
@@ -3723,9 +3723,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 845,
@@ -3735,9 +3735,9 @@
           "rawValue": 279.1759740259738
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 845,
@@ -3747,9 +3747,9 @@
           "rawValue": 326.05627195804186
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 845,
@@ -3759,9 +3759,9 @@
           "rawValue": 374.8498762409091
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 845,
@@ -3782,9 +3782,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 846,
@@ -3794,9 +3794,9 @@
           "rawValue": 278.8445378151259
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 846,
@@ -3806,9 +3806,9 @@
           "rawValue": 325.6638281447962
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 846,
@@ -3818,9 +3818,9 @@
           "rawValue": 376.0670915529413
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 846,
@@ -3841,9 +3841,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 847,
@@ -3853,9 +3853,9 @@
           "rawValue": 278.5795535714285
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 847,
@@ -3865,9 +3865,9 @@
           "rawValue": 321.38588774519235
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 847,
@@ -3877,9 +3877,9 @@
           "rawValue": 371.85729452999965
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 847,
@@ -3900,9 +3900,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 848,
@@ -3912,9 +3912,9 @@
           "rawValue": 278.2380681818181
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 848,
@@ -3924,9 +3924,9 @@
           "rawValue": 317.87487821241257
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 848,
@@ -3936,9 +3936,9 @@
           "rawValue": 372.245653581818
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 848,
@@ -3959,9 +3959,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 849,
@@ -3971,9 +3971,9 @@
           "rawValue": 277.9187405947368
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 849,
@@ -3983,9 +3983,9 @@
           "rawValue": 321.8998767578947
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 849,
@@ -3995,9 +3995,9 @@
           "rawValue": 376.0008338210526
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 849,
@@ -4018,9 +4018,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 850,
@@ -4030,9 +4030,9 @@
           "rawValue": 277.5937662337662
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 850,
@@ -4042,9 +4042,9 @@
           "rawValue": 319.55457985576913
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 850,
@@ -4054,9 +4054,9 @@
           "rawValue": 372.36767175454565
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 850,
@@ -4077,9 +4077,9 @@
       "status": "not-stated",
       "evidence": {
         "USD": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 851,
@@ -4089,9 +4089,9 @@
           "rawValue": 277.2391396136364
         },
         "EUR": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 851,
@@ -4101,9 +4101,9 @@
           "rawValue": 310.7583504272727
         },
         "GBP": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 851,
@@ -4113,9 +4113,9 @@
           "rawValue": 368.4202218
         },
         "CNY": {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
           "sourceKey": "IBF_Arch.xls",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "locator": {
             "sheet": "Monthly Avg. Ex. Rates in PKR",
             "row": 851,
@@ -4129,23 +4129,82 @@
       "EUR": 310.76,
       "GBP": 368.42,
       "CNY": 41.48
+    },
+    {
+      "date": "2026-11",
+      "unit": "PKR per currency unit",
+      "status": "not-stated",
+      "evidence": {
+        "USD": {
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
+          "sourceKey": "IBF_Arch.xls",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
+          "locator": {
+            "sheet": "Monthly Avg. Ex. Rates in PKR",
+            "row": 852,
+            "column": 24,
+            "cell": "X852"
+          },
+          "rawValue": 276.86910715
+        },
+        "EUR": {
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
+          "sourceKey": "IBF_Arch.xls",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
+          "locator": {
+            "sheet": "Monthly Avg. Ex. Rates in PKR",
+            "row": 852,
+            "column": 25,
+            "cell": "Y852"
+          },
+          "rawValue": 306.16983566499994
+        },
+        "GBP": {
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
+          "sourceKey": "IBF_Arch.xls",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
+          "locator": {
+            "sheet": "Monthly Avg. Ex. Rates in PKR",
+            "row": 852,
+            "column": 23,
+            "cell": "W852"
+          },
+          "rawValue": 366.54007773499995
+        },
+        "CNY": {
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
+          "sourceKey": "IBF_Arch.xls",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
+          "locator": {
+            "sheet": "Monthly Avg. Ex. Rates in PKR",
+            "row": 852,
+            "column": 6,
+            "cell": "F852"
+          },
+          "rawValue": 41.54391266499999
+        }
+      },
+      "USD": 276.87,
+      "EUR": 306.17,
+      "GBP": 366.54,
+      "CNY": 41.54
     }
   ],
   "dataSource": "SBP",
-  "lastUpdated": "2026-11-23",
-  "dataCoverage": "2021-01 – 2026-10",
-  "lastChecked": "2026-11-23",
+  "lastUpdated": "2026-12-18",
+  "dataCoverage": "2021-01 – 2026-11",
+  "lastChecked": "2026-12-18",
   "sourceEvidence": {
-    "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee": {
-      "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
-      "sha256": "9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e",
+    "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee": {
+      "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
+      "sha256": "4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba",
       "sourceKey": "IBF_Arch.xls",
       "sourceUrl": "https://www.sbp.org.pk/assets/document/IBF_Arch.xls",
       "responseUrl": "https://www.sbp.org.pk/assets/document/IBF_Arch.xls",
-      "path": "/source-evidence/9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e.xls",
-      "bytes": 3259904,
+      "path": "/source-evidence/4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba.xls",
+      "bytes": 3266560,
       "contentType": "application/vnd.ms-excel",
-      "retrievedAt": "2026-11-23T20:36:56.718Z",
+      "retrievedAt": "2026-12-18T18:50:22.341Z",
       "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
       "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
       "parserDependencies": [

@@ -1,6 +1,6 @@
 {
   "dataSource": "SBP official downloadable Excel/PDF tables",
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-12-18",
   "m2": {
     "name": "Broad Money (M2)",
     "seriesKey": "TS_GP_BAM_M2_W.M000070",
@@ -1830,20 +1830,42 @@
       },
       {
         "date": "2026-11",
-        "observationDate": "2026-11-13",
-        "value": 44789313.99,
+        "observationDate": "2026-11-27",
+        "value": 45172881.54,
         "unit": "PKR million",
         "evidence": {
-          "artifactId": "BroadMoney_M2_Arch.xls:0fbe4371781fc4ee6aca96853e632f3471e1c6371c407d924b5943cba003b02b:87ed0c9e3670",
+          "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
           "sourceKey": "BroadMoney_M2_Arch.xls",
-          "retrievedAt": "2026-11-23T20:29:34.092Z",
+          "retrievedAt": "2026-12-18T18:52:21.775Z",
           "locator": {
             "sheet": "M2_(FY23 to onwards)",
             "row": 13,
-            "column": 193,
-            "cell": "GK13"
+            "column": 195,
+            "cell": "GM13"
           },
-          "rawValue": 44789313.988565445
+          "rawValue": 45172881.54171452
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
+      },
+      {
+        "date": "2026-12",
+        "observationDate": "2026-12-04",
+        "value": 44947746.97,
+        "unit": "PKR million",
+        "evidence": {
+          "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
+          "sourceKey": "BroadMoney_M2_Arch.xls",
+          "retrievedAt": "2026-12-18T18:52:21.775Z",
+          "locator": {
+            "sheet": "M2_(FY23 to onwards)",
+            "row": 13,
+            "column": 196,
+            "cell": "GN13"
+          },
+          "rawValue": 44947746.96771696
         },
         "status": "not-stated",
         "sourceStatus": null,
@@ -3699,35 +3721,74 @@
       },
       {
         "date": "2026-11",
-        "observationDate": "2026-11-13",
-        "value": 12.93,
+        "observationDate": "2026-11-27",
+        "value": 11.35,
         "unit": "percent",
         "evidence": {
           "derivation": "52-week growth: (current / prior - 1) * 100",
           "inputs": [
             {
-              "artifactId": "BroadMoney_M2_Arch.xls:0fbe4371781fc4ee6aca96853e632f3471e1c6371c407d924b5943cba003b02b:87ed0c9e3670",
+              "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
               "sourceKey": "BroadMoney_M2_Arch.xls",
-              "retrievedAt": "2026-11-23T20:29:34.092Z",
+              "retrievedAt": "2026-12-18T18:52:21.775Z",
               "locator": {
                 "sheet": "M2_(FY23 to onwards)",
                 "row": 13,
-                "column": 193,
-                "cell": "GK13"
+                "column": 195,
+                "cell": "GM13"
               },
-              "rawValue": 44789313.988565445
+              "rawValue": 45172881.54171452
             },
             {
-              "artifactId": "BroadMoney_M2_Arch.xls:0fbe4371781fc4ee6aca96853e632f3471e1c6371c407d924b5943cba003b02b:87ed0c9e3670",
+              "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
               "sourceKey": "BroadMoney_M2_Arch.xls",
-              "retrievedAt": "2026-11-23T20:29:34.092Z",
+              "retrievedAt": "2026-12-18T18:52:21.775Z",
               "locator": {
                 "sheet": "M2_(FY23 to onwards)",
                 "row": 13,
-                "column": 137,
-                "cell": "EG13"
+                "column": 139,
+                "cell": "EI13"
               },
-              "rawValue": 39659996.39667859
+              "rawValue": 40567987.72332071
+            }
+          ]
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
+      },
+      {
+        "date": "2026-12",
+        "observationDate": "2026-12-04",
+        "value": 11.83,
+        "unit": "percent",
+        "evidence": {
+          "derivation": "52-week growth: (current / prior - 1) * 100",
+          "inputs": [
+            {
+              "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
+              "sourceKey": "BroadMoney_M2_Arch.xls",
+              "retrievedAt": "2026-12-18T18:52:21.775Z",
+              "locator": {
+                "sheet": "M2_(FY23 to onwards)",
+                "row": 13,
+                "column": 196,
+                "cell": "GN13"
+              },
+              "rawValue": 44947746.96771696
+            },
+            {
+              "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
+              "sourceKey": "BroadMoney_M2_Arch.xls",
+              "retrievedAt": "2026-12-18T18:52:21.775Z",
+              "locator": {
+                "sheet": "M2_(FY23 to onwards)",
+                "row": 13,
+                "column": 140,
+                "cell": "EJ13"
+              },
+              "rawValue": 40192492.29810856
             }
           ]
         },
@@ -5567,20 +5628,42 @@
       },
       {
         "date": "2026-11",
-        "observationDate": "2026-11-13",
-        "value": 11638259.97,
+        "observationDate": "2026-11-27",
+        "value": 11804345.52,
         "unit": "PKR million",
         "evidence": {
-          "artifactId": "BroadMoney_M2_Arch.xls:0fbe4371781fc4ee6aca96853e632f3471e1c6371c407d924b5943cba003b02b:87ed0c9e3670",
+          "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
           "sourceKey": "BroadMoney_M2_Arch.xls",
-          "retrievedAt": "2026-11-23T20:29:34.092Z",
+          "retrievedAt": "2026-12-18T18:52:21.775Z",
           "locator": {
             "sheet": "M2_(FY23 to onwards)",
             "row": 44,
-            "column": 193,
-            "cell": "GK44"
+            "column": 195,
+            "cell": "GM44"
           },
-          "rawValue": 11638259.974752039
+          "rawValue": 11804345.52439204
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
+      },
+      {
+        "date": "2026-12",
+        "observationDate": "2026-12-04",
+        "value": 11932622.23,
+        "unit": "PKR million",
+        "evidence": {
+          "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
+          "sourceKey": "BroadMoney_M2_Arch.xls",
+          "retrievedAt": "2026-12-18T18:52:21.775Z",
+          "locator": {
+            "sheet": "M2_(FY23 to onwards)",
+            "row": 44,
+            "column": 196,
+            "cell": "GN44"
+          },
+          "rawValue": 11932622.22645136
         },
         "status": "not-stated",
         "sourceStatus": null,
@@ -7436,35 +7519,74 @@
       },
       {
         "date": "2026-11",
-        "observationDate": "2026-11-13",
-        "value": 17.64,
+        "observationDate": "2026-11-27",
+        "value": 16.45,
         "unit": "percent",
         "evidence": {
           "derivation": "52-week growth: (current / prior - 1) * 100",
           "inputs": [
             {
-              "artifactId": "BroadMoney_M2_Arch.xls:0fbe4371781fc4ee6aca96853e632f3471e1c6371c407d924b5943cba003b02b:87ed0c9e3670",
+              "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
               "sourceKey": "BroadMoney_M2_Arch.xls",
-              "retrievedAt": "2026-11-23T20:29:34.092Z",
+              "retrievedAt": "2026-12-18T18:52:21.775Z",
               "locator": {
                 "sheet": "M2_(FY23 to onwards)",
                 "row": 44,
-                "column": 193,
-                "cell": "GK44"
+                "column": 195,
+                "cell": "GM44"
               },
-              "rawValue": 11638259.974752039
+              "rawValue": 11804345.52439204
             },
             {
-              "artifactId": "BroadMoney_M2_Arch.xls:0fbe4371781fc4ee6aca96853e632f3471e1c6371c407d924b5943cba003b02b:87ed0c9e3670",
+              "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
               "sourceKey": "BroadMoney_M2_Arch.xls",
-              "retrievedAt": "2026-11-23T20:29:34.092Z",
+              "retrievedAt": "2026-12-18T18:52:21.775Z",
               "locator": {
                 "sheet": "M2_(FY23 to onwards)",
                 "row": 44,
-                "column": 137,
-                "cell": "EG44"
+                "column": 139,
+                "cell": "EI44"
               },
-              "rawValue": 9892694.325892001
+              "rawValue": 10136507.149703996
+            }
+          ]
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
+      },
+      {
+        "date": "2026-12",
+        "observationDate": "2026-12-04",
+        "value": 18.59,
+        "unit": "percent",
+        "evidence": {
+          "derivation": "52-week growth: (current / prior - 1) * 100",
+          "inputs": [
+            {
+              "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
+              "sourceKey": "BroadMoney_M2_Arch.xls",
+              "retrievedAt": "2026-12-18T18:52:21.775Z",
+              "locator": {
+                "sheet": "M2_(FY23 to onwards)",
+                "row": 44,
+                "column": 196,
+                "cell": "GN44"
+              },
+              "rawValue": 11932622.22645136
+            },
+            {
+              "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
+              "sourceKey": "BroadMoney_M2_Arch.xls",
+              "retrievedAt": "2026-12-18T18:52:21.775Z",
+              "locator": {
+                "sheet": "M2_(FY23 to onwards)",
+                "row": 44,
+                "column": 140,
+                "cell": "EJ44"
+              },
+              "rawValue": 10062188.843437001
             }
           ]
         },
@@ -9304,20 +9426,42 @@
       },
       {
         "date": "2026-11",
-        "observationDate": "2026-11-13",
-        "value": 32876433.31,
+        "observationDate": "2026-11-27",
+        "value": 33346709.54,
         "unit": "PKR million",
         "evidence": {
-          "artifactId": "BroadMoney_M2_Arch.xls:0fbe4371781fc4ee6aca96853e632f3471e1c6371c407d924b5943cba003b02b:87ed0c9e3670",
+          "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
           "sourceKey": "BroadMoney_M2_Arch.xls",
-          "retrievedAt": "2026-11-23T20:29:34.092Z",
+          "retrievedAt": "2026-12-18T18:52:21.775Z",
           "locator": {
             "sheet": "M2_(FY23 to onwards)",
             "row": 9,
-            "column": 193,
-            "cell": "GK9"
+            "column": 195,
+            "cell": "GM9"
           },
-          "rawValue": 32876433.31217313
+          "rawValue": 33346709.538673136
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
+      },
+      {
+        "date": "2026-12",
+        "observationDate": "2026-12-04",
+        "value": 32990486.78,
+        "unit": "PKR million",
+        "evidence": {
+          "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
+          "sourceKey": "BroadMoney_M2_Arch.xls",
+          "retrievedAt": "2026-12-18T18:52:21.775Z",
+          "locator": {
+            "sheet": "M2_(FY23 to onwards)",
+            "row": 9,
+            "column": 196,
+            "cell": "GN9"
+          },
+          "rawValue": 32990486.783454694
         },
         "status": "not-stated",
         "sourceStatus": null,
@@ -11173,35 +11317,74 @@
       },
       {
         "date": "2026-11",
-        "observationDate": "2026-11-13",
-        "value": 14.76,
+        "observationDate": "2026-11-27",
+        "value": 12.16,
         "unit": "percent",
         "evidence": {
           "derivation": "52-week growth: (current / prior - 1) * 100",
           "inputs": [
             {
-              "artifactId": "BroadMoney_M2_Arch.xls:0fbe4371781fc4ee6aca96853e632f3471e1c6371c407d924b5943cba003b02b:87ed0c9e3670",
+              "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
               "sourceKey": "BroadMoney_M2_Arch.xls",
-              "retrievedAt": "2026-11-23T20:29:34.092Z",
+              "retrievedAt": "2026-12-18T18:52:21.775Z",
               "locator": {
                 "sheet": "M2_(FY23 to onwards)",
                 "row": 9,
-                "column": 193,
-                "cell": "GK9"
+                "column": 195,
+                "cell": "GM9"
               },
-              "rawValue": 32876433.31217313
+              "rawValue": 33346709.538673136
             },
             {
-              "artifactId": "BroadMoney_M2_Arch.xls:0fbe4371781fc4ee6aca96853e632f3471e1c6371c407d924b5943cba003b02b:87ed0c9e3670",
+              "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
               "sourceKey": "BroadMoney_M2_Arch.xls",
-              "retrievedAt": "2026-11-23T20:29:34.092Z",
+              "retrievedAt": "2026-12-18T18:52:21.775Z",
               "locator": {
                 "sheet": "M2_(FY23 to onwards)",
                 "row": 9,
-                "column": 137,
-                "cell": "EG9"
+                "column": 139,
+                "cell": "EI9"
               },
-              "rawValue": 28648572.348
+              "rawValue": 29731634.222999997
+            }
+          ]
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
+      },
+      {
+        "date": "2026-12",
+        "observationDate": "2026-12-04",
+        "value": 13.22,
+        "unit": "percent",
+        "evidence": {
+          "derivation": "52-week growth: (current / prior - 1) * 100",
+          "inputs": [
+            {
+              "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
+              "sourceKey": "BroadMoney_M2_Arch.xls",
+              "retrievedAt": "2026-12-18T18:52:21.775Z",
+              "locator": {
+                "sheet": "M2_(FY23 to onwards)",
+                "row": 9,
+                "column": 196,
+                "cell": "GN9"
+              },
+              "rawValue": 32990486.783454694
+            },
+            {
+              "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
+              "sourceKey": "BroadMoney_M2_Arch.xls",
+              "retrievedAt": "2026-12-18T18:52:21.775Z",
+              "locator": {
+                "sheet": "M2_(FY23 to onwards)",
+                "row": 9,
+                "column": 140,
+                "cell": "EJ9"
+              },
+              "rawValue": 29138289.304999996
             }
           ]
         },
@@ -13041,20 +13224,42 @@
       },
       {
         "date": "2026-11",
-        "observationDate": "2026-11-13",
-        "value": 2441198.1,
+        "observationDate": "2026-11-27",
+        "value": 2314226.58,
         "unit": "PKR million",
         "evidence": {
-          "artifactId": "BroadMoney_M2_Arch.xls:0fbe4371781fc4ee6aca96853e632f3471e1c6371c407d924b5943cba003b02b:87ed0c9e3670",
+          "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
           "sourceKey": "BroadMoney_M2_Arch.xls",
-          "retrievedAt": "2026-11-23T20:29:34.092Z",
+          "retrievedAt": "2026-12-18T18:52:21.775Z",
           "locator": {
             "sheet": "M2_(FY23 to onwards)",
             "row": 17,
-            "column": 193,
-            "cell": "GK17"
+            "column": 195,
+            "cell": "GM17"
           },
-          "rawValue": 2441198.102018709
+          "rawValue": 2314226.57690092
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
+      },
+      {
+        "date": "2026-12",
+        "observationDate": "2026-12-04",
+        "value": 2151024.41,
+        "unit": "PKR million",
+        "evidence": {
+          "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
+          "sourceKey": "BroadMoney_M2_Arch.xls",
+          "retrievedAt": "2026-12-18T18:52:21.775Z",
+          "locator": {
+            "sheet": "M2_(FY23 to onwards)",
+            "row": 17,
+            "column": 196,
+            "cell": "GN17"
+          },
+          "rawValue": 2151024.408087391
         },
         "status": "not-stated",
         "sourceStatus": null,
@@ -14892,20 +15097,42 @@
       },
       {
         "date": "2026-11",
-        "observationDate": "2026-11-13",
-        "value": 33931249.32,
+        "observationDate": "2026-11-27",
+        "value": 34477969.09,
         "unit": "PKR million",
         "evidence": {
-          "artifactId": "BroadMoney_M2_Arch.xls:0fbe4371781fc4ee6aca96853e632f3471e1c6371c407d924b5943cba003b02b:87ed0c9e3670",
+          "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
           "sourceKey": "BroadMoney_M2_Arch.xls",
-          "retrievedAt": "2026-11-23T20:29:34.092Z",
+          "retrievedAt": "2026-12-18T18:52:21.775Z",
           "locator": {
             "sheet": "M2_(FY23 to onwards)",
             "row": 25,
-            "column": 193,
-            "cell": "GK25"
+            "column": 195,
+            "cell": "GM25"
           },
-          "rawValue": 33931249.320914544
+          "rawValue": 34477969.09095613
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
+      },
+      {
+        "date": "2026-12",
+        "observationDate": "2026-12-04",
+        "value": 34396052.11,
+        "unit": "PKR million",
+        "evidence": {
+          "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
+          "sourceKey": "BroadMoney_M2_Arch.xls",
+          "retrievedAt": "2026-12-18T18:52:21.775Z",
+          "locator": {
+            "sheet": "M2_(FY23 to onwards)",
+            "row": 25,
+            "column": 196,
+            "cell": "GN25"
+          },
+          "rawValue": 34396052.10611817
         },
         "status": "not-stated",
         "sourceStatus": null,
@@ -16743,20 +16970,42 @@
       },
       {
         "date": "2026-11",
-        "observationDate": "2026-11-13",
-        "value": 14595393.91,
+        "observationDate": "2026-11-27",
+        "value": 14300720.68,
         "unit": "PKR million",
         "evidence": {
-          "artifactId": "ReserveMoney_Arch.xls:feb2f1bc350ffcb807a3e47f11a380c8314a1d902d1d48c68f5c4582fea1a123:2faf5d1a6d2f",
+          "artifactId": "ReserveMoney_Arch.xls:0ac9951a3850909ff80dd7e7f79e19f33108e368699471c2508491d856058347:2faf5d1a6d2f",
           "sourceKey": "ReserveMoney_Arch.xls",
-          "retrievedAt": "2026-11-23T20:29:35.428Z",
+          "retrievedAt": "2026-12-18T18:52:24.299Z",
           "locator": {
             "sheet": "RM_FY23 to onwards",
             "row": 11,
-            "column": 193,
-            "cell": "GK11"
+            "column": 195,
+            "cell": "GM11"
           },
-          "rawValue": 14595393.90939231
+          "rawValue": 14300720.683041379
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
+      },
+      {
+        "date": "2026-12",
+        "observationDate": "2026-12-04",
+        "value": 14730663.75,
+        "unit": "PKR million",
+        "evidence": {
+          "artifactId": "ReserveMoney_Arch.xls:0ac9951a3850909ff80dd7e7f79e19f33108e368699471c2508491d856058347:2faf5d1a6d2f",
+          "sourceKey": "ReserveMoney_Arch.xls",
+          "retrievedAt": "2026-12-18T18:52:24.299Z",
+          "locator": {
+            "sheet": "RM_FY23 to onwards",
+            "row": 11,
+            "column": 196,
+            "cell": "GN11"
+          },
+          "rawValue": 14730663.75126227
         },
         "status": "not-stated",
         "sourceStatus": null,
@@ -16765,7 +17014,7 @@
       }
     ]
   },
-  "lastChecked": "2026-11-23",
+  "lastChecked": "2026-12-18",
   "sourceEvidence": {
     "TS_GP_BAM_M2_W.M000070:f236b32a243961df1dc34af91219bf22e5eb1f4e1386bea61237b35e9eae6f8b:30ef6dc36aee": {
       "artifactId": "TS_GP_BAM_M2_W.M000070:f236b32a243961df1dc34af91219bf22e5eb1f4e1386bea61237b35e9eae6f8b:30ef6dc36aee",
@@ -16887,6 +17136,86 @@
       "bytes": 1069568,
       "contentType": "application/vnd.ms-excel",
       "retrievedAt": "2026-11-23T20:29:34.092Z",
+      "parserVersion": "update-official-files.mjs:sha256:ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5:environment:626384052f59b85c7f80fa574f5ba71c366ce60c9d64f023a67335f42e53c4cc",
+      "parserPath": "/source-evidence/parser-ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/data-catalog.mjs",
+          "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+          "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+        },
+        {
+          "file": "scripts/enforce-publication-policy.mjs",
+          "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+          "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-validation.mjs",
+          "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+          "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+        },
+        {
+          "file": "scripts/lib/ingestion-validation.mjs",
+          "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+          "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+        },
+        {
+          "file": "scripts/lib/publication-policy.mjs",
+          "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+          "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+        },
+        {
+          "file": "scripts/lib/release-calendar.mjs",
+          "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+          "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+        },
+        {
+          "file": "scripts/lib/sheet-utils.mjs",
+          "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+          "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        },
+        {
+          "file": "scripts/pdf-text.mjs",
+          "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+          "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+        },
+        {
+          "file": "scripts/update-fbr.mjs",
+          "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+          "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+        }
+      ]
+    },
+    "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670": {
+      "artifactId": "BroadMoney_M2_Arch.xls:d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e:87ed0c9e3670",
+      "sha256": "d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e",
+      "sourceKey": "BroadMoney_M2_Arch.xls",
+      "sourceUrl": "https://www.sbp.org.pk/assets/document/BroadMoney_M2_Arch.xls",
+      "responseUrl": "https://www.sbp.org.pk/assets/document/BroadMoney_M2_Arch.xls",
+      "path": "/source-evidence/d5fb6c1fb7e7f60641eca37845fc210db295cdb3cbe64412ac56e3b9064ae18e.xls",
+      "bytes": 1072128,
+      "contentType": "application/vnd.ms-excel",
+      "retrievedAt": "2026-12-18T18:52:21.775Z",
       "parserVersion": "update-official-files.mjs:sha256:ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5:environment:626384052f59b85c7f80fa574f5ba71c366ce60c9d64f023a67335f42e53c4cc",
       "parserPath": "/source-evidence/parser-ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5.txt",
       "parserDependencies": [
@@ -17847,6 +18176,86 @@
       "bytes": 616448,
       "contentType": "application/vnd.ms-excel",
       "retrievedAt": "2026-11-23T20:29:35.428Z",
+      "parserVersion": "update-official-files.mjs:sha256:ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5:environment:626384052f59b85c7f80fa574f5ba71c366ce60c9d64f023a67335f42e53c4cc",
+      "parserPath": "/source-evidence/parser-ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/data-catalog.mjs",
+          "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+          "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+        },
+        {
+          "file": "scripts/enforce-publication-policy.mjs",
+          "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+          "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-validation.mjs",
+          "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+          "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+        },
+        {
+          "file": "scripts/lib/ingestion-validation.mjs",
+          "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+          "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+        },
+        {
+          "file": "scripts/lib/publication-policy.mjs",
+          "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+          "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+        },
+        {
+          "file": "scripts/lib/release-calendar.mjs",
+          "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+          "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+        },
+        {
+          "file": "scripts/lib/sheet-utils.mjs",
+          "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+          "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        },
+        {
+          "file": "scripts/pdf-text.mjs",
+          "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+          "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+        },
+        {
+          "file": "scripts/update-fbr.mjs",
+          "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+          "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+        }
+      ]
+    },
+    "ReserveMoney_Arch.xls:0ac9951a3850909ff80dd7e7f79e19f33108e368699471c2508491d856058347:2faf5d1a6d2f": {
+      "artifactId": "ReserveMoney_Arch.xls:0ac9951a3850909ff80dd7e7f79e19f33108e368699471c2508491d856058347:2faf5d1a6d2f",
+      "sha256": "0ac9951a3850909ff80dd7e7f79e19f33108e368699471c2508491d856058347",
+      "sourceKey": "ReserveMoney_Arch.xls",
+      "sourceUrl": "https://www.sbp.org.pk/assets/document/ReserveMoney_Arch.xls",
+      "responseUrl": "https://www.sbp.org.pk/assets/document/ReserveMoney_Arch.xls",
+      "path": "/source-evidence/0ac9951a3850909ff80dd7e7f79e19f33108e368699471c2508491d856058347.xls",
+      "bytes": 617472,
+      "contentType": "application/vnd.ms-excel",
+      "retrievedAt": "2026-12-18T18:52:24.299Z",
       "parserVersion": "update-official-files.mjs:sha256:ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5:environment:626384052f59b85c7f80fa574f5ba71c366ce60c9d64f023a67335f42e53c4cc",
       "parserPath": "/source-evidence/parser-ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5.txt",
       "parserDependencies": [

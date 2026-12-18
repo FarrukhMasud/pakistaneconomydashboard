@@ -1,6 +1,6 @@
 {
   "dataSource": "SBP official downloadable Excel/PDF tables",
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-12-18",
   "national_cpi": {
     "name": "National CPI YoY",
     "seriesKey": "TS_GP_PT_CPI_M.P00011516",
@@ -1850,6 +1850,27 @@
             "y": 17.816
           },
           "rawValue": "9.6"
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
+      },
+      {
+        "date": "2026-11",
+        "observationDate": "2026-11-30",
+        "value": 9.7,
+        "unit": "percent",
+        "evidence": {
+          "artifactId": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787",
+          "sourceKey": "Inflation_Monitor.pdf",
+          "retrievedAt": "2026-12-18T18:52:14.222Z",
+          "locator": {
+            "page": 32,
+            "x": 7.079,
+            "y": 17.756
+          },
+          "rawValue": "9.7"
         },
         "status": "not-stated",
         "sourceStatus": null,
@@ -3712,6 +3733,27 @@
         "sourceStatus": null,
         "comments": null,
         "missingReason": null
+      },
+      {
+        "date": "2026-11",
+        "observationDate": "2026-11-30",
+        "value": 9.3,
+        "unit": "percent",
+        "evidence": {
+          "artifactId": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787",
+          "sourceKey": "Inflation_Monitor.pdf",
+          "retrievedAt": "2026-12-18T18:52:14.222Z",
+          "locator": {
+            "page": 32,
+            "x": 8.999,
+            "y": 17.756
+          },
+          "rawValue": "9.3"
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
       }
     ]
   },
@@ -5564,6 +5606,27 @@
             "y": 17.816
           },
           "rawValue": "9.8"
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
+      },
+      {
+        "date": "2026-11",
+        "observationDate": "2026-11-30",
+        "value": 10.4,
+        "unit": "percent",
+        "evidence": {
+          "artifactId": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787",
+          "sourceKey": "Inflation_Monitor.pdf",
+          "retrievedAt": "2026-12-18T18:52:14.222Z",
+          "locator": {
+            "page": 32,
+            "x": 10.476,
+            "y": 17.756
+          },
+          "rawValue": "10.4"
         },
         "status": "not-stated",
         "sourceStatus": null,
@@ -7426,6 +7489,27 @@
         "sourceStatus": null,
         "comments": null,
         "missingReason": null
+      },
+      {
+        "date": "2026-11",
+        "observationDate": "2026-11-30",
+        "value": 10.8,
+        "unit": "percent",
+        "evidence": {
+          "artifactId": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787",
+          "sourceKey": "Inflation_Monitor.pdf",
+          "retrievedAt": "2026-12-18T18:52:14.222Z",
+          "locator": {
+            "page": 32,
+            "x": 24.347,
+            "y": 17.756
+          },
+          "rawValue": "10.8"
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
       }
     ]
   },
@@ -9278,6 +9362,27 @@
             "y": 17.816
           },
           "rawValue": "7.8"
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
+      },
+      {
+        "date": "2026-11",
+        "observationDate": "2026-11-30",
+        "value": 8.7,
+        "unit": "percent",
+        "evidence": {
+          "artifactId": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787",
+          "sourceKey": "Inflation_Monitor.pdf",
+          "retrievedAt": "2026-12-18T18:52:14.222Z",
+          "locator": {
+            "page": 32,
+            "x": 12.211,
+            "y": 17.756
+          },
+          "rawValue": "8.7"
         },
         "status": "not-stated",
         "sourceStatus": null,
@@ -11140,6 +11245,27 @@
         "sourceStatus": null,
         "comments": null,
         "missingReason": null
+      },
+      {
+        "date": "2026-11",
+        "observationDate": "2026-11-30",
+        "value": 9.4,
+        "unit": "percent",
+        "evidence": {
+          "artifactId": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787",
+          "sourceKey": "Inflation_Monitor.pdf",
+          "retrievedAt": "2026-12-18T18:52:14.222Z",
+          "locator": {
+            "page": 32,
+            "x": 13.808,
+            "y": 17.756
+          },
+          "rawValue": "9.4"
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
       }
     ]
   },
@@ -12992,6 +13118,27 @@
             "y": 17.816
           },
           "rawValue": "10.6"
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
+      },
+      {
+        "date": "2026-11",
+        "observationDate": "2026-11-30",
+        "value": 9.6,
+        "unit": "percent",
+        "evidence": {
+          "artifactId": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787",
+          "sourceKey": "Inflation_Monitor.pdf",
+          "retrievedAt": "2026-12-18T18:52:14.222Z",
+          "locator": {
+            "page": 32,
+            "x": 15.421,
+            "y": 17.756
+          },
+          "rawValue": "9.6"
         },
         "status": "not-stated",
         "sourceStatus": null,
@@ -14854,6 +15001,27 @@
         "sourceStatus": null,
         "comments": null,
         "missingReason": null
+      },
+      {
+        "date": "2026-11",
+        "observationDate": "2026-11-30",
+        "value": 11.4,
+        "unit": "percent",
+        "evidence": {
+          "artifactId": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787",
+          "sourceKey": "Inflation_Monitor.pdf",
+          "retrievedAt": "2026-12-18T18:52:14.222Z",
+          "locator": {
+            "page": 32,
+            "x": 16.883,
+            "y": 17.756
+          },
+          "rawValue": "11.4"
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
       }
     ]
   },
@@ -16711,10 +16879,31 @@
         "sourceStatus": null,
         "comments": null,
         "missingReason": null
+      },
+      {
+        "date": "2026-11",
+        "observationDate": "2026-11-30",
+        "value": 13,
+        "unit": "percent",
+        "evidence": {
+          "artifactId": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787",
+          "sourceKey": "Inflation_Monitor.pdf",
+          "retrievedAt": "2026-12-18T18:52:14.222Z",
+          "locator": {
+            "page": 32,
+            "x": 18.699,
+            "y": 17.756
+          },
+          "rawValue": "13.0"
+        },
+        "status": "not-stated",
+        "sourceStatus": null,
+        "comments": null,
+        "missingReason": null
       }
     ]
   },
-  "lastChecked": "2026-11-23",
+  "lastChecked": "2026-12-18",
   "sourceEvidence": {
     "TS_GP_PT_CPI_M.P00011516:992ea9d6835afb2264ee8f8289a0a8ca857050e6ceb60fcf75307ace6671092a:0d69e7d9200f": {
       "artifactId": "TS_GP_PT_CPI_M.P00011516:992ea9d6835afb2264ee8f8289a0a8ca857050e6ceb60fcf75307ace6671092a:0d69e7d9200f",
@@ -16941,6 +17130,86 @@
       "bytes": 1876582,
       "contentType": "application/pdf",
       "retrievedAt": "2026-11-23T20:29:28.738Z",
+      "parserVersion": "update-official-files.mjs:sha256:ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5:environment:626384052f59b85c7f80fa574f5ba71c366ce60c9d64f023a67335f42e53c4cc",
+      "parserPath": "/source-evidence/parser-ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/data-catalog.mjs",
+          "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+          "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+        },
+        {
+          "file": "scripts/enforce-publication-policy.mjs",
+          "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+          "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-validation.mjs",
+          "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+          "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+        },
+        {
+          "file": "scripts/lib/ingestion-validation.mjs",
+          "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+          "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+        },
+        {
+          "file": "scripts/lib/publication-policy.mjs",
+          "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+          "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+        },
+        {
+          "file": "scripts/lib/release-calendar.mjs",
+          "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+          "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+        },
+        {
+          "file": "scripts/lib/sheet-utils.mjs",
+          "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+          "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        },
+        {
+          "file": "scripts/pdf-text.mjs",
+          "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+          "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+        },
+        {
+          "file": "scripts/update-fbr.mjs",
+          "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+          "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+        }
+      ]
+    },
+    "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787": {
+      "artifactId": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787",
+      "sha256": "3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa",
+      "sourceKey": "Inflation_Monitor.pdf",
+      "sourceUrl": "https://www.sbp.org.pk/assets/document/publications/Inflation_Monitor_-_November_2026.pdf",
+      "responseUrl": "https://www.sbp.org.pk/assets/document/publications/Inflation_Monitor_-_November_2026.pdf",
+      "path": "/source-evidence/3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa.pdf",
+      "bytes": 1956714,
+      "contentType": "application/pdf",
+      "retrievedAt": "2026-12-18T18:52:14.222Z",
       "parserVersion": "update-official-files.mjs:sha256:ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5:environment:626384052f59b85c7f80fa574f5ba71c366ce60c9d64f023a67335f42e53c4cc",
       "parserPath": "/source-evidence/parser-ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5.txt",
       "parserDependencies": [

@@ -3,9 +3,9 @@
   "dataSource": "Derived from official SBP, PBS, FBR and Finance Division data",
   "notes": {
     "inflation.cpiPath": {
-      "text": "Headline CPI inflation peaked at 38.0% year-on-year in May 2023 and stood at 9.6% in October 2026. This is the most widely tracked inflation measure in Pakistan.",
+      "text": "Headline CPI inflation peaked at 38.0% year-on-year in May 2023 and stood at 9.7% in November 2026. This is the most widely tracked inflation measure in Pakistan.",
       "basis": "derived",
-      "derivation": "Maximum and latest observation of the national CPI year-on-year series across 62 months from September 2021.",
+      "derivation": "Maximum and latest observation of the national CPI year-on-year series across 63 months from September 2021.",
       "sources": [
         {
           "id": "pbs-cpi",
@@ -29,7 +29,7 @@
           "sourceType": "official-primary"
         }
       ],
-      "asOf": "2026-10",
+      "asOf": "2026-11",
       "evidence": [
         {
           "artifactId": "TS_GP_PT_CPI_M.P00011516:992ea9d6835afb2264ee8f8289a0a8ca857050e6ceb60fcf75307ace6671092a:0d69e7d9200f",
@@ -81,6 +81,17 @@
             "y": 17.816
           },
           "rawValue": "9.6"
+        },
+        {
+          "artifactId": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787",
+          "sourceKey": "Inflation_Monitor.pdf",
+          "retrievedAt": "2026-12-18T18:52:14.222Z",
+          "locator": {
+            "page": 32,
+            "x": 7.079,
+            "y": 17.756
+          },
+          "rawValue": "9.7"
         }
       ],
       "input": {
@@ -89,7 +100,7 @@
       }
     },
     "exchange-rate.depreciation": {
-      "text": "The rupee's monthly average moved from ₨153.08/USD in April 2021 to its weakest monthly average of ₨297.75 in September 2023 — a 48.6% loss of value against the dollar. It averaged ₨277.24 in October 2026, 6.9% stronger than that low.",
+      "text": "The rupee's monthly average moved from ₨153.08/USD in April 2021 to its weakest monthly average of ₨297.75 in September 2023 — a 48.6% loss of value against the dollar. It averaged ₨276.87 in November 2026, 7.0% stronger than that low.",
       "basis": "derived",
       "derivation": "Strongest and weakest monthly average PKR/USD interbank rates in the published archive from January 2021; depreciation measured as the fall in dollar value of the rupee.",
       "sources": [
@@ -101,18 +112,18 @@
           "sourceType": "official-primary"
         }
       ],
-      "asOf": "2026-10",
+      "asOf": "2026-11",
       "evidence": [
         {
-          "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
-          "sha256": "9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e",
+          "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
+          "sha256": "4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba",
           "sourceKey": "IBF_Arch.xls",
           "sourceUrl": "https://www.sbp.org.pk/assets/document/IBF_Arch.xls",
           "responseUrl": "https://www.sbp.org.pk/assets/document/IBF_Arch.xls",
-          "path": "/source-evidence/9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e.xls",
-          "bytes": 3259904,
+          "path": "/source-evidence/4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba.xls",
+          "bytes": 3266560,
           "contentType": "application/vnd.ms-excel",
-          "retrievedAt": "2026-11-23T20:36:56.718Z",
+          "retrievedAt": "2026-12-18T18:50:22.341Z",
           "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
           "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
           "parserDependencies": [
@@ -230,9 +241,9 @@
       }
     },
     "reserves.recovery": {
-      "text": "Across the published window, total liquid reserves were lowest at $18.90bn at end-September 2025 and stood at $26.77bn at the week ending 2026-11-13, of which $21.59bn is held by the SBP.",
+      "text": "Across the published window, total liquid reserves were lowest at $18.90bn at end-September 2025 and stood at $26.94bn at the week ending 2026-12-11, of which $21.85bn is held by the SBP.",
       "basis": "derived",
-      "derivation": "Minimum and latest total (SBP plus commercial banks) across the 25 published observations from end-June 2025.",
+      "derivation": "Minimum and latest total (SBP plus commercial banks) across the 29 published observations from end-June 2025.",
       "sources": [
         {
           "id": "sbp-forex-reserves",
@@ -242,7 +253,7 @@
           "sourceType": "official-primary"
         }
       ],
-      "asOf": "2026-11-13",
+      "asOf": "2026-12-11",
       "evidence": [
         {
           "artifactId": "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
@@ -468,6 +479,126 @@
               "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
             }
           ]
+        },
+        {
+          "artifactId": "forex.pdf:bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15:6baa92f47343",
+          "sha256": "bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15",
+          "sourceKey": "forex.pdf",
+          "sourceUrl": "https://www.sbp.org.pk/assets/document/forex.pdf",
+          "responseUrl": "https://www.sbp.org.pk/assets/document/forex.pdf",
+          "path": "/source-evidence/bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15.pdf",
+          "bytes": 164766,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-18T18:50:10.273Z",
+          "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
+          "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
+          "parserDependencies": [
+            {
+              "file": "package-lock.json",
+              "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+              "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+            },
+            {
+              "file": "package.json",
+              "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+              "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+            },
+            {
+              "file": "scripts/data-catalog.mjs",
+              "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+              "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+            },
+            {
+              "file": "scripts/enforce-publication-policy.mjs",
+              "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+              "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+            },
+            {
+              "file": "scripts/lib/data-transaction.mjs",
+              "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+              "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+            },
+            {
+              "file": "scripts/lib/data-writer.mjs",
+              "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+              "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+            },
+            {
+              "file": "scripts/lib/dataset-holds.mjs",
+              "sha256": "355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a",
+              "sourcePath": "/source-evidence/parser-355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a.txt"
+            },
+            {
+              "file": "scripts/lib/dataset-validation.mjs",
+              "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+              "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+            },
+            {
+              "file": "scripts/lib/ingestion-validation.mjs",
+              "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+              "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+            },
+            {
+              "file": "scripts/lib/preview-validation.mjs",
+              "sha256": "d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71",
+              "sourcePath": "/source-evidence/parser-d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71.txt"
+            },
+            {
+              "file": "scripts/lib/provenance-store.mjs",
+              "sha256": "2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6",
+              "sourcePath": "/source-evidence/parser-2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6.txt"
+            },
+            {
+              "file": "scripts/lib/publication-policy.mjs",
+              "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+              "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+            },
+            {
+              "file": "scripts/lib/release-calendar.mjs",
+              "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+              "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+            },
+            {
+              "file": "scripts/lib/reserves-parser.mjs",
+              "sha256": "7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489",
+              "sourcePath": "/source-evidence/parser-7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489.txt"
+            },
+            {
+              "file": "scripts/lib/sbp-resolvers.mjs",
+              "sha256": "cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59",
+              "sourcePath": "/source-evidence/parser-cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59.txt"
+            },
+            {
+              "file": "scripts/lib/services-headline.mjs",
+              "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+              "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
+            },
+            {
+              "file": "scripts/lib/sheet-utils.mjs",
+              "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+              "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+            },
+            {
+              "file": "scripts/lib/source-docs.mjs",
+              "sha256": "8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00",
+              "sourcePath": "/source-evidence/parser-8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00.txt"
+            },
+            {
+              "file": "scripts/lib/source-evidence.mjs",
+              "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+              "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+            },
+            {
+              "file": "scripts/pdf-text.mjs",
+              "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+              "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+            },
+            {
+              "file": "scripts/update-fbr.mjs",
+              "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+              "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+            }
+          ]
         }
       ],
       "input": {
@@ -476,9 +607,9 @@
       }
     },
     "trade.deficit": {
-      "text": "The monthly goods trade deficit was widest at $4.07bn in June 2022. In October 2026 exports of $2.90bn against imports of $5.87bn left a deficit of $2.97bn.",
+      "text": "The monthly goods trade deficit was widest at $4.07bn in June 2022. In November 2026 exports of $2.82bn against imports of $6.05bn left a deficit of $3.23bn.",
       "basis": "derived",
-      "derivation": "Largest and latest monthly balance in the SBP balance-of-payments goods series covering 70 months.",
+      "derivation": "Largest and latest monthly balance in the SBP balance-of-payments goods series covering 71 months.",
       "sources": [
         {
           "id": "sbp-exp-import-bop",
@@ -488,12 +619,12 @@
           "sourceType": "official-primary"
         }
       ],
-      "asOf": "2026-10",
+      "asOf": "2026-11",
       "evidence": [
         {
-          "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
+          "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
           "sourceKey": "exp_import_BOP.xls",
-          "retrievedAt": "2026-11-23T20:36:43.182Z",
+          "retrievedAt": "2026-12-18T18:50:01.483Z",
           "locator": {
             "sheet": "Exp.Imp.(BOP)Arch",
             "row": 780,
@@ -503,15 +634,15 @@
           "rawValue": 5501.040270493438
         },
         {
-          "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
-          "sha256": "2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546",
+          "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
+          "sha256": "1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0",
           "sourceKey": "Balancepayment_BPM6.xls",
           "sourceUrl": "https://www.sbp.org.pk/assets/document/Balancepayment_BPM6.xls",
           "responseUrl": "https://www.sbp.org.pk/assets/document/Balancepayment_BPM6.xls",
-          "path": "/source-evidence/2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546.xls",
-          "bytes": 62464,
+          "path": "/source-evidence/1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0.xls",
+          "bytes": 60416,
           "contentType": "application/vnd.ms-excel",
-          "retrievedAt": "2026-11-23T20:36:50.428Z",
+          "retrievedAt": "2026-12-18T18:50:08.788Z",
           "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
           "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
           "parserDependencies": [
@@ -1015,15 +1146,135 @@
           ]
         },
         {
-          "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
-          "sha256": "2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546",
+          "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
+          "sha256": "39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e",
+          "sourceKey": "ExportsImports-Goods.pdf",
+          "sourceUrl": "https://www.sbp.org.pk/assets/document/ExportsImports-Goods.pdf",
+          "responseUrl": "https://www.sbp.org.pk/assets/document/ExportsImports-Goods.pdf",
+          "path": "/source-evidence/39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e.pdf",
+          "bytes": 290906,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-18T18:50:35.997Z",
+          "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
+          "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
+          "parserDependencies": [
+            {
+              "file": "package-lock.json",
+              "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+              "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+            },
+            {
+              "file": "package.json",
+              "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+              "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+            },
+            {
+              "file": "scripts/data-catalog.mjs",
+              "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+              "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+            },
+            {
+              "file": "scripts/enforce-publication-policy.mjs",
+              "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+              "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+            },
+            {
+              "file": "scripts/lib/data-transaction.mjs",
+              "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+              "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+            },
+            {
+              "file": "scripts/lib/data-writer.mjs",
+              "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+              "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+            },
+            {
+              "file": "scripts/lib/dataset-holds.mjs",
+              "sha256": "355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a",
+              "sourcePath": "/source-evidence/parser-355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a.txt"
+            },
+            {
+              "file": "scripts/lib/dataset-validation.mjs",
+              "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+              "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+            },
+            {
+              "file": "scripts/lib/ingestion-validation.mjs",
+              "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+              "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+            },
+            {
+              "file": "scripts/lib/preview-validation.mjs",
+              "sha256": "d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71",
+              "sourcePath": "/source-evidence/parser-d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71.txt"
+            },
+            {
+              "file": "scripts/lib/provenance-store.mjs",
+              "sha256": "2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6",
+              "sourcePath": "/source-evidence/parser-2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6.txt"
+            },
+            {
+              "file": "scripts/lib/publication-policy.mjs",
+              "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+              "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+            },
+            {
+              "file": "scripts/lib/release-calendar.mjs",
+              "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+              "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+            },
+            {
+              "file": "scripts/lib/reserves-parser.mjs",
+              "sha256": "7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489",
+              "sourcePath": "/source-evidence/parser-7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489.txt"
+            },
+            {
+              "file": "scripts/lib/sbp-resolvers.mjs",
+              "sha256": "cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59",
+              "sourcePath": "/source-evidence/parser-cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59.txt"
+            },
+            {
+              "file": "scripts/lib/services-headline.mjs",
+              "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+              "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
+            },
+            {
+              "file": "scripts/lib/sheet-utils.mjs",
+              "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+              "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+            },
+            {
+              "file": "scripts/lib/source-docs.mjs",
+              "sha256": "8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00",
+              "sourcePath": "/source-evidence/parser-8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00.txt"
+            },
+            {
+              "file": "scripts/lib/source-evidence.mjs",
+              "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+              "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+            },
+            {
+              "file": "scripts/pdf-text.mjs",
+              "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+              "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+            },
+            {
+              "file": "scripts/update-fbr.mjs",
+              "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+              "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+            }
+          ]
+        },
+        {
+          "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
+          "sha256": "1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0",
           "sourceKey": "Balancepayment_BPM6.xls",
           "sourceUrl": "https://www.sbp.org.pk/assets/document/Balancepayment_BPM6.xls",
           "responseUrl": "https://www.sbp.org.pk/assets/document/Balancepayment_BPM6.xls",
-          "path": "/source-evidence/2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546.xls",
-          "bytes": 62464,
+          "path": "/source-evidence/1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0.xls",
+          "bytes": 60416,
           "contentType": "application/vnd.ms-excel",
-          "retrievedAt": "2026-11-23T20:36:50.428Z",
+          "retrievedAt": "2026-12-18T18:50:08.788Z",
           "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
           "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
           "parserDependencies": [
@@ -1141,6 +1392,6 @@
       }
     }
   },
-  "lastUpdated": "2026-11-23",
-  "lastChecked": "2026-11-23"
+  "lastUpdated": "2026-12-18",
+  "lastChecked": "2026-12-18"
 }

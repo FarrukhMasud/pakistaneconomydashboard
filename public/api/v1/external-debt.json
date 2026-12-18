@@ -20,7 +20,7 @@
   "freshnessStatus": "needs-review",
   "validation": {
     "status": "passed",
-    "checkedAt": "2026-11-23T20:38:07.583Z",
+    "checkedAt": "2026-12-18T19:13:57.242Z",
     "contentHash": "b42b43fe2e3b896196a38362292aac224270b3878257c4bd677fb91295fdaed7",
     "checks": [
       {
@@ -42,7 +42,7 @@
   "dates": {
     "observation": "2026-09-30",
     "publication": null,
-    "verification": "2026-11-23T20:37:57.183Z",
+    "verification": "2026-12-18T19:02:29.741Z",
     "dashboardUpdated": "2026-11-23"
   },
   "lastUpdated": "2026-11-23",

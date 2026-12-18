@@ -16,8 +16,8 @@
   "freshnessStatus": "latest-available",
   "validation": {
     "status": "passed",
-    "checkedAt": "2026-11-23T20:38:07.583Z",
-    "contentHash": "6c5e8b51666ef6d927c42eae9a32dca5b90362084a04388e62b364c4c11a9aab",
+    "checkedAt": "2026-12-18T19:13:57.242Z",
+    "contentHash": "f55f12b61dc75e9561304090b43031558f89584bbd5fa8a361213541ee05f995",
     "checks": [
       {
         "id": "audit-sanity.mjs",
@@ -34,15 +34,15 @@
     ]
   },
   "cadence": "Monthly/FYTD",
-  "latestObservation": "2026-10",
+  "latestObservation": "2026-11",
   "dates": {
-    "observation": "2026-10",
+    "observation": "2026-11",
     "publication": null,
-    "verification": "2026-11-23T20:37:08.610Z",
-    "dashboardUpdated": "2026-11-23"
+    "verification": "2026-12-18T18:51:39.382Z",
+    "dashboardUpdated": "2026-12-18"
   },
-  "lastUpdated": "2026-11-23",
-  "lastChecked": "2026-11-23",
+  "lastUpdated": "2026-12-18",
+  "lastChecked": "2026-12-18",
   "licence": "Consult the issuing institution for reuse terms. Source attribution does not establish a redistribution licence.",
   "data": {
     "categories": [
@@ -2313,59 +2313,59 @@
       },
       {
         "month": "2026-10",
-        "totalCredit": 968,
+        "totalCredit": 958,
         "itCredit": 453,
-        "status": "provisional",
+        "status": "revised",
         "statuses": {
-          "totalCredit": "provisional",
-          "itCredit": "provisional",
+          "totalCredit": "revised",
+          "itCredit": "revised",
           "freelanceCredit": "not-stated"
         },
         "evidence": {
           "totalCredit": {
-            "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+            "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
             "sourceKey": "ExportsImports-Goods.pdf",
-            "retrievedAt": "2026-11-23T20:37:08.610Z",
+            "retrievedAt": "2026-12-18T18:50:35.997Z",
             "locator": {
               "page": 1,
               "rowLabel": "2. Exports of Services",
-              "x": 28.189,
-              "y": 9.316,
-              "rawValue": "968",
+              "x": 26.649,
+              "y": 9.556,
+              "rawValue": "958",
               "periodHeader": {
-                "x": 27.489,
-                "y": 5.416,
+                "x": 25.929,
+                "y": 5.499,
                 "text": "Oct"
               },
               "fiscalYearHeader": {
-                "x": 27.294,
-                "y": 6.054,
+                "x": 25.734,
+                "y": 6.159,
                 "text": "FY27"
               }
             },
-            "rawValue": "968",
+            "rawValue": "958",
             "sourceUnit": "US$ million",
             "unit": "US$ million",
             "scale": 1
           },
           "itCredit": {
-            "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+            "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
             "sourceKey": "ExportsImports-Goods.pdf",
-            "retrievedAt": "2026-11-23T20:37:08.610Z",
+            "retrievedAt": "2026-12-18T18:50:35.997Z",
             "locator": {
               "page": 1,
               "rowLabel": "9. Telecommunications, Computer, and Information Services",
-              "x": 28.189,
-              "y": 15.390999999999998,
+              "x": 26.649,
+              "y": 15.902999999999999,
               "rawValue": "453",
               "periodHeader": {
-                "x": 27.489,
-                "y": 5.416,
+                "x": 25.929,
+                "y": 5.499,
                 "text": "Oct"
               },
               "fiscalYearHeader": {
-                "x": 27.294,
-                "y": 6.054,
+                "x": 25.734,
+                "y": 6.159,
                 "text": "FY27"
               }
             },
@@ -2376,12 +2376,78 @@
           }
         },
         "freelanceCredit": null
+      },
+      {
+        "month": "2026-11",
+        "totalCredit": 956,
+        "itCredit": 428,
+        "status": "provisional",
+        "statuses": {
+          "totalCredit": "provisional",
+          "itCredit": "provisional",
+          "freelanceCredit": "not-stated"
+        },
+        "evidence": {
+          "totalCredit": {
+            "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
+            "sourceKey": "ExportsImports-Goods.pdf",
+            "retrievedAt": "2026-12-18T18:50:35.997Z",
+            "locator": {
+              "page": 1,
+              "rowLabel": "2. Exports of Services",
+              "x": 29.006,
+              "y": 9.556,
+              "rawValue": "956",
+              "periodHeader": {
+                "x": 28.241,
+                "y": 5.499,
+                "text": "Nov"
+              },
+              "fiscalYearHeader": {
+                "x": 28.099,
+                "y": 6.159,
+                "text": "FY27"
+              }
+            },
+            "rawValue": "956",
+            "sourceUnit": "US$ million",
+            "unit": "US$ million",
+            "scale": 1
+          },
+          "itCredit": {
+            "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
+            "sourceKey": "ExportsImports-Goods.pdf",
+            "retrievedAt": "2026-12-18T18:50:35.997Z",
+            "locator": {
+              "page": 1,
+              "rowLabel": "9. Telecommunications, Computer, and Information Services",
+              "x": 29.006,
+              "y": 15.902999999999999,
+              "rawValue": "428",
+              "periodHeader": {
+                "x": 28.241,
+                "y": 5.499,
+                "text": "Nov"
+              },
+              "fiscalYearHeader": {
+                "x": 28.099,
+                "y": 6.159,
+                "text": "FY27"
+              }
+            },
+            "rawValue": "428",
+            "sourceUnit": "US$ million",
+            "unit": "US$ million",
+            "scale": 1
+          }
+        },
+        "freelanceCredit": null
       }
     ],
     "dataSource": "SBP",
-    "lastUpdated": "2026-11-23",
+    "lastUpdated": "2026-12-18",
     "dataCoverage": "Jul-May, FY26",
-    "lastChecked": "2026-11-23",
+    "lastChecked": "2026-12-18",
     "bopSummary": {
       "source": "SBP Balance of Payments (BPM6) summary",
       "sourceFile": "Balancepayment_BPM6.xls",
@@ -2389,129 +2455,129 @@
       "fiscalYear": "FY2027",
       "unit": "US$ million",
       "cumulative": {
-        "period": "Jul-Oct",
+        "period": "Jul-Nov",
         "fiscalYear": "FY2027",
         "status": "provisional",
-        "credit": 3721,
-        "debit": 4791,
-        "net": -1070,
+        "credit": 4667,
+        "debit": 5816,
+        "net": -1149,
         "coverage": {
           "start": "2026-07",
-          "end": "2026-10",
+          "end": "2026-11",
           "fiscalYear": 2027
         },
         "evidence": {
           "credit": {
-            "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+            "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-11-23T20:36:50.428Z",
+            "retrievedAt": "2026-12-18T18:50:08.788Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
               "column": 10,
               "cell": "J13"
             },
-            "rawValue": 3721
+            "rawValue": 4667
           },
           "debit": {
-            "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+            "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-11-23T20:36:50.428Z",
+            "retrievedAt": "2026-12-18T18:50:08.788Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 14,
               "column": 10,
               "cell": "J14"
             },
-            "rawValue": 4791
+            "rawValue": 5816
           },
           "net": {
-            "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+            "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-11-23T20:36:50.428Z",
+            "retrievedAt": "2026-12-18T18:50:08.788Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 15,
               "column": 10,
               "cell": "J15"
             },
-            "rawValue": -1070
+            "rawValue": -1149
           }
         }
       },
       "latestMonth": {
-        "period": "Oct",
+        "period": "Nov",
         "fiscalYear": "FY2027",
         "status": "provisional",
-        "credit": 968,
-        "debit": 1213,
-        "net": -245,
+        "credit": 956,
+        "debit": 1065,
+        "net": -109,
         "coverage": {
-          "start": "2026-10",
-          "end": "2026-10"
+          "start": "2026-11",
+          "end": "2026-11"
         },
         "evidence": {
           "credit": {
-            "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+            "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-11-23T20:36:50.428Z",
+            "retrievedAt": "2026-12-18T18:50:08.788Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
               "column": 8,
               "cell": "H13"
             },
-            "rawValue": 968
+            "rawValue": 956
           },
           "debit": {
-            "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+            "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-11-23T20:36:50.428Z",
+            "retrievedAt": "2026-12-18T18:50:08.788Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 14,
               "column": 8,
               "cell": "H14"
             },
-            "rawValue": 1213
+            "rawValue": 1065
           },
           "net": {
-            "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+            "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-11-23T20:36:50.428Z",
+            "retrievedAt": "2026-12-18T18:50:08.788Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 15,
               "column": 8,
               "cell": "H15"
             },
-            "rawValue": -245
+            "rawValue": -109
           }
         }
       },
       "note": "SBP publishes this aggregate before the detailed EBOPS table, so it can cover a later month than the category and IT breakdowns in this section."
     },
     "itHeadline": {
-      "latestMonth": "2026-10",
-      "latest": 453,
-      "prevMonth": "2026-09",
-      "prev": 435,
-      "yearAgoMonth": "2025-10",
-      "yearAgo": 386,
-      "fytd": 1699,
-      "fytdPrior": 1445,
-      "fytdLabel": "Jul-Oct FY27",
-      "fytdPriorLabel": "Jul-Oct FY26",
-      "totalServicesLatest": 968,
+      "latestMonth": "2026-11",
+      "latest": 428,
+      "prevMonth": "2026-10",
+      "prev": 453,
+      "yearAgoMonth": "2025-11",
+      "yearAgo": 356,
+      "fytd": 2127,
+      "fytdPrior": 1801,
+      "fytdLabel": "Jul-Nov FY27",
+      "fytdPriorLabel": "Jul-Nov FY26",
+      "totalServicesLatest": 956,
       "fiscalYear": 2027,
       "period": {
         "start": "2026-07",
-        "end": "2026-10",
+        "end": "2026-11",
         "fiscalYear": 2027
       },
       "priorPeriod": {
         "start": "2025-07",
-        "end": "2025-10",
+        "end": "2025-11",
         "fiscalYear": 2026
       },
       "unit": "US$ million",
@@ -2534,23 +2600,49 @@
       },
       "evidence": {
         "latest": {
-          "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+          "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
           "sourceKey": "ExportsImports-Goods.pdf",
-          "retrievedAt": "2026-11-23T20:37:08.610Z",
+          "retrievedAt": "2026-12-18T18:50:35.997Z",
           "locator": {
             "page": 1,
             "rowLabel": "9. Telecommunications, Computer, and Information Services",
-            "x": 28.189,
-            "y": 15.390999999999998,
+            "x": 29.006,
+            "y": 15.902999999999999,
+            "rawValue": "428",
+            "periodHeader": {
+              "x": 28.241,
+              "y": 5.499,
+              "text": "Nov"
+            },
+            "fiscalYearHeader": {
+              "x": 28.099,
+              "y": 6.159,
+              "text": "FY27"
+            }
+          },
+          "rawValue": "428",
+          "sourceUnit": "US$ million",
+          "unit": "US$ million",
+          "scale": 1
+        },
+        "prev": {
+          "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
+          "sourceKey": "ExportsImports-Goods.pdf",
+          "retrievedAt": "2026-12-18T18:50:35.997Z",
+          "locator": {
+            "page": 1,
+            "rowLabel": "9. Telecommunications, Computer, and Information Services",
+            "x": 26.649,
+            "y": 15.902999999999999,
             "rawValue": "453",
             "periodHeader": {
-              "x": 27.489,
-              "y": 5.416,
+              "x": 25.929,
+              "y": 5.499,
               "text": "Oct"
             },
             "fiscalYearHeader": {
-              "x": 27.294,
-              "y": 6.054,
+              "x": 25.734,
+              "y": 6.159,
               "text": "FY27"
             }
           },
@@ -2559,132 +2651,106 @@
           "unit": "US$ million",
           "scale": 1
         },
-        "prev": {
-          "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
-          "sourceKey": "ExportsImports-Goods.pdf",
-          "retrievedAt": "2026-11-23T20:37:08.610Z",
-          "locator": {
-            "page": 1,
-            "rowLabel": "9. Telecommunications, Computer, and Information Services",
-            "x": 23.612,
-            "y": 15.390999999999998,
-            "rawValue": "435",
-            "periodHeader": {
-              "x": 22.892,
-              "y": 5.416,
-              "text": "Sep"
-            },
-            "fiscalYearHeader": {
-              "x": 22.719,
-              "y": 6.054,
-              "text": "FY27"
-            }
-          },
-          "rawValue": "435",
-          "sourceUnit": "US$ million",
-          "unit": "US$ million",
-          "scale": 1
-        },
         "yearAgo": {
-          "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+          "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
           "sourceKey": "ExportsImports-Goods.pdf",
-          "retrievedAt": "2026-11-23T20:37:08.610Z",
+          "retrievedAt": "2026-12-18T18:50:35.997Z",
           "locator": {
             "page": 1,
             "rowLabel": "9. Telecommunications, Computer, and Information Services",
-            "x": 19.036,
-            "y": 15.390999999999998,
-            "rawValue": "386",
+            "x": 19.583,
+            "y": 15.902999999999999,
+            "rawValue": "356",
             "periodHeader": {
-              "x": 18.338,
-              "y": 5.416,
-              "text": "Oct"
+              "x": 18.818,
+              "y": 5.499,
+              "text": "Nov"
             },
             "fiscalYearHeader": {
-              "x": 18.218,
-              "y": 6.009,
+              "x": 18.751,
+              "y": 6.106,
               "text": "FY26"
             }
           },
-          "rawValue": "386",
+          "rawValue": "356",
           "sourceUnit": "US$ million",
           "unit": "US$ million",
           "scale": 1
         },
         "fytd": {
-          "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+          "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
           "sourceKey": "ExportsImports-Goods.pdf",
-          "retrievedAt": "2026-11-23T20:37:08.610Z",
+          "retrievedAt": "2026-12-18T18:50:35.997Z",
           "locator": {
             "page": 1,
             "rowLabel": "9. Telecommunications, Computer, and Information Services",
-            "x": 32.449,
-            "y": 15.390999999999998,
-            "rawValue": "1,699",
+            "x": 33.394,
+            "y": 15.902999999999999,
+            "rawValue": "2,127",
             "periodHeader": {
-              "x": 30.626,
-              "y": 5.416,
-              "text": "Jul-Oct"
+              "x": 31.466,
+              "y": 5.499,
+              "text": "Jul-Nov"
             },
             "fiscalYearHeader": {
-              "x": 31.871000000000002,
-              "y": 6.054,
+              "x": 32.809,
+              "y": 6.159,
               "text": "FY27"
             }
           },
-          "rawValue": "1,699",
+          "rawValue": "2,127",
           "sourceUnit": "US$ million",
           "unit": "US$ million",
           "scale": 1
         },
         "fytdPrior": {
-          "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+          "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
           "sourceKey": "ExportsImports-Goods.pdf",
-          "retrievedAt": "2026-11-23T20:37:08.610Z",
+          "retrievedAt": "2026-12-18T18:50:35.997Z",
           "locator": {
             "page": 1,
             "rowLabel": "9. Telecommunications, Computer, and Information Services",
-            "x": 30.161,
-            "y": 15.390999999999998,
-            "rawValue": "1,445",
+            "x": 31.039,
+            "y": 15.902999999999999,
+            "rawValue": "1,801",
             "periodHeader": {
-              "x": 30.626,
-              "y": 5.416,
-              "text": "Jul-Oct"
+              "x": 31.466,
+              "y": 5.499,
+              "text": "Jul-Nov"
             },
             "fiscalYearHeader": {
-              "x": 29.659,
-              "y": 6.009,
+              "x": 30.529,
+              "y": 6.106,
               "text": "FY26"
             }
           },
-          "rawValue": "1,445",
+          "rawValue": "1,801",
           "sourceUnit": "US$ million",
           "unit": "US$ million",
           "scale": 1
         },
         "totalServicesLatest": {
-          "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+          "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
           "sourceKey": "ExportsImports-Goods.pdf",
-          "retrievedAt": "2026-11-23T20:37:08.610Z",
+          "retrievedAt": "2026-12-18T18:50:35.997Z",
           "locator": {
             "page": 1,
             "rowLabel": "2. Exports of Services",
-            "x": 28.189,
-            "y": 9.316,
-            "rawValue": "968",
+            "x": 29.006,
+            "y": 9.556,
+            "rawValue": "956",
             "periodHeader": {
-              "x": 27.489,
-              "y": 5.416,
-              "text": "Oct"
+              "x": 28.241,
+              "y": 5.499,
+              "text": "Nov"
             },
             "fiscalYearHeader": {
-              "x": 27.294,
-              "y": 6.054,
+              "x": 28.099,
+              "y": 6.159,
               "text": "FY27"
             }
           },
-          "rawValue": "968",
+          "rawValue": "956",
           "sourceUnit": "US$ million",
           "unit": "US$ million",
           "scale": 1
@@ -2700,9 +2766,9 @@
             "2025-06"
           ],
           "rightEvidence": {
-            "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+            "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-11-23T20:36:50.428Z",
+            "retrievedAt": "2026-12-18T18:50:08.788Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
@@ -2717,20 +2783,20 @@
           "result": "not-comparable",
           "reason": "different-coverage",
           "rightPeriod": [
-            "2025-10",
-            "2025-10"
+            "2025-11",
+            "2025-11"
           ],
           "rightEvidence": {
-            "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+            "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-11-23T20:36:50.428Z",
+            "retrievedAt": "2026-12-18T18:50:08.788Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
               "column": 4,
               "cell": "D13"
             },
-            "rawValue": 808
+            "rawValue": 793
           }
         },
         {
@@ -2742,9 +2808,9 @@
             "2026-06"
           ],
           "rightEvidence": {
-            "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+            "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-11-23T20:36:50.428Z",
+            "retrievedAt": "2026-12-18T18:50:08.788Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
@@ -2756,57 +2822,6 @@
         },
         {
           "check": "Independent SBP BOP totalCredit",
-          "total": 965,
-          "components": 965,
-          "difference": 0,
-          "tolerance": 1,
-          "result": "matched",
-          "leftEvidence": {
-            "derivation": "sum over exact printed BOP window",
-            "inputs": [
-              {
-                "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
-                "sourceKey": "ExportsImports-Goods.pdf",
-                "retrievedAt": "2026-11-23T20:37:08.610Z",
-                "locator": {
-                  "page": 1,
-                  "rowLabel": "2. Exports of Services",
-                  "x": 23.612,
-                  "y": 9.316,
-                  "rawValue": "965",
-                  "periodHeader": {
-                    "x": 22.892,
-                    "y": 5.416,
-                    "text": "Sep"
-                  },
-                  "fiscalYearHeader": {
-                    "x": 22.719,
-                    "y": 6.054,
-                    "text": "FY27"
-                  }
-                },
-                "rawValue": "965",
-                "sourceUnit": "US$ million",
-                "unit": "US$ million",
-                "scale": 1
-              }
-            ]
-          },
-          "rightEvidence": {
-            "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
-            "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-11-23T20:36:50.428Z",
-            "locator": {
-              "sheet": "BPM6_Summary",
-              "row": 13,
-              "column": 6,
-              "cell": "F13"
-            },
-            "rawValue": 965
-          }
-        },
-        {
-          "check": "Independent SBP BOP totalCredit",
           "result": "not-comparable",
           "reason": "different-coverage",
           "rightPeriod": [
@@ -2814,22 +2829,22 @@
             "2026-09"
           ],
           "rightEvidence": {
-            "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+            "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-11-23T20:36:50.428Z",
+            "retrievedAt": "2026-12-18T18:50:08.788Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
-              "column": 7,
-              "cell": "G13"
+              "column": 6,
+              "cell": "F13"
             },
             "rawValue": 2753
           }
         },
         {
           "check": "Independent SBP BOP totalCredit",
-          "total": 968,
-          "components": 968,
+          "total": 958,
+          "components": 958,
           "difference": 0,
           "tolerance": 1,
           "result": "matched",
@@ -2837,27 +2852,27 @@
             "derivation": "sum over exact printed BOP window",
             "inputs": [
               {
-                "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+                "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
                 "sourceKey": "ExportsImports-Goods.pdf",
-                "retrievedAt": "2026-11-23T20:37:08.610Z",
+                "retrievedAt": "2026-12-18T18:50:35.997Z",
                 "locator": {
                   "page": 1,
                   "rowLabel": "2. Exports of Services",
-                  "x": 28.189,
-                  "y": 9.316,
-                  "rawValue": "968",
+                  "x": 26.649,
+                  "y": 9.556,
+                  "rawValue": "958",
                   "periodHeader": {
-                    "x": 27.489,
-                    "y": 5.416,
+                    "x": 25.929,
+                    "y": 5.499,
                     "text": "Oct"
                   },
                   "fiscalYearHeader": {
-                    "x": 27.294,
-                    "y": 6.054,
+                    "x": 25.734,
+                    "y": 6.159,
                     "text": "FY27"
                   }
                 },
-                "rawValue": "968",
+                "rawValue": "958",
                 "sourceUnit": "US$ million",
                 "unit": "US$ million",
                 "scale": 1
@@ -2865,16 +2880,67 @@
             ]
           },
           "rightEvidence": {
-            "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+            "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-11-23T20:36:50.428Z",
+            "retrievedAt": "2026-12-18T18:50:08.788Z",
+            "locator": {
+              "sheet": "BPM6_Summary",
+              "row": 13,
+              "column": 7,
+              "cell": "G13"
+            },
+            "rawValue": 958
+          }
+        },
+        {
+          "check": "Independent SBP BOP totalCredit",
+          "total": 956,
+          "components": 956,
+          "difference": 0,
+          "tolerance": 1,
+          "result": "matched",
+          "leftEvidence": {
+            "derivation": "sum over exact printed BOP window",
+            "inputs": [
+              {
+                "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
+                "sourceKey": "ExportsImports-Goods.pdf",
+                "retrievedAt": "2026-12-18T18:50:35.997Z",
+                "locator": {
+                  "page": 1,
+                  "rowLabel": "2. Exports of Services",
+                  "x": 29.006,
+                  "y": 9.556,
+                  "rawValue": "956",
+                  "periodHeader": {
+                    "x": 28.241,
+                    "y": 5.499,
+                    "text": "Nov"
+                  },
+                  "fiscalYearHeader": {
+                    "x": 28.099,
+                    "y": 6.159,
+                    "text": "FY27"
+                  }
+                },
+                "rawValue": "956",
+                "sourceUnit": "US$ million",
+                "unit": "US$ million",
+                "scale": 1
+              }
+            ]
+          },
+          "rightEvidence": {
+            "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
+            "sourceKey": "Balancepayment_BPM6.xls",
+            "retrievedAt": "2026-12-18T18:50:08.788Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
               "column": 8,
               "cell": "H13"
             },
-            "rawValue": 968
+            "rawValue": 956
           }
         },
         {
@@ -2883,19 +2949,19 @@
           "reason": "different-coverage",
           "rightPeriod": [
             "2025-07",
-            "2025-10"
+            "2025-11"
           ],
           "rightEvidence": {
-            "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+            "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-11-23T20:36:50.428Z",
+            "retrievedAt": "2026-12-18T18:50:08.788Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
               "column": 9,
               "cell": "I13"
             },
-            "rawValue": 3022
+            "rawValue": 3815
           }
         },
         {
@@ -2904,19 +2970,19 @@
           "reason": "different-coverage",
           "rightPeriod": [
             "2026-07",
-            "2026-10"
+            "2026-11"
           ],
           "rightEvidence": {
-            "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+            "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
             "sourceKey": "Balancepayment_BPM6.xls",
-            "retrievedAt": "2026-11-23T20:36:50.428Z",
+            "retrievedAt": "2026-12-18T18:50:08.788Z",
             "locator": {
               "sheet": "BPM6_Summary",
               "row": 13,
               "column": 10,
               "cell": "J13"
             },
-            "rawValue": 3721
+            "rawValue": 4667
           }
         },
         {
@@ -2925,7 +2991,7 @@
           "reason": "different-coverage",
           "leftPeriod": [
             "2026-07",
-            "2026-10"
+            "2026-11"
           ],
           "rightPeriod": [
             "2025-07",
@@ -2935,9 +3001,9 @@
       ],
       "monthlySeries": [
         {
-          "month": "2026-09",
-          "totalCredit": 965,
-          "itCredit": 435,
+          "month": "2026-10",
+          "totalCredit": 958,
+          "itCredit": 453,
           "status": "revised",
           "statuses": {
             "totalCredit": "revised",
@@ -2945,53 +3011,53 @@
           },
           "evidence": {
             "totalCredit": {
-              "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+              "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
               "sourceKey": "ExportsImports-Goods.pdf",
-              "retrievedAt": "2026-11-23T20:37:08.610Z",
+              "retrievedAt": "2026-12-18T18:50:35.997Z",
               "locator": {
                 "page": 1,
                 "rowLabel": "2. Exports of Services",
-                "x": 23.612,
-                "y": 9.316,
-                "rawValue": "965",
+                "x": 26.649,
+                "y": 9.556,
+                "rawValue": "958",
                 "periodHeader": {
-                  "x": 22.892,
-                  "y": 5.416,
-                  "text": "Sep"
+                  "x": 25.929,
+                  "y": 5.499,
+                  "text": "Oct"
                 },
                 "fiscalYearHeader": {
-                  "x": 22.719,
-                  "y": 6.054,
+                  "x": 25.734,
+                  "y": 6.159,
                   "text": "FY27"
                 }
               },
-              "rawValue": "965",
+              "rawValue": "958",
               "sourceUnit": "US$ million",
               "unit": "US$ million",
               "scale": 1
             },
             "itCredit": {
-              "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+              "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
               "sourceKey": "ExportsImports-Goods.pdf",
-              "retrievedAt": "2026-11-23T20:37:08.610Z",
+              "retrievedAt": "2026-12-18T18:50:35.997Z",
               "locator": {
                 "page": 1,
                 "rowLabel": "9. Telecommunications, Computer, and Information Services",
-                "x": 23.612,
-                "y": 15.390999999999998,
-                "rawValue": "435",
+                "x": 26.649,
+                "y": 15.902999999999999,
+                "rawValue": "453",
                 "periodHeader": {
-                  "x": 22.892,
-                  "y": 5.416,
-                  "text": "Sep"
+                  "x": 25.929,
+                  "y": 5.499,
+                  "text": "Oct"
                 },
                 "fiscalYearHeader": {
-                  "x": 22.719,
-                  "y": 6.054,
+                  "x": 25.734,
+                  "y": 6.159,
                   "text": "FY27"
                 }
               },
-              "rawValue": "435",
+              "rawValue": "453",
               "sourceUnit": "US$ million",
               "unit": "US$ million",
               "scale": 1
@@ -2999,9 +3065,9 @@
           }
         },
         {
-          "month": "2026-10",
-          "totalCredit": 968,
-          "itCredit": 453,
+          "month": "2026-11",
+          "totalCredit": 956,
+          "itCredit": 428,
           "status": "provisional",
           "statuses": {
             "totalCredit": "provisional",
@@ -3009,53 +3075,53 @@
           },
           "evidence": {
             "totalCredit": {
-              "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+              "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
               "sourceKey": "ExportsImports-Goods.pdf",
-              "retrievedAt": "2026-11-23T20:37:08.610Z",
+              "retrievedAt": "2026-12-18T18:50:35.997Z",
               "locator": {
                 "page": 1,
                 "rowLabel": "2. Exports of Services",
-                "x": 28.189,
-                "y": 9.316,
-                "rawValue": "968",
+                "x": 29.006,
+                "y": 9.556,
+                "rawValue": "956",
                 "periodHeader": {
-                  "x": 27.489,
-                  "y": 5.416,
-                  "text": "Oct"
+                  "x": 28.241,
+                  "y": 5.499,
+                  "text": "Nov"
                 },
                 "fiscalYearHeader": {
-                  "x": 27.294,
-                  "y": 6.054,
+                  "x": 28.099,
+                  "y": 6.159,
                   "text": "FY27"
                 }
               },
-              "rawValue": "968",
+              "rawValue": "956",
               "sourceUnit": "US$ million",
               "unit": "US$ million",
               "scale": 1
             },
             "itCredit": {
-              "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+              "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
               "sourceKey": "ExportsImports-Goods.pdf",
-              "retrievedAt": "2026-11-23T20:37:08.610Z",
+              "retrievedAt": "2026-12-18T18:50:35.997Z",
               "locator": {
                 "page": 1,
                 "rowLabel": "9. Telecommunications, Computer, and Information Services",
-                "x": 28.189,
-                "y": 15.390999999999998,
-                "rawValue": "453",
+                "x": 29.006,
+                "y": 15.902999999999999,
+                "rawValue": "428",
                 "periodHeader": {
-                  "x": 27.489,
-                  "y": 5.416,
-                  "text": "Oct"
+                  "x": 28.241,
+                  "y": 5.499,
+                  "text": "Nov"
                 },
                 "fiscalYearHeader": {
-                  "x": 27.294,
-                  "y": 6.054,
+                  "x": 28.099,
+                  "y": 6.159,
                   "text": "FY27"
                 }
               },
-              "rawValue": "453",
+              "rawValue": "428",
               "sourceUnit": "US$ million",
               "unit": "US$ million",
               "scale": 1
@@ -3067,7 +3133,7 @@
       "sourceFile": "ExportsImports-Goods.pdf",
       "sourceUrl": "https://www.sbp.org.pk/assets/document/ExportsImports-Goods.pdf"
     },
-    "headlineCoverage": "2026-10",
+    "headlineCoverage": "2026-11",
     "reconciliation": [
       {
         "check": "EBOPS services credit less debit = net",
@@ -3174,9 +3240,9 @@
           "2025-06"
         ],
         "rightEvidence": {
-          "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+          "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
           "sourceKey": "Balancepayment_BPM6.xls",
-          "retrievedAt": "2026-11-23T20:36:50.428Z",
+          "retrievedAt": "2026-12-18T18:50:08.788Z",
           "locator": {
             "sheet": "BPM6_Summary",
             "row": 13,
@@ -3191,20 +3257,20 @@
         "result": "not-comparable",
         "reason": "different-coverage",
         "rightPeriod": [
-          "2025-10",
-          "2025-10"
+          "2025-11",
+          "2025-11"
         ],
         "rightEvidence": {
-          "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+          "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
           "sourceKey": "Balancepayment_BPM6.xls",
-          "retrievedAt": "2026-11-23T20:36:50.428Z",
+          "retrievedAt": "2026-12-18T18:50:08.788Z",
           "locator": {
             "sheet": "BPM6_Summary",
             "row": 13,
             "column": 4,
             "cell": "D13"
           },
-          "rawValue": 808
+          "rawValue": 793
         }
       },
       {
@@ -3216,9 +3282,9 @@
           "2026-06"
         ],
         "rightEvidence": {
-          "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+          "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
           "sourceKey": "Balancepayment_BPM6.xls",
-          "retrievedAt": "2026-11-23T20:36:50.428Z",
+          "retrievedAt": "2026-12-18T18:50:08.788Z",
           "locator": {
             "sheet": "BPM6_Summary",
             "row": 13,
@@ -3230,57 +3296,6 @@
       },
       {
         "check": "Independent SBP BOP totalCredit",
-        "total": 965,
-        "components": 965,
-        "difference": 0,
-        "tolerance": 1,
-        "result": "matched",
-        "leftEvidence": {
-          "derivation": "sum over exact printed BOP window",
-          "inputs": [
-            {
-              "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
-              "sourceKey": "ExportsImports-Goods.pdf",
-              "retrievedAt": "2026-11-23T20:37:08.610Z",
-              "locator": {
-                "page": 1,
-                "rowLabel": "2. Exports of Services",
-                "x": 23.612,
-                "y": 9.316,
-                "rawValue": "965",
-                "periodHeader": {
-                  "x": 22.892,
-                  "y": 5.416,
-                  "text": "Sep"
-                },
-                "fiscalYearHeader": {
-                  "x": 22.719,
-                  "y": 6.054,
-                  "text": "FY27"
-                }
-              },
-              "rawValue": "965",
-              "sourceUnit": "US$ million",
-              "unit": "US$ million",
-              "scale": 1
-            }
-          ]
-        },
-        "rightEvidence": {
-          "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
-          "sourceKey": "Balancepayment_BPM6.xls",
-          "retrievedAt": "2026-11-23T20:36:50.428Z",
-          "locator": {
-            "sheet": "BPM6_Summary",
-            "row": 13,
-            "column": 6,
-            "cell": "F13"
-          },
-          "rawValue": 965
-        }
-      },
-      {
-        "check": "Independent SBP BOP totalCredit",
         "result": "not-comparable",
         "reason": "different-coverage",
         "rightPeriod": [
@@ -3288,22 +3303,22 @@
           "2026-09"
         ],
         "rightEvidence": {
-          "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+          "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
           "sourceKey": "Balancepayment_BPM6.xls",
-          "retrievedAt": "2026-11-23T20:36:50.428Z",
+          "retrievedAt": "2026-12-18T18:50:08.788Z",
           "locator": {
             "sheet": "BPM6_Summary",
             "row": 13,
-            "column": 7,
-            "cell": "G13"
+            "column": 6,
+            "cell": "F13"
           },
           "rawValue": 2753
         }
       },
       {
         "check": "Independent SBP BOP totalCredit",
-        "total": 968,
-        "components": 968,
+        "total": 958,
+        "components": 958,
         "difference": 0,
         "tolerance": 1,
         "result": "matched",
@@ -3311,27 +3326,27 @@
           "derivation": "sum over exact printed BOP window",
           "inputs": [
             {
-              "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+              "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
               "sourceKey": "ExportsImports-Goods.pdf",
-              "retrievedAt": "2026-11-23T20:37:08.610Z",
+              "retrievedAt": "2026-12-18T18:50:35.997Z",
               "locator": {
                 "page": 1,
                 "rowLabel": "2. Exports of Services",
-                "x": 28.189,
-                "y": 9.316,
-                "rawValue": "968",
+                "x": 26.649,
+                "y": 9.556,
+                "rawValue": "958",
                 "periodHeader": {
-                  "x": 27.489,
-                  "y": 5.416,
+                  "x": 25.929,
+                  "y": 5.499,
                   "text": "Oct"
                 },
                 "fiscalYearHeader": {
-                  "x": 27.294,
-                  "y": 6.054,
+                  "x": 25.734,
+                  "y": 6.159,
                   "text": "FY27"
                 }
               },
-              "rawValue": "968",
+              "rawValue": "958",
               "sourceUnit": "US$ million",
               "unit": "US$ million",
               "scale": 1
@@ -3339,16 +3354,67 @@
           ]
         },
         "rightEvidence": {
-          "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+          "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
           "sourceKey": "Balancepayment_BPM6.xls",
-          "retrievedAt": "2026-11-23T20:36:50.428Z",
+          "retrievedAt": "2026-12-18T18:50:08.788Z",
+          "locator": {
+            "sheet": "BPM6_Summary",
+            "row": 13,
+            "column": 7,
+            "cell": "G13"
+          },
+          "rawValue": 958
+        }
+      },
+      {
+        "check": "Independent SBP BOP totalCredit",
+        "total": 956,
+        "components": 956,
+        "difference": 0,
+        "tolerance": 1,
+        "result": "matched",
+        "leftEvidence": {
+          "derivation": "sum over exact printed BOP window",
+          "inputs": [
+            {
+              "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
+              "sourceKey": "ExportsImports-Goods.pdf",
+              "retrievedAt": "2026-12-18T18:50:35.997Z",
+              "locator": {
+                "page": 1,
+                "rowLabel": "2. Exports of Services",
+                "x": 29.006,
+                "y": 9.556,
+                "rawValue": "956",
+                "periodHeader": {
+                  "x": 28.241,
+                  "y": 5.499,
+                  "text": "Nov"
+                },
+                "fiscalYearHeader": {
+                  "x": 28.099,
+                  "y": 6.159,
+                  "text": "FY27"
+                }
+              },
+              "rawValue": "956",
+              "sourceUnit": "US$ million",
+              "unit": "US$ million",
+              "scale": 1
+            }
+          ]
+        },
+        "rightEvidence": {
+          "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
+          "sourceKey": "Balancepayment_BPM6.xls",
+          "retrievedAt": "2026-12-18T18:50:08.788Z",
           "locator": {
             "sheet": "BPM6_Summary",
             "row": 13,
             "column": 8,
             "cell": "H13"
           },
-          "rawValue": 968
+          "rawValue": 956
         }
       },
       {
@@ -3357,19 +3423,19 @@
         "reason": "different-coverage",
         "rightPeriod": [
           "2025-07",
-          "2025-10"
+          "2025-11"
         ],
         "rightEvidence": {
-          "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+          "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
           "sourceKey": "Balancepayment_BPM6.xls",
-          "retrievedAt": "2026-11-23T20:36:50.428Z",
+          "retrievedAt": "2026-12-18T18:50:08.788Z",
           "locator": {
             "sheet": "BPM6_Summary",
             "row": 13,
             "column": 9,
             "cell": "I13"
           },
-          "rawValue": 3022
+          "rawValue": 3815
         }
       },
       {
@@ -3378,19 +3444,19 @@
         "reason": "different-coverage",
         "rightPeriod": [
           "2026-07",
-          "2026-10"
+          "2026-11"
         ],
         "rightEvidence": {
-          "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+          "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
           "sourceKey": "Balancepayment_BPM6.xls",
-          "retrievedAt": "2026-11-23T20:36:50.428Z",
+          "retrievedAt": "2026-12-18T18:50:08.788Z",
           "locator": {
             "sheet": "BPM6_Summary",
             "row": 13,
             "column": 10,
             "cell": "J13"
           },
-          "rawValue": 3721
+          "rawValue": 4667
         }
       },
       {
@@ -3415,8 +3481,8 @@
           "2026-05"
         ],
         "rightPeriod": [
-          "2025-10",
-          "2025-10"
+          "2025-11",
+          "2025-11"
         ]
       },
       {
@@ -3430,19 +3496,6 @@
         "rightPeriod": [
           "2025-07",
           "2026-06"
-        ]
-      },
-      {
-        "check": "EBOPS cumulative services vs independent BOP total",
-        "result": "not-comparable",
-        "reason": "different-coverage",
-        "leftPeriod": [
-          "2025-07",
-          "2026-05"
-        ],
-        "rightPeriod": [
-          "2026-09",
-          "2026-09"
         ]
       },
       {
@@ -3480,8 +3533,21 @@
           "2026-05"
         ],
         "rightPeriod": [
+          "2026-11",
+          "2026-11"
+        ]
+      },
+      {
+        "check": "EBOPS cumulative services vs independent BOP total",
+        "result": "not-comparable",
+        "reason": "different-coverage",
+        "leftPeriod": [
           "2025-07",
-          "2025-10"
+          "2026-05"
+        ],
+        "rightPeriod": [
+          "2025-07",
+          "2025-11"
         ]
       },
       {
@@ -3494,7 +3560,7 @@
         ],
         "rightPeriod": [
           "2026-07",
-          "2026-10"
+          "2026-11"
         ]
       }
     ],
@@ -3844,16 +3910,136 @@
           }
         ]
       },
-      "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b": {
-        "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
-        "sha256": "2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546",
+      "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e": {
+        "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
+        "sha256": "39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e",
+        "sourceKey": "ExportsImports-Goods.pdf",
+        "sourceUrl": "https://www.sbp.org.pk/assets/document/ExportsImports-Goods.pdf",
+        "responseUrl": "https://www.sbp.org.pk/assets/document/ExportsImports-Goods.pdf",
+        "path": "/source-evidence/39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e.pdf",
+        "bytes": 290906,
+        "contentType": "application/pdf",
+        "retrievedAt": "2026-12-18T18:50:35.997Z",
+        "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
+        "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
+        "parserDependencies": [
+          {
+            "file": "package-lock.json",
+            "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+            "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+          },
+          {
+            "file": "package.json",
+            "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+            "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+          },
+          {
+            "file": "scripts/data-catalog.mjs",
+            "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+            "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+          },
+          {
+            "file": "scripts/enforce-publication-policy.mjs",
+            "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+            "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+          },
+          {
+            "file": "scripts/lib/data-transaction.mjs",
+            "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+            "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+          },
+          {
+            "file": "scripts/lib/data-writer.mjs",
+            "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+            "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+          },
+          {
+            "file": "scripts/lib/dataset-holds.mjs",
+            "sha256": "355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a",
+            "sourcePath": "/source-evidence/parser-355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a.txt"
+          },
+          {
+            "file": "scripts/lib/dataset-validation.mjs",
+            "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+            "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+          },
+          {
+            "file": "scripts/lib/ingestion-validation.mjs",
+            "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+            "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+          },
+          {
+            "file": "scripts/lib/preview-validation.mjs",
+            "sha256": "d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71",
+            "sourcePath": "/source-evidence/parser-d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71.txt"
+          },
+          {
+            "file": "scripts/lib/provenance-store.mjs",
+            "sha256": "2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6",
+            "sourcePath": "/source-evidence/parser-2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6.txt"
+          },
+          {
+            "file": "scripts/lib/publication-policy.mjs",
+            "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+            "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+          },
+          {
+            "file": "scripts/lib/release-calendar.mjs",
+            "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+            "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+          },
+          {
+            "file": "scripts/lib/reserves-parser.mjs",
+            "sha256": "7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489",
+            "sourcePath": "/source-evidence/parser-7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489.txt"
+          },
+          {
+            "file": "scripts/lib/sbp-resolvers.mjs",
+            "sha256": "cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59",
+            "sourcePath": "/source-evidence/parser-cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59.txt"
+          },
+          {
+            "file": "scripts/lib/services-headline.mjs",
+            "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+            "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
+          },
+          {
+            "file": "scripts/lib/sheet-utils.mjs",
+            "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+            "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+          },
+          {
+            "file": "scripts/lib/source-docs.mjs",
+            "sha256": "8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00",
+            "sourcePath": "/source-evidence/parser-8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00.txt"
+          },
+          {
+            "file": "scripts/lib/source-evidence.mjs",
+            "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+            "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+          },
+          {
+            "file": "scripts/pdf-text.mjs",
+            "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+            "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+          },
+          {
+            "file": "scripts/update-fbr.mjs",
+            "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+            "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+          }
+        ]
+      },
+      "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b": {
+        "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
+        "sha256": "1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0",
         "sourceKey": "Balancepayment_BPM6.xls",
         "sourceUrl": "https://www.sbp.org.pk/assets/document/Balancepayment_BPM6.xls",
         "responseUrl": "https://www.sbp.org.pk/assets/document/Balancepayment_BPM6.xls",
-        "path": "/source-evidence/2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546.xls",
-        "bytes": 62464,
+        "path": "/source-evidence/1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0.xls",
+        "bytes": 60416,
         "contentType": "application/vnd.ms-excel",
-        "retrievedAt": "2026-11-23T20:36:50.428Z",
+        "retrievedAt": "2026-12-18T18:50:08.788Z",
         "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
         "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
         "parserDependencies": [

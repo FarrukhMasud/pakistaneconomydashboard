@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T20:37:59.917Z",
+  "generatedAt": "2026-12-18T19:13:45.201Z",
   "description": "Machine-readable citation for every headline figure on the dashboard. Each entry names the publishing institution, the exact source document, the worksheet and the row/column it was read from.",
   "sources": {
     "sbp-bop-bpm6": {
@@ -71,31 +71,31 @@
       "label": "PKR/USD interbank closing rate, monthly average",
       "sourceId": "sbp-ibf-arch",
       "sheet": "Monthly Avg. Ex. Rates in PKR",
-      "location": "{\"sheet\":\"Monthly Avg. Ex. Rates in PKR\",\"row\":851,\"column\":24,\"cell\":\"X851\"}",
-      "period": "2026-10",
+      "location": "{\"sheet\":\"Monthly Avg. Ex. Rates in PKR\",\"row\":852,\"column\":24,\"cell\":\"X852\"}",
+      "period": "2026-11",
       "status": "not-stated",
       "unit": "PKR per USD",
-      "value": 277.24,
+      "value": 276.87,
       "derivedFrom": null,
       "note": null,
-      "retrievedAt": "2026-11-23T20:36:56.718Z",
+      "retrievedAt": "2026-12-18T18:50:22.341Z",
       "evidence": {
-        "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+        "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
         "sourceKey": "IBF_Arch.xls",
-        "retrievedAt": "2026-11-23T20:36:56.718Z",
+        "retrievedAt": "2026-12-18T18:50:22.341Z",
         "locator": {
           "sheet": "Monthly Avg. Ex. Rates in PKR",
-          "row": 851,
+          "row": 852,
           "column": 24,
-          "cell": "X851"
+          "cell": "X852"
         },
-        "rawValue": 277.2391396136364
+        "rawValue": 276.86910715
       },
       "locator": {
         "sheet": "Monthly Avg. Ex. Rates in PKR",
-        "row": 851,
+        "row": 852,
         "column": 24,
-        "cell": "X851"
+        "cell": "X852"
       },
       "seriesKey": null,
       "rawValue": null,
@@ -106,29 +106,29 @@
       "label": "National Consumer Price Index, year-on-year inflation",
       "sourceId": "sbp-inflation-monitor-file",
       "sheet": null,
-      "location": "{\"page\":32,\"x\":7.079,\"y\":17.816}",
-      "period": "2026-10",
+      "location": "{\"page\":32,\"x\":7.079,\"y\":17.756}",
+      "period": "2026-11",
       "status": "not-stated",
       "unit": "%",
-      "value": 9.6,
+      "value": 9.7,
       "derivedFrom": null,
       "note": null,
-      "retrievedAt": "2026-11-23T20:29:28.738Z",
+      "retrievedAt": "2026-12-18T18:52:14.222Z",
       "evidence": {
-        "artifactId": "Inflation_Monitor.pdf:a8160d518327ec39a41312bc98dbecb2cf2c44262cbadba718b305d8140ddc90:222cba64906b",
+        "artifactId": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787",
         "sourceKey": "Inflation_Monitor.pdf",
-        "retrievedAt": "2026-11-23T20:29:28.738Z",
+        "retrievedAt": "2026-12-18T18:52:14.222Z",
         "locator": {
           "page": 32,
           "x": 7.079,
-          "y": 17.816
+          "y": 17.756
         },
-        "rawValue": "9.6"
+        "rawValue": "9.7"
       },
       "locator": {
         "page": 32,
         "x": 7.079,
-        "y": 17.816
+        "y": 17.756
       },
       "seriesKey": null,
       "rawValue": null,
@@ -139,32 +139,32 @@
       "label": "Workers’ remittances, monthly total",
       "sourceId": "sbp-remittances-file",
       "sheet": "July 2018 onwards ",
-      "location": "{\"sheet\":\"July 2018 onwards \",\"row\":40,\"column\":111,\"cell\":\"DG40\"}",
-      "period": "2026-10",
+      "location": "{\"sheet\":\"July 2018 onwards \",\"row\":40,\"column\":112,\"cell\":\"DH40\"}",
+      "period": "2026-11",
       "status": "not-stated",
       "unit": "US$ billion",
-      "value": 3.89,
+      "value": 3.69,
       "derivedFrom": null,
       "note": null,
-      "retrievedAt": "2026-11-23T20:29:21.931Z",
+      "retrievedAt": "2026-12-18T18:52:03.648Z",
       "evidence": {
-        "artifactId": "Homeremit_Arch.xlsx:a8a3f8c523953927479ec09921149d6cbbd6477be13ba7e0e6bbcc81f4e27866:f4be6544b587",
+        "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
         "sourceKey": "Homeremit_Arch.xlsx",
-        "retrievedAt": "2026-11-23T20:29:21.931Z",
+        "retrievedAt": "2026-12-18T18:52:03.648Z",
         "locator": {
           "sheet": "July 2018 onwards ",
           "row": 40,
-          "column": 111,
-          "cell": "DG40"
+          "column": 112,
+          "cell": "DH40"
         },
-        "rawValue": 3891.9348142564913,
+        "rawValue": 3687.063118360471,
         "scale": 0.001
       },
       "locator": {
         "sheet": "July 2018 onwards ",
         "row": 40,
-        "column": 111,
-        "cell": "DG40"
+        "column": 112,
+        "cell": "DH40"
       },
       "seriesKey": null,
       "rawValue": null,
@@ -175,33 +175,33 @@
       "label": "Total liquid foreign exchange reserves (SBP + scheduled banks)",
       "sourceId": "sbp-forex-reserves",
       "sheet": null,
-      "location": "{\"page\":1,\"x\":29.239,\"y\":41.916,\"dateLabel\":\"13-Nov-26\",\"columnLabel\":\"TOTAL LIQUID     \"}",
-      "period": "2026-11-13",
+      "location": "{\"page\":1,\"x\":29.24,\"y\":42.052,\"dateLabel\":\"11-Dec-26\",\"columnLabel\":\"TOTAL LIQUID     \"}",
+      "period": "2026-12-11",
       "status": "not-stated",
       "unit": "US$ billion",
-      "value": 26.77,
+      "value": 26.94,
       "derivedFrom": null,
       "note": null,
-      "retrievedAt": "2026-11-23T20:36:51.677Z",
+      "retrievedAt": "2026-12-18T18:50:10.273Z",
       "evidence": {
-        "artifactId": "forex.pdf:4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9:6baa92f47343",
+        "artifactId": "forex.pdf:bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15:6baa92f47343",
         "sourceKey": "forex.pdf",
-        "retrievedAt": "2026-11-23T20:36:51.677Z",
+        "retrievedAt": "2026-12-18T18:50:10.273Z",
         "locator": {
           "page": 1,
-          "x": 29.239,
-          "y": 41.916,
-          "dateLabel": "13-Nov-26",
+          "x": 29.24,
+          "y": 42.052,
+          "dateLabel": "11-Dec-26",
           "columnLabel": "TOTAL LIQUID     "
         },
-        "rawValue": "26,774.9",
+        "rawValue": "26,935.7",
         "scale": 0.001
       },
       "locator": {
         "page": 1,
-        "x": 29.239,
-        "y": 41.916,
-        "dateLabel": "13-Nov-26",
+        "x": 29.24,
+        "y": 42.052,
+        "dateLabel": "11-Dec-26",
         "columnLabel": "TOTAL LIQUID     "
       },
       "seriesKey": null,
@@ -213,25 +213,25 @@
       "label": "Balance on trade in services, fiscal year to date",
       "sourceId": "sbp-bop-bpm6",
       "sheet": "BPM6_Summary",
-      "location": "\"Balance on Trade in Services\" row, \"Jul-Oct FY2027\" column",
-      "period": "Jul-Oct FY2027",
+      "location": "\"Balance on Trade in Services\" row, \"Jul-Nov FY2027\" column",
+      "period": "Jul-Nov FY2027",
       "status": "provisional",
       "unit": "US$ million",
-      "value": -1070,
+      "value": -1149,
       "derivedFrom": null,
       "note": null,
-      "retrievedAt": "2026-11-23T20:36:50.428Z",
+      "retrievedAt": "2026-12-18T18:50:08.788Z",
       "evidence": {
-        "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
         "sourceKey": "Balancepayment_BPM6.xls",
-        "retrievedAt": "2026-11-23T20:36:50.428Z",
+        "retrievedAt": "2026-12-18T18:50:08.788Z",
         "locator": {
           "sheet": "BPM6_Summary",
           "row": 15,
           "column": 10,
           "cell": "J15"
         },
-        "rawValue": -1070
+        "rawValue": -1149
       },
       "locator": {
         "sheet": "BPM6_Summary",
@@ -248,25 +248,25 @@
       "label": "Exports of services, latest published month",
       "sourceId": "sbp-bop-bpm6",
       "sheet": "BPM6_Summary",
-      "location": "\"Exports of Services\" row, \"Oct FY2027\" column",
-      "period": "Oct FY2027",
+      "location": "\"Exports of Services\" row, \"Nov FY2027\" column",
+      "period": "Nov FY2027",
       "status": "provisional",
       "unit": "US$ million",
-      "value": 968,
+      "value": 956,
       "derivedFrom": null,
       "note": null,
-      "retrievedAt": "2026-11-23T20:36:50.428Z",
+      "retrievedAt": "2026-12-18T18:50:08.788Z",
       "evidence": {
-        "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
         "sourceKey": "Balancepayment_BPM6.xls",
-        "retrievedAt": "2026-11-23T20:36:50.428Z",
+        "retrievedAt": "2026-12-18T18:50:08.788Z",
         "locator": {
           "sheet": "BPM6_Summary",
           "row": 13,
           "column": 8,
           "cell": "H13"
         },
-        "rawValue": 968
+        "rawValue": 956
       },
       "locator": {
         "sheet": "BPM6_Summary",
@@ -283,39 +283,39 @@
       "label": "Telecommunications, computer and information services exports (credit)",
       "sourceId": "sbp-services-headline",
       "sheet": null,
-      "location": "{\"derivation\":\"US$ million divided by 1000 to US$ billion\",\"inputs\":[{\"artifactId\":\"ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e\",\"sourceKey\":\"ExportsImports-Goods.pdf\",\"retrievedAt\":\"2026-11-23T20:37:08.610Z\",\"locator\":{\"page\":1,\"rowLabel\":\"9. Telecommunications, Computer, and Information Services\",\"x\":32.449,\"y\":15.390999999999998,\"rawValue\":\"1,699\",\"periodHeader\":{\"x\":30.626,\"y\":5.416,\"text\":\"Jul-Oct\"},\"fiscalYearHeader\":{\"x\":31.871000000000002,\"y\":6.054,\"text\":\"FY27\"}},\"rawValue\":\"1,699\",\"sourceUnit\":\"US$ million\",\"unit\":\"US$ million\",\"scale\":1}]}",
-      "period": "Jul-Oct FY27",
+      "location": "{\"derivation\":\"US$ million divided by 1000 to US$ billion\",\"inputs\":[{\"artifactId\":\"ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e\",\"sourceKey\":\"ExportsImports-Goods.pdf\",\"retrievedAt\":\"2026-12-18T18:50:35.997Z\",\"locator\":{\"page\":1,\"rowLabel\":\"9. Telecommunications, Computer, and Information Services\",\"x\":33.394,\"y\":15.902999999999999,\"rawValue\":\"2,127\",\"periodHeader\":{\"x\":31.466,\"y\":5.499,\"text\":\"Jul-Nov\"},\"fiscalYearHeader\":{\"x\":32.809,\"y\":6.159,\"text\":\"FY27\"}},\"rawValue\":\"2,127\",\"sourceUnit\":\"US$ million\",\"unit\":\"US$ million\",\"scale\":1}]}",
+      "period": "Jul-Nov FY27",
       "status": "provisional",
       "unit": "US$ billion",
-      "value": 1.7,
+      "value": 2.13,
       "derivedFrom": null,
       "note": null,
-      "retrievedAt": "2026-11-23T20:37:08.610Z",
+      "retrievedAt": "2026-12-18T18:50:35.997Z",
       "evidence": {
         "derivation": "US$ million divided by 1000 to US$ billion",
         "inputs": [
           {
-            "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+            "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
             "sourceKey": "ExportsImports-Goods.pdf",
-            "retrievedAt": "2026-11-23T20:37:08.610Z",
+            "retrievedAt": "2026-12-18T18:50:35.997Z",
             "locator": {
               "page": 1,
               "rowLabel": "9. Telecommunications, Computer, and Information Services",
-              "x": 32.449,
-              "y": 15.390999999999998,
-              "rawValue": "1,699",
+              "x": 33.394,
+              "y": 15.902999999999999,
+              "rawValue": "2,127",
               "periodHeader": {
-                "x": 30.626,
-                "y": 5.416,
-                "text": "Jul-Oct"
+                "x": 31.466,
+                "y": 5.499,
+                "text": "Jul-Nov"
               },
               "fiscalYearHeader": {
-                "x": 31.871000000000002,
-                "y": 6.054,
+                "x": 32.809,
+                "y": 6.159,
                 "text": "FY27"
               }
             },
-            "rawValue": "1,699",
+            "rawValue": "2,127",
             "sourceUnit": "US$ million",
             "unit": "US$ million",
             "scale": 1
@@ -332,36 +332,36 @@
       "label": "Telecommunications, computer and information services exports (credit), latest month",
       "sourceId": "sbp-services-headline",
       "sheet": null,
-      "location": "Row 9 \"Telecommunications, Computer, and Information Services\", 2026-10 column",
+      "location": "Row 9 \"Telecommunications, Computer, and Information Services\", 2026-11 column",
       "period": null,
       "status": "provisional",
       "unit": "US$ million",
-      "value": 453,
+      "value": 428,
       "derivedFrom": null,
       "note": null,
-      "retrievedAt": "2026-11-23T20:37:08.610Z",
+      "retrievedAt": "2026-12-18T18:50:35.997Z",
       "evidence": {
-        "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+        "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
         "sourceKey": "ExportsImports-Goods.pdf",
-        "retrievedAt": "2026-11-23T20:37:08.610Z",
+        "retrievedAt": "2026-12-18T18:50:35.997Z",
         "locator": {
           "page": 1,
           "rowLabel": "9. Telecommunications, Computer, and Information Services",
-          "x": 28.189,
-          "y": 15.390999999999998,
-          "rawValue": "453",
+          "x": 29.006,
+          "y": 15.902999999999999,
+          "rawValue": "428",
           "periodHeader": {
-            "x": 27.489,
-            "y": 5.416,
-            "text": "Oct"
+            "x": 28.241,
+            "y": 5.499,
+            "text": "Nov"
           },
           "fiscalYearHeader": {
-            "x": 27.294,
-            "y": 6.054,
+            "x": 28.099,
+            "y": 6.159,
             "text": "FY27"
           }
         },
-        "rawValue": "453",
+        "rawValue": "428",
         "sourceUnit": "US$ million",
         "unit": "US$ million",
         "scale": 1
@@ -369,17 +369,17 @@
       "locator": {
         "page": 1,
         "rowLabel": "9. Telecommunications, Computer, and Information Services",
-        "x": 28.189,
-        "y": 15.390999999999998,
-        "rawValue": "453",
+        "x": 29.006,
+        "y": 15.902999999999999,
+        "rawValue": "428",
         "periodHeader": {
-          "x": 27.489,
-          "y": 5.416,
-          "text": "Oct"
+          "x": 28.241,
+          "y": 5.499,
+          "text": "Nov"
         },
         "fiscalYearHeader": {
-          "x": 27.294,
-          "y": 6.054,
+          "x": 28.099,
+          "y": 6.159,
           "text": "FY27"
         }
       },
@@ -392,31 +392,31 @@
       "label": "Monthly goods trade balance (BOP basis)",
       "sourceId": "sbp-exp-import-bop",
       "sheet": "Exp.Imp.(BOP)Arch",
-      "location": "{\"sheet\":\"Exp.Imp.(BOP)Arch\",\"row\":799,\"column\":13,\"cell\":\"M799\"}",
-      "period": "2026-10",
+      "location": "{\"sheet\":\"Exp.Imp.(BOP)Arch\",\"row\":800,\"column\":13,\"cell\":\"M800\"}",
+      "period": "2026-11",
       "status": "provisional",
       "unit": "US$ million",
-      "value": -2967,
-      "derivedFrom": "Exports of $2902M less imports of $5869M as published by SBP",
+      "value": -3226,
+      "derivedFrom": "Exports of $2822M less imports of $6048M as published by SBP",
       "note": null,
-      "retrievedAt": "2026-11-23T20:36:43.182Z",
+      "retrievedAt": "2026-12-18T18:50:01.483Z",
       "evidence": {
-        "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
+        "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
         "sourceKey": "exp_import_BOP.xls",
-        "retrievedAt": "2026-11-23T20:36:43.182Z",
+        "retrievedAt": "2026-12-18T18:50:01.483Z",
         "locator": {
           "sheet": "Exp.Imp.(BOP)Arch",
-          "row": 799,
+          "row": 800,
           "column": 13,
-          "cell": "M799"
+          "cell": "M800"
         },
-        "rawValue": -2967.064050775222
+        "rawValue": -3226.00319535698
       },
       "locator": {
         "sheet": "Exp.Imp.(BOP)Arch",
-        "row": 799,
+        "row": 800,
         "column": 13,
-        "cell": "M799"
+        "cell": "M800"
       },
       "seriesKey": null,
       "rawValue": null,

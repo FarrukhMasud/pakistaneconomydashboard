@@ -19,7 +19,7 @@
   "freshnessStatus": "overdue",
   "validation": {
     "status": "passed",
-    "checkedAt": "2026-11-23T20:38:07.583Z",
+    "checkedAt": "2026-12-18T19:13:57.242Z",
     "contentHash": "66472ce03f90573aabb35806ae88d5d08590628866bc1d9f2f4009e01144bb7b",
     "checks": [
       {
@@ -41,7 +41,7 @@
   "dates": {
     "observation": "2025-06",
     "publication": null,
-    "verification": "2026-11-23T20:37:53.482Z",
+    "verification": "2026-12-18T18:52:34.127Z",
     "dashboardUpdated": "2026-09-30"
   },
   "lastUpdated": "2026-09-30",

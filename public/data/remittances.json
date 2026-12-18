@@ -12963,15 +12963,169 @@
           "missingReason": null
         }
       }
+    },
+    {
+      "date": "2026-11",
+      "total": 3687.063118360471,
+      "usa": 310.01155030610994,
+      "uk": 568.91774362232,
+      "saudiArabia": 942.8733923367499,
+      "uae": 735.8215639775899,
+      "otherGcc": 350.39525322596,
+      "eu": 452.09483035138004,
+      "evidence": {
+        "total": {
+          "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+          "sourceKey": "Homeremit_Arch.xlsx",
+          "retrievedAt": "2026-12-18T18:52:03.648Z",
+          "locator": {
+            "sheet": "July 2018 onwards ",
+            "row": 40,
+            "column": 112,
+            "cell": "DH40"
+          },
+          "rawValue": 3687.063118360471
+        },
+        "usa": {
+          "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+          "sourceKey": "Homeremit_Arch.xlsx",
+          "retrievedAt": "2026-12-18T18:52:03.648Z",
+          "locator": {
+            "sheet": "July 2018 onwards ",
+            "row": 7,
+            "column": 112,
+            "cell": "DH7"
+          },
+          "rawValue": 310.01155030610994
+        },
+        "uk": {
+          "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+          "sourceKey": "Homeremit_Arch.xlsx",
+          "retrievedAt": "2026-12-18T18:52:03.648Z",
+          "locator": {
+            "sheet": "July 2018 onwards ",
+            "row": 8,
+            "column": 112,
+            "cell": "DH8"
+          },
+          "rawValue": 568.91774362232
+        },
+        "saudiArabia": {
+          "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+          "sourceKey": "Homeremit_Arch.xlsx",
+          "retrievedAt": "2026-12-18T18:52:03.648Z",
+          "locator": {
+            "sheet": "July 2018 onwards ",
+            "row": 9,
+            "column": 112,
+            "cell": "DH9"
+          },
+          "rawValue": 942.8733923367499
+        },
+        "uae": {
+          "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+          "sourceKey": "Homeremit_Arch.xlsx",
+          "retrievedAt": "2026-12-18T18:52:03.648Z",
+          "locator": {
+            "sheet": "July 2018 onwards ",
+            "row": 10,
+            "column": 112,
+            "cell": "DH10"
+          },
+          "rawValue": 735.8215639775899
+        },
+        "otherGcc": {
+          "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+          "sourceKey": "Homeremit_Arch.xlsx",
+          "retrievedAt": "2026-12-18T18:52:03.648Z",
+          "locator": {
+            "sheet": "July 2018 onwards ",
+            "row": 15,
+            "column": 112,
+            "cell": "DH15"
+          },
+          "rawValue": 350.39525322596
+        },
+        "eu": {
+          "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+          "sourceKey": "Homeremit_Arch.xlsx",
+          "retrievedAt": "2026-12-18T18:52:03.648Z",
+          "locator": {
+            "sheet": "July 2018 onwards ",
+            "row": 20,
+            "column": 112,
+            "cell": "DH20"
+          },
+          "rawValue": 452.09483035138004
+        }
+      },
+      "observations": {
+        "total": {
+          "observationDate": "2026-11-30",
+          "status": "not-stated",
+          "sourceStatus": null,
+          "comments": null,
+          "unit": "US$ million",
+          "missingReason": null
+        },
+        "usa": {
+          "observationDate": "2026-11-30",
+          "status": "not-stated",
+          "sourceStatus": null,
+          "comments": null,
+          "unit": "US$ million",
+          "missingReason": null
+        },
+        "uk": {
+          "observationDate": "2026-11-30",
+          "status": "not-stated",
+          "sourceStatus": null,
+          "comments": null,
+          "unit": "US$ million",
+          "missingReason": null
+        },
+        "saudiArabia": {
+          "observationDate": "2026-11-30",
+          "status": "not-stated",
+          "sourceStatus": null,
+          "comments": null,
+          "unit": "US$ million",
+          "missingReason": null
+        },
+        "uae": {
+          "observationDate": "2026-11-30",
+          "status": "not-stated",
+          "sourceStatus": null,
+          "comments": null,
+          "unit": "US$ million",
+          "missingReason": null
+        },
+        "otherGcc": {
+          "observationDate": "2026-11-30",
+          "status": "not-stated",
+          "sourceStatus": null,
+          "comments": null,
+          "unit": "US$ million",
+          "missingReason": null
+        },
+        "eu": {
+          "observationDate": "2026-11-30",
+          "status": "not-stated",
+          "sourceStatus": null,
+          "comments": null,
+          "unit": "US$ million",
+          "missingReason": null
+        }
+      }
     }
   ],
   "sourceCountries": [
     {
       "country": "Saudi Arabia",
-      "value": 10302,
+      "value": 10492,
       "period": {
-        "start": "2025-11",
-        "end": "2026-10",
+        "start": "2025-12",
+        "end": "2026-11",
         "expectedMonths": 12
       },
       "missingReason": null,
@@ -12979,26 +13133,6 @@
         "derivation": "sum",
         "complete": true,
         "inputs": [
-          {
-            "artifactId": "TS_GP_BOP_WR_M.WR0040:82be6097dfb721a99e23269b7c5403c17b9bfd74bbb5e9ed9833feedeae670cc:9e6ece3dba21",
-            "sourceKey": "TS_GP_BOP_WR_M.WR0040",
-            "retrievedAt": "2026-10-21T17:49:38.586Z",
-            "locator": {
-              "seriesKey": "TS_GP_BOP_WR_M.WR0040",
-              "observationDate": "2025-11-30",
-              "row": 11,
-              "column": 5,
-              "columns": {
-                "seriesKey": 2,
-                "date": 4,
-                "value": 5,
-                "unit": 6,
-                "status": 7,
-                "comments": 8
-              }
-            },
-            "rawValue": "753.0208946"
-          },
           {
             "artifactId": "TS_GP_BOP_WR_M.WR0040:82be6097dfb721a99e23269b7c5403c17b9bfd74bbb5e9ed9833feedeae670cc:9e6ece3dba21",
             "sourceKey": "TS_GP_BOP_WR_M.WR0040",
@@ -13210,16 +13344,28 @@
               "cell": "DG9"
             },
             "rawValue": 981.59736109
+          },
+          {
+            "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+            "sourceKey": "Homeremit_Arch.xlsx",
+            "retrievedAt": "2026-12-18T18:52:03.648Z",
+            "locator": {
+              "sheet": "July 2018 onwards ",
+              "row": 9,
+              "column": 112,
+              "cell": "DH9"
+            },
+            "rawValue": 942.8733923367499
           }
         ]
       }
     },
     {
       "country": "UAE",
-      "value": 9169,
+      "value": 9230,
       "period": {
-        "start": "2025-11",
-        "end": "2026-10",
+        "start": "2025-12",
+        "end": "2026-11",
         "expectedMonths": 12
       },
       "missingReason": null,
@@ -13227,26 +13373,6 @@
         "derivation": "sum",
         "complete": true,
         "inputs": [
-          {
-            "artifactId": "TS_GP_BOP_WR_M.WR0050:0f62b923509817bba94081c1162487944e05bd4eebd7ab714de339fb6fe28f96:0e6ac29230a1",
-            "sourceKey": "TS_GP_BOP_WR_M.WR0050",
-            "retrievedAt": "2026-10-21T17:49:37.309Z",
-            "locator": {
-              "seriesKey": "TS_GP_BOP_WR_M.WR0050",
-              "observationDate": "2025-11-30",
-              "row": 11,
-              "column": 5,
-              "columns": {
-                "seriesKey": 2,
-                "date": 4,
-                "value": 5,
-                "unit": 6,
-                "status": 7,
-                "comments": 8
-              }
-            },
-            "rawValue": "675.0469905"
-          },
           {
             "artifactId": "TS_GP_BOP_WR_M.WR0050:0f62b923509817bba94081c1162487944e05bd4eebd7ab714de339fb6fe28f96:0e6ac29230a1",
             "sourceKey": "TS_GP_BOP_WR_M.WR0050",
@@ -13458,16 +13584,28 @@
               "cell": "DG10"
             },
             "rawValue": 815.9340101289899
+          },
+          {
+            "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+            "sourceKey": "Homeremit_Arch.xlsx",
+            "retrievedAt": "2026-12-18T18:52:03.648Z",
+            "locator": {
+              "sheet": "July 2018 onwards ",
+              "row": 10,
+              "column": 112,
+              "cell": "DH10"
+            },
+            "rawValue": 735.8215639775899
           }
         ]
       }
     },
     {
       "country": "United Kingdom",
-      "value": 6685,
+      "value": 6773,
       "period": {
-        "start": "2025-11",
-        "end": "2026-10",
+        "start": "2025-12",
+        "end": "2026-11",
         "expectedMonths": 12
       },
       "missingReason": null,
@@ -13475,26 +13613,6 @@
         "derivation": "sum",
         "complete": true,
         "inputs": [
-          {
-            "artifactId": "TS_GP_BOP_WR_M.WR0030:745111b353b1c08f9352cd467d1d3a60b2ecec90c79b60a9d665d23185b38281:4f3f6aaa32a7",
-            "sourceKey": "TS_GP_BOP_WR_M.WR0030",
-            "retrievedAt": "2026-10-21T17:49:38.339Z",
-            "locator": {
-              "seriesKey": "TS_GP_BOP_WR_M.WR0030",
-              "observationDate": "2025-11-30",
-              "row": 11,
-              "column": 5,
-              "columns": {
-                "seriesKey": 2,
-                "date": 4,
-                "value": 5,
-                "unit": 6,
-                "status": 7,
-                "comments": 8
-              }
-            },
-            "rawValue": "480.658691"
-          },
           {
             "artifactId": "TS_GP_BOP_WR_M.WR0030:745111b353b1c08f9352cd467d1d3a60b2ecec90c79b60a9d665d23185b38281:4f3f6aaa32a7",
             "sourceKey": "TS_GP_BOP_WR_M.WR0030",
@@ -13706,16 +13824,28 @@
               "cell": "DG8"
             },
             "rawValue": 592.21508091
+          },
+          {
+            "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+            "sourceKey": "Homeremit_Arch.xlsx",
+            "retrievedAt": "2026-12-18T18:52:03.648Z",
+            "locator": {
+              "sheet": "July 2018 onwards ",
+              "row": 8,
+              "column": 112,
+              "cell": "DH8"
+            },
+            "rawValue": 568.91774362232
           }
         ]
       }
     },
     {
       "country": "EU Countries",
-      "value": 5391,
+      "value": 5426,
       "period": {
-        "start": "2025-11",
-        "end": "2026-10",
+        "start": "2025-12",
+        "end": "2026-11",
         "expectedMonths": 12
       },
       "missingReason": null,
@@ -13723,26 +13853,6 @@
         "derivation": "sum",
         "complete": true,
         "inputs": [
-          {
-            "artifactId": "TS_GP_BOP_WR_M.WR0150:b8350c0918a873247541f45af6326c0285310f59440c895f7fb57712e90ccc64:615dfb61c7b2",
-            "sourceKey": "TS_GP_BOP_WR_M.WR0150",
-            "retrievedAt": "2026-10-21T17:49:37.541Z",
-            "locator": {
-              "seriesKey": "TS_GP_BOP_WR_M.WR0150",
-              "observationDate": "2025-11-30",
-              "row": 11,
-              "column": 5,
-              "columns": {
-                "seriesKey": 2,
-                "date": 4,
-                "value": 5,
-                "unit": 6,
-                "status": 7,
-                "comments": 8
-              }
-            },
-            "rawValue": "416.6351028"
-          },
           {
             "artifactId": "TS_GP_BOP_WR_M.WR0150:b8350c0918a873247541f45af6326c0285310f59440c895f7fb57712e90ccc64:615dfb61c7b2",
             "sourceKey": "TS_GP_BOP_WR_M.WR0150",
@@ -13954,16 +14064,28 @@
               "cell": "DG20"
             },
             "rawValue": 460.86346123830003
+          },
+          {
+            "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+            "sourceKey": "Homeremit_Arch.xlsx",
+            "retrievedAt": "2026-12-18T18:52:03.648Z",
+            "locator": {
+              "sheet": "July 2018 onwards ",
+              "row": 20,
+              "column": 112,
+              "cell": "DH20"
+            },
+            "rawValue": 452.09483035138004
           }
         ]
       }
     },
     {
       "country": "Other GCC Countries",
-      "value": 4063,
+      "value": 4114,
       "period": {
-        "start": "2025-11",
-        "end": "2026-10",
+        "start": "2025-12",
+        "end": "2026-11",
         "expectedMonths": 12
       },
       "missingReason": null,
@@ -13971,26 +14093,6 @@
         "derivation": "sum",
         "complete": true,
         "inputs": [
-          {
-            "artifactId": "TS_GP_BOP_WR_M.WR0100:f31c937ffa3b04db43cab0580497fc2abf1392c701b64e3944d72fd5df5589b8:4b3d062589bd",
-            "sourceKey": "TS_GP_BOP_WR_M.WR0100",
-            "retrievedAt": "2026-10-21T17:49:37.850Z",
-            "locator": {
-              "seriesKey": "TS_GP_BOP_WR_M.WR0100",
-              "observationDate": "2025-11-30",
-              "row": 11,
-              "column": 5,
-              "columns": {
-                "seriesKey": 2,
-                "date": 4,
-                "value": 5,
-                "unit": 6,
-                "status": 7,
-                "comments": 8
-              }
-            },
-            "rawValue": "298.8535944"
-          },
           {
             "artifactId": "TS_GP_BOP_WR_M.WR0100:f31c937ffa3b04db43cab0580497fc2abf1392c701b64e3944d72fd5df5589b8:4b3d062589bd",
             "sourceKey": "TS_GP_BOP_WR_M.WR0100",
@@ -14202,16 +14304,28 @@
               "cell": "DG15"
             },
             "rawValue": 369.50089015669994
+          },
+          {
+            "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+            "sourceKey": "Homeremit_Arch.xlsx",
+            "retrievedAt": "2026-12-18T18:52:03.648Z",
+            "locator": {
+              "sheet": "July 2018 onwards ",
+              "row": 15,
+              "column": 112,
+              "cell": "DH15"
+            },
+            "rawValue": 350.39525322596
           }
         ]
       }
     },
     {
       "country": "United States",
-      "value": 3776,
+      "value": 3809,
       "period": {
-        "start": "2025-11",
-        "end": "2026-10",
+        "start": "2025-12",
+        "end": "2026-11",
         "expectedMonths": 12
       },
       "missingReason": null,
@@ -14219,26 +14333,6 @@
         "derivation": "sum",
         "complete": true,
         "inputs": [
-          {
-            "artifactId": "TS_GP_BOP_WR_M.WR0020:6b660cea38c6135e71f2dea203dd3963a4cf2827f969406ddbf5c65d9c628eac:3f1d03ab0e19",
-            "sourceKey": "TS_GP_BOP_WR_M.WR0020",
-            "retrievedAt": "2026-10-21T17:49:38.092Z",
-            "locator": {
-              "seriesKey": "TS_GP_BOP_WR_M.WR0020",
-              "observationDate": "2025-11-30",
-              "row": 11,
-              "column": 5,
-              "columns": {
-                "seriesKey": 2,
-                "date": 4,
-                "value": 5,
-                "unit": 6,
-                "status": 7,
-                "comments": 8
-              }
-            },
-            "rawValue": "277.0124293"
-          },
           {
             "artifactId": "TS_GP_BOP_WR_M.WR0020:6b660cea38c6135e71f2dea203dd3963a4cf2827f969406ddbf5c65d9c628eac:3f1d03ab0e19",
             "sourceKey": "TS_GP_BOP_WR_M.WR0020",
@@ -14450,15 +14544,27 @@
               "cell": "DG7"
             },
             "rawValue": 328.92917652
+          },
+          {
+            "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+            "sourceKey": "Homeremit_Arch.xlsx",
+            "retrievedAt": "2026-12-18T18:52:03.648Z",
+            "locator": {
+              "sheet": "July 2018 onwards ",
+              "row": 7,
+              "column": 112,
+              "cell": "DH7"
+            },
+            "rawValue": 310.01155030610994
           }
         ]
       }
     }
   ],
   "dataSource": "SBP official downloadable Excel/PDF tables",
-  "lastUpdated": "2026-11-23",
-  "dataCoverage": "2021-09 – 2026-10",
-  "lastChecked": "2026-11-23",
+  "lastUpdated": "2026-12-18",
+  "dataCoverage": "2021-09 – 2026-11",
+  "lastChecked": "2026-12-18",
   "reconciliation": [
     {
       "check": "Independent SBP BOP total",
@@ -14469,9 +14575,9 @@
         "2025-06"
       ],
       "rightEvidence": {
-        "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
         "sourceKey": "Balancepayment_BPM6.xls",
-        "retrievedAt": "2026-11-23T20:36:50.428Z",
+        "retrievedAt": "2026-12-18T18:50:08.788Z",
         "locator": {
           "sheet": "BPM6_Summary",
           "row": 26,
@@ -14486,20 +14592,20 @@
       "result": "not-comparable",
       "reason": "different-coverage",
       "rightPeriod": [
-        "2025-10",
-        "2025-10"
+        "2025-11",
+        "2025-11"
       ],
       "rightEvidence": {
-        "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
         "sourceKey": "Balancepayment_BPM6.xls",
-        "retrievedAt": "2026-11-23T20:36:50.428Z",
+        "retrievedAt": "2026-12-18T18:50:08.788Z",
         "locator": {
           "sheet": "BPM6_Summary",
           "row": 26,
           "column": 4,
           "cell": "D26"
         },
-        "rawValue": 3420
+        "rawValue": 3188
       }
     },
     {
@@ -14511,9 +14617,9 @@
         "2026-06"
       ],
       "rightEvidence": {
-        "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
         "sourceKey": "Balancepayment_BPM6.xls",
-        "retrievedAt": "2026-11-23T20:36:50.428Z",
+        "retrievedAt": "2026-12-18T18:50:08.788Z",
         "locator": {
           "sheet": "BPM6_Summary",
           "row": 26,
@@ -14528,20 +14634,20 @@
       "result": "not-comparable",
       "reason": "different-coverage",
       "rightPeriod": [
-        "2026-09",
+        "2026-07",
         "2026-09"
       ],
       "rightEvidence": {
-        "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
         "sourceKey": "Balancepayment_BPM6.xls",
-        "retrievedAt": "2026-11-23T20:36:50.428Z",
+        "retrievedAt": "2026-12-18T18:50:08.788Z",
         "locator": {
           "sheet": "BPM6_Summary",
           "row": 26,
           "column": 6,
           "cell": "F26"
         },
-        "rawValue": 3588
+        "rawValue": 10875
       }
     },
     {
@@ -14549,57 +14655,57 @@
       "result": "not-comparable",
       "reason": "different-coverage",
       "rightPeriod": [
-        "2026-07",
-        "2026-09"
+        "2026-10",
+        "2026-10"
       ],
       "rightEvidence": {
-        "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
         "sourceKey": "Balancepayment_BPM6.xls",
-        "retrievedAt": "2026-11-23T20:36:50.428Z",
+        "retrievedAt": "2026-12-18T18:50:08.788Z",
         "locator": {
           "sheet": "BPM6_Summary",
           "row": 26,
           "column": 7,
           "cell": "G26"
         },
-        "rawValue": 10875
+        "rawValue": 3892
       }
     },
     {
       "check": "Independent SBP BOP total",
-      "total": 3891.9348142564913,
-      "components": 3892,
-      "difference": -0.06518574350866402,
+      "total": 3687.063118360471,
+      "components": 3687,
+      "difference": 0.0631183604709804,
       "tolerance": 1,
       "result": "matched",
       "leftEvidence": {
         "derivation": "sum over exact printed BOP window",
         "inputs": [
           {
-            "artifactId": "Homeremit_Arch.xlsx:a8a3f8c523953927479ec09921149d6cbbd6477be13ba7e0e6bbcc81f4e27866:f4be6544b587",
+            "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
             "sourceKey": "Homeremit_Arch.xlsx",
-            "retrievedAt": "2026-11-23T20:29:21.931Z",
+            "retrievedAt": "2026-12-18T18:52:03.648Z",
             "locator": {
               "sheet": "July 2018 onwards ",
               "row": 40,
-              "column": 111,
-              "cell": "DG40"
+              "column": 112,
+              "cell": "DH40"
             },
-            "rawValue": 3891.9348142564913
+            "rawValue": 3687.063118360471
           }
         ]
       },
       "rightEvidence": {
-        "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
         "sourceKey": "Balancepayment_BPM6.xls",
-        "retrievedAt": "2026-11-23T20:36:50.428Z",
+        "retrievedAt": "2026-12-18T18:50:08.788Z",
         "locator": {
           "sheet": "BPM6_Summary",
           "row": 26,
           "column": 8,
           "cell": "H26"
         },
-        "rawValue": 3892
+        "rawValue": 3687
       }
     },
     {
@@ -14608,19 +14714,19 @@
       "reason": "different-coverage",
       "rightPeriod": [
         "2025-07",
-        "2025-10"
+        "2025-11"
       ],
       "rightEvidence": {
-        "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
         "sourceKey": "Balancepayment_BPM6.xls",
-        "retrievedAt": "2026-11-23T20:36:50.428Z",
+        "retrievedAt": "2026-12-18T18:50:08.788Z",
         "locator": {
           "sheet": "BPM6_Summary",
           "row": 26,
           "column": 9,
           "cell": "I26"
         },
-        "rawValue": 12956
+        "rawValue": 16144
       }
     },
     {
@@ -14629,19 +14735,19 @@
       "reason": "different-coverage",
       "rightPeriod": [
         "2026-07",
-        "2026-10"
+        "2026-11"
       ],
       "rightEvidence": {
-        "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
         "sourceKey": "Balancepayment_BPM6.xls",
-        "retrievedAt": "2026-11-23T20:36:50.428Z",
+        "retrievedAt": "2026-12-18T18:50:08.788Z",
         "locator": {
           "sheet": "BPM6_Summary",
           "row": 26,
           "column": 10,
           "cell": "J26"
         },
-        "rawValue": 14767
+        "rawValue": 18454
       }
     }
   ],
@@ -16232,16 +16338,96 @@
         }
       ]
     },
-    "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b": {
-      "artifactId": "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
-      "sha256": "2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546",
+    "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587": {
+      "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+      "sha256": "56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da",
+      "sourceKey": "Homeremit_Arch.xlsx",
+      "sourceUrl": "https://www.sbp.org.pk/assets/document/Homeremit_Arch.xlsx",
+      "responseUrl": "https://www.sbp.org.pk/assets/document/Homeremit_Arch.xlsx",
+      "path": "/source-evidence/56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da.xlsx",
+      "bytes": 212879,
+      "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "retrievedAt": "2026-12-18T18:52:03.648Z",
+      "parserVersion": "update-official-files.mjs:sha256:ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5:environment:626384052f59b85c7f80fa574f5ba71c366ce60c9d64f023a67335f42e53c4cc",
+      "parserPath": "/source-evidence/parser-ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5.txt",
+      "parserDependencies": [
+        {
+          "file": "package-lock.json",
+          "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+          "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+        },
+        {
+          "file": "package.json",
+          "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+          "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+        },
+        {
+          "file": "scripts/data-catalog.mjs",
+          "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+          "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+        },
+        {
+          "file": "scripts/enforce-publication-policy.mjs",
+          "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+          "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+        },
+        {
+          "file": "scripts/lib/data-writer.mjs",
+          "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+          "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+        },
+        {
+          "file": "scripts/lib/dataset-validation.mjs",
+          "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+          "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+        },
+        {
+          "file": "scripts/lib/ingestion-validation.mjs",
+          "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+          "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+        },
+        {
+          "file": "scripts/lib/publication-policy.mjs",
+          "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+          "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+        },
+        {
+          "file": "scripts/lib/release-calendar.mjs",
+          "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+          "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+        },
+        {
+          "file": "scripts/lib/sheet-utils.mjs",
+          "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+          "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+        },
+        {
+          "file": "scripts/lib/source-evidence.mjs",
+          "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+          "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+        },
+        {
+          "file": "scripts/pdf-text.mjs",
+          "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+          "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+        },
+        {
+          "file": "scripts/update-fbr.mjs",
+          "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+          "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+        }
+      ]
+    },
+    "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b": {
+      "artifactId": "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
+      "sha256": "1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0",
       "sourceKey": "Balancepayment_BPM6.xls",
       "sourceUrl": "https://www.sbp.org.pk/assets/document/Balancepayment_BPM6.xls",
       "responseUrl": "https://www.sbp.org.pk/assets/document/Balancepayment_BPM6.xls",
-      "path": "/source-evidence/2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546.xls",
-      "bytes": 62464,
+      "path": "/source-evidence/1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0.xls",
+      "bytes": 60416,
       "contentType": "application/vnd.ms-excel",
-      "retrievedAt": "2026-11-23T20:36:50.428Z",
+      "retrievedAt": "2026-12-18T18:50:08.788Z",
       "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
       "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
       "parserDependencies": [

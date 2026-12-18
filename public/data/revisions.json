@@ -1,8 +1,101 @@
 {
-  "generatedAt": "2026-11-23T20:36:24.370Z",
+  "generatedAt": "2026-12-18T19:13:44.231Z",
   "description": "Every restatement of a previously published figure. Pakistani official statistics are routinely revised from provisional to final; this log preserves what changed, when, and by how much.",
-  "entryCount": 934,
+  "entryCount": 938,
   "entries": [
+    {
+      "date": "2026-12-18",
+      "dataset": "trade",
+      "path": "monthly[date=2026-10].imports",
+      "from": 5869,
+      "to": 5874,
+      "changePct": 0.1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:c78c827ea550",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:326e930715c1",
+        "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:c78c827ea550",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:326e930715c1",
+        "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-12-18",
+      "dataset": "trade",
+      "path": "monthly[date=2026-10].exports",
+      "from": 2902,
+      "to": 2906,
+      "changePct": 0.1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:c78c827ea550",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:326e930715c1",
+        "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:c78c827ea550",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:326e930715c1",
+        "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-12-18",
+      "dataset": "trade",
+      "path": "monthly[date=2026-10].balance",
+      "from": -2967,
+      "to": -2968,
+      "changePct": 0,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:c78c827ea550",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:326e930715c1",
+        "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:c78c827ea550",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:326e930715c1",
+        "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-12-18",
+      "dataset": "services",
+      "path": "monthlySeries[month=2026-10].totalCredit",
+      "from": 968,
+      "to": 958,
+      "changePct": -1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+        "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
+        "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:63a0438dd601"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
+        "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+        "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
+        "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
+        "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:63a0438dd601"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
     {
       "date": "2026-11-23",
       "dataset": "reserves",

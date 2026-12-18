@@ -1,101 +1,101 @@
 {
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-12-18",
   "indicators": [
     {
       "id": "reserves",
       "label": "Foreign Reserves (Total)",
-      "value": 26.77,
+      "value": 26.94,
       "unit": "$ Billion",
-      "period": "2026-11-13",
-      "change": -0.06,
+      "period": "2026-12-11",
+      "change": 0.2,
       "changeUnit": "$B",
-      "changeBasis": "vs week ending 2026-11-06",
+      "changeBasis": "vs week ending 2026-12-04",
       "trend": "stable",
       "sentiment": "neutral",
       "source": "SBP",
       "provenanceKey": "reserves.weekly.total",
       "status": "not-stated",
       "evidence": {
-        "artifactId": "forex.pdf:4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9:6baa92f47343",
+        "artifactId": "forex.pdf:bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15:6baa92f47343",
         "sourceKey": "forex.pdf",
-        "retrievedAt": "2026-11-23T20:36:51.677Z",
+        "retrievedAt": "2026-12-18T18:50:10.273Z",
         "locator": {
           "page": 1,
-          "x": 29.239,
-          "y": 41.916,
-          "dateLabel": "13-Nov-26",
+          "x": 29.24,
+          "y": 42.052,
+          "dateLabel": "11-Dec-26",
           "columnLabel": "TOTAL LIQUID     "
         },
-        "rawValue": "26,774.9",
+        "rawValue": "26,935.7",
         "scale": 0.001
       },
-      "sub": "SBP: $21.59B · Banks: $5.19B"
+      "sub": "SBP: $21.85B · Banks: $5.09B"
     },
     {
       "id": "exchange-rate",
       "label": "PKR / USD",
-      "value": 277.24,
+      "value": 276.87,
       "unit": "PKR",
-      "period": "2026-10",
-      "change": -0.35,
+      "period": "2026-11",
+      "change": -0.37,
       "changeUnit": "PKR",
-      "changeBasis": "vs 2026-09",
+      "changeBasis": "vs 2026-10",
       "trend": "stable",
       "sentiment": "neutral",
       "source": "SBP",
       "provenanceKey": "exchange-rates.monthly.usd",
       "status": "not-stated",
       "evidence": {
-        "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
+        "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
         "sourceKey": "IBF_Arch.xls",
-        "retrievedAt": "2026-11-23T20:36:56.718Z",
+        "retrievedAt": "2026-12-18T18:50:22.341Z",
         "locator": {
           "sheet": "Monthly Avg. Ex. Rates in PKR",
-          "row": 851,
+          "row": 852,
           "column": 24,
-          "cell": "X851"
+          "cell": "X852"
         },
-        "rawValue": 277.2391396136364
+        "rawValue": 276.86910715
       }
     },
     {
       "id": "remittances",
       "label": "Remittances (Monthly)",
-      "value": 3.89,
+      "value": 3.69,
       "unit": "$ Billion",
-      "period": "2026-10",
-      "change": 0.3,
+      "period": "2026-11",
+      "change": -0.2,
       "changeUnit": "$B",
-      "changeBasis": "vs 2026-09",
-      "trend": "up",
-      "sentiment": "positive",
+      "changeBasis": "vs 2026-10",
+      "trend": "down",
+      "sentiment": "negative",
       "source": "SBP",
       "provenanceKey": "remittances.monthly.total",
       "status": "not-stated",
       "evidence": {
-        "artifactId": "Homeremit_Arch.xlsx:a8a3f8c523953927479ec09921149d6cbbd6477be13ba7e0e6bbcc81f4e27866:f4be6544b587",
+        "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
         "sourceKey": "Homeremit_Arch.xlsx",
-        "retrievedAt": "2026-11-23T20:29:21.931Z",
+        "retrievedAt": "2026-12-18T18:52:03.648Z",
         "locator": {
           "sheet": "July 2018 onwards ",
           "row": 40,
-          "column": 111,
-          "cell": "DG40"
+          "column": 112,
+          "cell": "DH40"
         },
-        "rawValue": 3891.9348142564913,
+        "rawValue": 3687.063118360471,
         "scale": 0.001
       }
     },
     {
       "id": "it_exports",
       "label": "IT & Telecom Exports",
-      "value": 1.7,
+      "value": 2.13,
       "unit": "$B",
       "decimals": 2,
-      "period": "Jul-Oct FY27",
-      "change": 17.58,
+      "period": "Jul-Nov FY27",
+      "change": 18.1,
       "changeUnit": "%",
-      "changeBasis": "vs Jul-Oct FY26",
+      "changeBasis": "vs Jul-Nov FY26",
       "trend": "up",
       "sentiment": "positive",
       "source": "SBP",
@@ -105,27 +105,27 @@
         "derivation": "US$ million divided by 1000 to US$ billion",
         "inputs": [
           {
-            "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
+            "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
             "sourceKey": "ExportsImports-Goods.pdf",
-            "retrievedAt": "2026-11-23T20:37:08.610Z",
+            "retrievedAt": "2026-12-18T18:50:35.997Z",
             "locator": {
               "page": 1,
               "rowLabel": "9. Telecommunications, Computer, and Information Services",
-              "x": 32.449,
-              "y": 15.390999999999998,
-              "rawValue": "1,699",
+              "x": 33.394,
+              "y": 15.902999999999999,
+              "rawValue": "2,127",
               "periodHeader": {
-                "x": 30.626,
-                "y": 5.416,
-                "text": "Jul-Oct"
+                "x": 31.466,
+                "y": 5.499,
+                "text": "Jul-Nov"
               },
               "fiscalYearHeader": {
-                "x": 31.871000000000002,
-                "y": 6.054,
+                "x": 32.809,
+                "y": 6.159,
                 "text": "FY27"
               }
             },
-            "rawValue": "1,699",
+            "rawValue": "2,127",
             "sourceUnit": "US$ million",
             "unit": "US$ million",
             "scale": 1
@@ -136,27 +136,27 @@
     {
       "id": "inflation",
       "label": "CPI Inflation (YoY)",
-      "value": 9.6,
+      "value": 9.7,
       "unit": "%",
-      "period": "2026-10",
-      "change": -0.7,
+      "period": "2026-11",
+      "change": 0.1,
       "changeUnit": "pp",
-      "changeBasis": "vs 2026-09",
-      "trend": "down",
+      "changeBasis": "vs 2026-10",
+      "trend": "up",
       "sentiment": "neutral",
       "source": "PBS",
       "provenanceKey": "inflation.nationalCpi.latest",
       "status": "not-stated",
       "evidence": {
-        "artifactId": "Inflation_Monitor.pdf:a8160d518327ec39a41312bc98dbecb2cf2c44262cbadba718b305d8140ddc90:222cba64906b",
+        "artifactId": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787",
         "sourceKey": "Inflation_Monitor.pdf",
-        "retrievedAt": "2026-11-23T20:29:28.738Z",
+        "retrievedAt": "2026-12-18T18:52:14.222Z",
         "locator": {
           "page": 32,
           "x": 7.079,
-          "y": 17.816
+          "y": 17.756
         },
-        "rawValue": "9.6"
+        "rawValue": "9.7"
       }
     }
   ],
@@ -183,16 +183,16 @@
     }
   ],
   "sourceEvidence": {
-    "forex.pdf:4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9:6baa92f47343": {
-      "artifactId": "forex.pdf:4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9:6baa92f47343",
-      "sha256": "4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9",
+    "forex.pdf:bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15:6baa92f47343": {
+      "artifactId": "forex.pdf:bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15:6baa92f47343",
+      "sha256": "bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15",
       "sourceKey": "forex.pdf",
       "sourceUrl": "https://www.sbp.org.pk/assets/document/forex.pdf",
       "responseUrl": "https://www.sbp.org.pk/assets/document/forex.pdf",
-      "path": "/source-evidence/4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9.pdf",
-      "bytes": 165649,
+      "path": "/source-evidence/bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15.pdf",
+      "bytes": 164766,
       "contentType": "application/pdf",
-      "retrievedAt": "2026-11-23T20:36:51.677Z",
+      "retrievedAt": "2026-12-18T18:50:10.273Z",
       "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
       "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
       "parserDependencies": [
@@ -303,16 +303,16 @@
         }
       ]
     },
-    "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee": {
-      "artifactId": "IBF_Arch.xls:9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e:1ee4b98731ee",
-      "sha256": "9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e",
+    "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee": {
+      "artifactId": "IBF_Arch.xls:4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba:1ee4b98731ee",
+      "sha256": "4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba",
       "sourceKey": "IBF_Arch.xls",
       "sourceUrl": "https://www.sbp.org.pk/assets/document/IBF_Arch.xls",
       "responseUrl": "https://www.sbp.org.pk/assets/document/IBF_Arch.xls",
-      "path": "/source-evidence/9947b6c010b5d199f763a53b5550366130917b180d9bf0200bbb107867930f3e.xls",
-      "bytes": 3259904,
+      "path": "/source-evidence/4767bb91de47e1482b9cab6e8ba2ff5c975017d9ce22164dbd5b444793590cba.xls",
+      "bytes": 3266560,
       "contentType": "application/vnd.ms-excel",
-      "retrievedAt": "2026-11-23T20:36:56.718Z",
+      "retrievedAt": "2026-12-18T18:50:22.341Z",
       "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
       "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
       "parserDependencies": [
@@ -423,16 +423,16 @@
         }
       ]
     },
-    "Homeremit_Arch.xlsx:a8a3f8c523953927479ec09921149d6cbbd6477be13ba7e0e6bbcc81f4e27866:f4be6544b587": {
-      "artifactId": "Homeremit_Arch.xlsx:a8a3f8c523953927479ec09921149d6cbbd6477be13ba7e0e6bbcc81f4e27866:f4be6544b587",
-      "sha256": "a8a3f8c523953927479ec09921149d6cbbd6477be13ba7e0e6bbcc81f4e27866",
+    "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587": {
+      "artifactId": "Homeremit_Arch.xlsx:56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da:f4be6544b587",
+      "sha256": "56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da",
       "sourceKey": "Homeremit_Arch.xlsx",
       "sourceUrl": "https://www.sbp.org.pk/assets/document/Homeremit_Arch.xlsx",
       "responseUrl": "https://www.sbp.org.pk/assets/document/Homeremit_Arch.xlsx",
-      "path": "/source-evidence/a8a3f8c523953927479ec09921149d6cbbd6477be13ba7e0e6bbcc81f4e27866.xlsx",
-      "bytes": 213473,
+      "path": "/source-evidence/56777b0a691162808d55212040abf9712604113689b08d4d2bbbd37867ffd9da.xlsx",
+      "bytes": 212879,
       "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      "retrievedAt": "2026-11-23T20:29:21.931Z",
+      "retrievedAt": "2026-12-18T18:52:03.648Z",
       "parserVersion": "update-official-files.mjs:sha256:ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5:environment:626384052f59b85c7f80fa574f5ba71c366ce60c9d64f023a67335f42e53c4cc",
       "parserPath": "/source-evidence/parser-ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5.txt",
       "parserDependencies": [
@@ -503,16 +503,16 @@
         }
       ]
     },
-    "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e": {
-      "artifactId": "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
-      "sha256": "05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d",
+    "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e": {
+      "artifactId": "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
+      "sha256": "39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e",
       "sourceKey": "ExportsImports-Goods.pdf",
       "sourceUrl": "https://www.sbp.org.pk/assets/document/ExportsImports-Goods.pdf",
       "responseUrl": "https://www.sbp.org.pk/assets/document/ExportsImports-Goods.pdf",
-      "path": "/source-evidence/05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d.pdf",
-      "bytes": 290491,
+      "path": "/source-evidence/39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e.pdf",
+      "bytes": 290906,
       "contentType": "application/pdf",
-      "retrievedAt": "2026-11-23T20:37:08.610Z",
+      "retrievedAt": "2026-12-18T18:50:35.997Z",
       "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
       "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
       "parserDependencies": [
@@ -623,16 +623,16 @@
         }
       ]
     },
-    "Inflation_Monitor.pdf:a8160d518327ec39a41312bc98dbecb2cf2c44262cbadba718b305d8140ddc90:222cba64906b": {
-      "artifactId": "Inflation_Monitor.pdf:a8160d518327ec39a41312bc98dbecb2cf2c44262cbadba718b305d8140ddc90:222cba64906b",
-      "sha256": "a8160d518327ec39a41312bc98dbecb2cf2c44262cbadba718b305d8140ddc90",
+    "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787": {
+      "artifactId": "Inflation_Monitor.pdf:3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa:7205c26d6787",
+      "sha256": "3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa",
       "sourceKey": "Inflation_Monitor.pdf",
-      "sourceUrl": "https://www.sbp.org.pk/assets/document/publications/Inflation_Monitor_-_October_2026.pdf",
-      "responseUrl": "https://www.sbp.org.pk/assets/document/publications/Inflation_Monitor_-_October_2026.pdf",
-      "path": "/source-evidence/a8160d518327ec39a41312bc98dbecb2cf2c44262cbadba718b305d8140ddc90.pdf",
-      "bytes": 1876582,
+      "sourceUrl": "https://www.sbp.org.pk/assets/document/publications/Inflation_Monitor_-_November_2026.pdf",
+      "responseUrl": "https://www.sbp.org.pk/assets/document/publications/Inflation_Monitor_-_November_2026.pdf",
+      "path": "/source-evidence/3f7e41eef55b29170801318ca9f9ad3e3b6f35512d489bb662ce9a02f1e4acfa.pdf",
+      "bytes": 1956714,
       "contentType": "application/pdf",
-      "retrievedAt": "2026-11-23T20:29:28.738Z",
+      "retrievedAt": "2026-12-18T18:52:14.222Z",
       "parserVersion": "update-official-files.mjs:sha256:ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5:environment:626384052f59b85c7f80fa574f5ba71c366ce60c9d64f023a67335f42e53c4cc",
       "parserPath": "/source-evidence/parser-ee80441fb381e1b799dd6f5d6d2d4666be15a8cb46717a04f40833c7d25f26c5.txt",
       "parserDependencies": [
@@ -704,5 +704,5 @@
       ]
     }
   },
-  "lastChecked": "2026-11-23"
+  "lastChecked": "2026-12-18"
 }

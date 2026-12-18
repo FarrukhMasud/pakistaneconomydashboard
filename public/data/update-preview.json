@@ -1,78 +1,71 @@
 {
-  "generatedAt": "2026-11-23T20:38:06.445Z",
-  "comparisonBase": "b35a02d763cd6a75e2047765eae729310dab1ba3",
+  "generatedAt": "2026-12-18T19:13:54.867Z",
+  "comparisonBase": "09ed88b092dce254ec28903df4d1eeabc4278f3e",
   "description": "Pre-commit comparison of working-tree dashboard data against HEAD.",
   "summary": {
-    "newObservations": 9,
+    "newObservations": 8,
     "majorMovements": 5,
-    "newRevisions": 6,
+    "newRevisions": 4,
     "sourceChanges": 0,
     "suspiciousDateJumps": 0,
-    "reviewRequired": 11,
+    "reviewRequired": 12,
     "overdueReleases": 2
   },
   "newObservations": [
     {
       "dataset": "reserves",
       "label": "Foreign Exchange Reserves",
-      "from": "2026-10-09",
-      "to": "2026-11-13",
+      "from": "2026-11-13",
+      "to": "2026-12-11",
       "cadence": "Weekly"
     },
     {
       "dataset": "exchange-rates",
       "label": "Monthly Average Exchange Rates",
-      "from": "2026-09",
-      "to": "2026-10",
+      "from": "2026-10",
+      "to": "2026-11",
       "cadence": "Monthly"
     },
     {
       "dataset": "remittances",
       "label": "Workers' Remittances",
-      "from": "2026-09",
-      "to": "2026-10",
+      "from": "2026-10",
+      "to": "2026-11",
       "cadence": "Monthly"
     },
     {
       "dataset": "trade",
       "label": "Trade in Goods",
-      "from": "2026-09",
-      "to": "2026-10",
+      "from": "2026-10",
+      "to": "2026-11",
       "cadence": "Monthly"
     },
     {
       "dataset": "services",
       "label": "IT & Services Trade",
-      "from": "2026-09",
-      "to": "2026-10",
+      "from": "2026-10",
+      "to": "2026-11",
       "cadence": "Monthly/FYTD"
     },
     {
       "dataset": "inflation",
       "label": "Inflation",
-      "from": "2026-09",
-      "to": "2026-10",
+      "from": "2026-10",
+      "to": "2026-11",
       "cadence": "Monthly"
     },
     {
       "dataset": "monetary",
       "label": "Monetary Sector",
-      "from": "2026-10",
-      "to": "2026-11",
+      "from": "2026-11",
+      "to": "2026-12",
       "cadence": "Weekly/Monthly"
-    },
-    {
-      "dataset": "external-debt",
-      "label": "External Debt Repayment Tracker",
-      "from": "2026-06-30",
-      "to": "2026-09-30",
-      "cadence": "Event-driven"
     },
     {
       "dataset": "reserves-adequacy",
       "label": "Reserves Adequacy Tracker",
-      "from": "2026-10-09",
-      "to": "2026-11-13",
+      "from": "2026-11-13",
+      "to": "2026-12-11",
       "cadence": "Weekly"
     }
   ],
@@ -80,183 +73,149 @@
     {
       "id": "it_exports",
       "label": "IT & Telecom Exports",
-      "from": 1.25,
-      "to": 1.7,
+      "from": 1.7,
+      "to": 2.13,
       "unit": "$B",
       "previousUnit": "$B",
-      "period": "Jul-Oct FY27",
-      "previousPeriod": "Jul-Sep FY27",
-      "percent": 36
+      "period": "Jul-Nov FY27",
+      "previousPeriod": "Jul-Oct FY27",
+      "percent": 25.3
     },
     {
       "id": "remittances",
       "label": "Remittances (Monthly)",
-      "from": 3.59,
-      "to": 3.89,
+      "from": 3.89,
+      "to": 3.69,
       "unit": "$ Billion",
       "previousUnit": "$ Billion",
-      "period": "2026-10",
-      "previousPeriod": "2026-09",
-      "percent": 8.4
+      "period": "2026-11",
+      "previousPeriod": "2026-10",
+      "percent": -5.1
     },
     {
       "id": "inflation",
       "label": "CPI Inflation (YoY)",
-      "from": 10.3,
-      "to": 9.6,
+      "from": 9.6,
+      "to": 9.7,
       "unit": "%",
       "previousUnit": "%",
-      "period": "2026-10",
-      "previousPeriod": "2026-09",
-      "percent": -6.8
+      "period": "2026-11",
+      "previousPeriod": "2026-10",
+      "percent": 1
     },
     {
       "id": "reserves",
       "label": "Foreign Reserves (Total)",
-      "from": 26.86,
-      "to": 26.77,
+      "from": 26.77,
+      "to": 26.94,
       "unit": "$ Billion",
       "previousUnit": "$ Billion",
-      "period": "2026-11-13",
-      "previousPeriod": "2026-10-09",
-      "percent": -0.3
+      "period": "2026-12-11",
+      "previousPeriod": "2026-11-13",
+      "percent": 0.6
     },
     {
       "id": "exchange-rate",
       "label": "PKR / USD",
-      "from": 277.59,
-      "to": 277.24,
+      "from": 277.24,
+      "to": 276.87,
       "unit": "PKR",
       "previousUnit": "PKR",
-      "period": "2026-10",
-      "previousPeriod": "2026-09",
+      "period": "2026-11",
+      "previousPeriod": "2026-10",
       "percent": -0.1
     }
   ],
   "newRevisions": [
     {
-      "date": "2026-11-23",
-      "dataset": "reserves",
-      "path": "weekly[date=2026-06].sbp",
-      "from": 18376.2,
-      "to": 18378.2,
+      "date": "2026-12-18",
+      "dataset": "trade",
+      "path": "monthly[date=2026-10].imports",
+      "from": 5869,
+      "to": 5874,
+      "changePct": 0.1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:c78c827ea550",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:326e930715c1",
+        "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:c78c827ea550",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:326e930715c1",
+        "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-12-18",
+      "dataset": "trade",
+      "path": "monthly[date=2026-10].exports",
+      "from": 2902,
+      "to": 2906,
+      "changePct": 0.1,
+      "kind": "historical-revision",
+      "evidenceBefore": [
+        "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:c78c827ea550",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:326e930715c1",
+        "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946"
+      ],
+      "evidenceAfter": [
+        "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:c78c827ea550",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:326e930715c1",
+        "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946"
+      ],
+      "previousEvidenceAvailable": true,
+      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
+    },
+    {
+      "date": "2026-12-18",
+      "dataset": "trade",
+      "path": "monthly[date=2026-10].balance",
+      "from": -2967,
+      "to": -2968,
       "changePct": 0,
       "kind": "historical-revision",
       "evidenceBefore": [
-        "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f"
+        "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:c78c827ea550",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:326e930715c1",
+        "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946"
       ],
       "evidenceAfter": [
-        "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
-        "forex.pdf:4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9:19c45d6c498a"
+        "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
+        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:c78c827ea550",
+        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:326e930715c1",
+        "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946"
       ],
       "previousEvidenceAvailable": true,
       "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
     },
     {
-      "date": "2026-11-23",
-      "dataset": "reserves",
-      "path": "weekly[date=2026-06].total",
-      "from": 23205.6,
-      "to": 23207.6,
-      "changePct": 0,
-      "kind": "historical-revision",
-      "evidenceBefore": [
-        "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f"
-      ],
-      "evidenceAfter": [
-        "forex.pdf:4de23f6ba32c9f3a4b58918791b88ac91ebae7d53245cd93e89ec7d2ea2869fc:d77821d7ae7f",
-        "forex.pdf:4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9:19c45d6c498a"
-      ],
-      "previousEvidenceAvailable": true,
-      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
-    },
-    {
-      "date": "2026-11-23",
-      "dataset": "trade",
-      "path": "monthly[date=2026-09].imports",
-      "from": 6172,
-      "to": 6161,
-      "changePct": -0.2,
-      "kind": "historical-revision",
-      "evidenceBefore": [
-        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
-        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
-        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
-        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
-      ],
-      "evidenceAfter": [
-        "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:a349fe4df9be",
-        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:71eccaf6804a",
-        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:585cdd6194b3",
-        "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:bdd6a2a59147"
-      ],
-      "previousEvidenceAvailable": true,
-      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
-    },
-    {
-      "date": "2026-11-23",
-      "dataset": "trade",
-      "path": "monthly[date=2026-09].exports",
-      "from": 3015,
-      "to": 3013,
-      "changePct": -0.1,
-      "kind": "historical-revision",
-      "evidenceBefore": [
-        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
-        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
-        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
-        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
-      ],
-      "evidenceAfter": [
-        "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:a349fe4df9be",
-        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:71eccaf6804a",
-        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:585cdd6194b3",
-        "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:bdd6a2a59147"
-      ],
-      "previousEvidenceAvailable": true,
-      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
-    },
-    {
-      "date": "2026-11-23",
-      "dataset": "trade",
-      "path": "monthly[date=2026-09].balance",
-      "from": -3157,
-      "to": -3148,
-      "changePct": 0.3,
-      "kind": "historical-revision",
-      "evidenceBefore": [
-        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
-        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:f055faefd272",
-        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:ca11ce9696cc",
-        "exp_import_BOP.xls:2f69c47c79436a5154e85027d417b4ddb86b28aeda9aa5c00b31fbe3667b1afb:25695ccef521"
-      ],
-      "evidenceAfter": [
-        "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:a349fe4df9be",
-        "Export_Receipts_by_all_Countries.xls:287fbb741ddb6177ddf2812d1d5c2b0e9bf4c319c3b8cf58b9ef3ae5e6ab5f43:71eccaf6804a",
-        "Import-Payments-by-All-Countries.xlsx:2d9dd8b976b76985e7fbf5b545932c5f608fcc78d0cd626b7c52afded39d8a2e:585cdd6194b3",
-        "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:bdd6a2a59147"
-      ],
-      "previousEvidenceAvailable": true,
-      "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
-    },
-    {
-      "date": "2026-11-23",
+      "date": "2026-12-18",
       "dataset": "services",
-      "path": "monthlySeries[month=2026-09].totalCredit",
-      "from": 931,
-      "to": 965,
-      "changePct": 3.7,
+      "path": "monthlySeries[month=2026-10].totalCredit",
+      "from": 968,
+      "to": 958,
+      "changePct": -1,
       "kind": "historical-revision",
       "evidenceBefore": [
-        "Balancepayment_BPM6.xls:57c5553ca70f1875d72277bad711d7689b835f0d1d73ad46a29018801e150783:cf0f72b97be1",
+        "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:894a4d22a19b",
+        "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
         "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
-        "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:574fd632d6af"
+        "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:63a0438dd601"
       ],
       "evidenceAfter": [
-        "Balancepayment_BPM6.xls:2dc3c53da5ff4f84c56d405681ad5658a5ed2447c416fcc9689c8b9b4c009546:a349fe4df9be",
-        "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:7a29e41e1945",
+        "Balancepayment_BPM6.xls:1b81bcd5e2508331cdf143bdeab8b2e38c4eecbdfdf9629727c4c049cbb7b3d0:894a4d22a19b",
+        "ExportsImports-Goods.pdf:05e5fd800dceeccc30037862784f81db628b9b391e5bb15b4816cd8645cae44d:9d2b431e530e",
         "ExportsImports-Goods.pdf:37e291340e98481be269c05ed697ef65e40e4043fd90d824faddcec149a26fc5:3f1d11e21b1f",
-        "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:f294602dae9c"
+        "ExportsImports-Goods.pdf:39830ec3781e162f15b2f2fac8f9efe4bcd8effa4ddd665ace58eca0795cf06e:9d2b431e530e",
+        "dt.xls:8f70fab1316b5457e384836a2d93bb3da4dc84bc9fd13d4caeffd68b253d23e6:63a0438dd601"
       ],
       "previousEvidenceAvailable": true,
       "reason": "Historical value changed during extraction; compare the archived inputs and parser versions."
@@ -326,6 +285,13 @@
       "label": "Provincial Budgets",
       "status": "withheld",
       "reason": "Previously curated provincial budgets, transfers, cash surpluses and commentary relied on press reporting. They are unavailable pending verification against exact provincial finance department or Finance Division documents and two distinct real reviewer approvals.",
+      "observationDate": null
+    },
+    {
+      "dataset": "peer-comparison",
+      "label": "Peer Economy Comparison",
+      "status": "withheld",
+      "reason": "Peer Economy Comparison is temporarily withheld pending two-person review of material historical revisions in official-source data. Other independently verified datasets are published separately.",
       "observationDate": null
     },
     {
@@ -493,6 +459,14 @@
       ]
     },
     {
+      "dataset": "peer-comparison",
+      "status": "withheld",
+      "reason": "Peer Economy Comparison is temporarily withheld pending two-person review of material historical revisions in official-source data. Other independently verified datasets are published separately.",
+      "withheldFields": [
+        ""
+      ]
+    },
+    {
       "dataset": "economic-events",
       "status": "withheld",
       "reason": "The curated timeline contains economic claims without archived figure-level official evidence. Generic institutional pages do not verify event details. Entries are unavailable until their exact official releases are verified; numeric manual claims also require two distinct real reviewer approvals.",
@@ -520,24 +494,24 @@
     }
   ],
   "datasetContentHashes": {
-    "reserves": "ab2aab466a5b2d68b2f5ce1ebb598d4c685619fecff7b370ed01aa0f31260a4a",
-    "exchange-rates": "09794c3121cd8c5cf895d7756e5c34058c366a62403ec31bacddfa83b2ae5413",
-    "remittances": "397674ccb59ed133ca7325c6fef71bdbe0b1c83d0abf95641c0c4e3ced32a748",
-    "trade": "f4bf044db27a24b56d6ec3f2cf9bb2acbdabc8e28f26f86c79464edbf54dff51",
+    "reserves": "8636cd3e1b54ab95a73ed7e2f19bff16a96f8387dbb2e3688367fdf26ef10de4",
+    "exchange-rates": "c27fc5351b3074da915861b7b2a7790f135873d8f80198c14ba1c70e2335765d",
+    "remittances": "9da408c6b587e3205fe8204f75e001f1aaceb9c15807ec8744c624bdd6c7dac3",
+    "trade": "e38863fb61cdfec2ddee637192e58ba4edd11ca1a227af113fa8685a9b765558",
     "fdi": "4a995fda7d98305559f0e7f8017f27660eb62d9a987504d14fe2fa1d87e866ea",
-    "services": "ed8586d9ef43caa620453dcbfc5541ea6005387b0a484d5aa9e398947a0deef1",
-    "inflation": "73a7ee8c14a395a54421e5dacece0ea9210abc03f6b11a967350de46f537248f",
-    "monetary": "a5d976822117610cee1dc88d3226e567358e356e3e04ab34c78c2d22e9926edb",
+    "services": "d18a894a6fb5eeedb4a65d1a46ceb374cd546837d5b7d8901301fe0765564d86",
+    "inflation": "f2a7c98d921cdd340286b4065385c884c83a64a4727e2ca600abcb6df3d4b75d",
+    "monetary": "eac87d1240c3a61fbbb17bbb91a3ccbb42d27416faa1a264acafac761a43dcf3",
     "fiscal": "57c224df2ba928934823125bff3eb026dda21119a4dcaeb5ea9a09f6fa1e88f2",
     "fbr-tax": "9a2eb0ce75507da180a640157454d831bb5a247180c05bd9367e5f4c4180a799",
     "imf-tracker": "04cf7d61779214a64712bf86e2895d633e248203b4db9158a25f3921a1a1ed9e",
     "monetary-policy": "d58281f9ff29bb99bb6a8852db590bb979f9ca5867560622ccf3fbaf9cce690d",
     "circular-debt": "a3f6d98d69358eaad6241795f6d9293d12c39376d21d5d8ce775e990a7663c59",
     "external-debt": "e5b6a73ae9a0ba1d1c8ef9ffdb0fef0ee1b75df4656dd5fe09c72598f4225c48",
-    "reserves-adequacy": "a7673fb1d24b8482cebb246aca0b1936bcd09648ccf749833c07b059d762ceb5",
+    "reserves-adequacy": "340a18fe02fa19e420e86a02a09907f834ed9dd852c830a6d7df46205ff1a6ca",
     "budget-federal": "934e80f9f787d6087baf9924c70ee5891641843c2ceea21a4aff06dc567a25f5",
     "budget-provincial": "fad864af9a892d5abcac3371626ac32fea577a159b5d3f29a75e87ec4569b1a6",
-    "peer-comparison": "334950b1986672f671767e679d7f6d0740e4ace5cb0cdcb57a91a46c45dfdc10",
+    "peer-comparison": "ed772a3bb3a20869418096e45d3a14b4ca4644948fbea99f8d16655bddf647ff",
     "economic-events": "2db1100c5eb564511c46e4ac3b6262916796b5b5b661b5a8cd19eb50aa87bacf",
     "explainers": "0062fc0529576246e7a3566d47a3f6ecbe3f374c69641d4b81e2dbff15260555"
   },
@@ -553,7 +527,7 @@
       "dataset": "reserves",
       "label": "Foreign Exchange Reserves",
       "status": "due",
-      "expectedDate": "2026-11-20",
+      "expectedDate": "2026-12-18",
       "schedule": "estimated"
     }
   ]

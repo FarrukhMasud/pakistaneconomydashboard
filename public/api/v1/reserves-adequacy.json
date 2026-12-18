@@ -19,8 +19,8 @@
   "freshnessStatus": "latest-available",
   "validation": {
     "status": "passed",
-    "checkedAt": "2026-11-23T20:38:07.583Z",
-    "contentHash": "d875196e9eda75e0e2620b11dea2383b305567b0805d1655540c720fa43dae5c",
+    "checkedAt": "2026-12-18T19:13:57.242Z",
+    "contentHash": "9e36acda950dcff283748250bd7e1c6f01e5e4d25807a78cbffdebce45a13ea0",
     "checks": [
       {
         "id": "audit-sanity.mjs",
@@ -37,26 +37,26 @@
     ]
   },
   "cadence": "Weekly",
-  "latestObservation": "2026-11-13",
+  "latestObservation": "2026-12-11",
   "dates": {
-    "observation": "2026-11-13",
+    "observation": "2026-12-11",
     "publication": null,
-    "verification": "2026-11-23T20:36:51.677Z",
-    "dashboardUpdated": "2026-11-23"
+    "verification": "2026-12-18T18:51:15.769Z",
+    "dashboardUpdated": "2026-12-18"
   },
-  "lastUpdated": "2026-11-23",
-  "lastChecked": "2026-11-23",
+  "lastUpdated": "2026-12-18",
+  "lastChecked": "2026-12-18",
   "licence": "Consult the issuing institution for reuse terms. Source attribution does not establish a redistribution licence.",
   "data": {
     "title": "Reserves Adequacy & Import Cover",
     "current": {
-      "sbpReserves": 21.59,
-      "totalReserves": 26.77,
-      "bankReserves": 5.19,
-      "asOf": "2026-11-13",
-      "importCoverMonths": 3.9,
+      "sbpReserves": 21.85,
+      "totalReserves": 26.94,
+      "bankReserves": 5.09,
+      "asOf": "2026-12-11",
+      "importCoverMonths": 3.8,
       "importCoverLabel": "Goods-import cover",
-      "importCoverNote": "Computed from SBP-held reserves of $21.59bn and the trailing 12-month average monthly goods-import bill of $5.6bn.",
+      "importCoverNote": "Computed from SBP-held reserves of $21.85bn and the trailing 12-month average monthly goods-import bill of $5.71bn.",
       "importCoverBasis": "SBP-held reserves divided by the trailing 12-month average of official SBP monthly goods imports.",
       "unit": "US$ billion",
       "status": "not-stated",
@@ -65,17 +65,17 @@
           "derivation": "US$ million divided by 1000",
           "inputs": [
             {
-              "artifactId": "forex.pdf:4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9:6baa92f47343",
+              "artifactId": "forex.pdf:bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15:6baa92f47343",
               "sourceKey": "forex.pdf",
-              "retrievedAt": "2026-11-23T20:36:51.677Z",
+              "retrievedAt": "2026-12-18T18:50:10.273Z",
               "locator": {
                 "page": 1,
-                "x": 15.173,
-                "y": 41.916,
-                "dateLabel": "13-Nov-26",
+                "x": 15.174,
+                "y": 42.052,
+                "dateLabel": "11-Dec-26",
                 "columnLabel": "SBP"
               },
-              "rawValue": "21,587.0"
+              "rawValue": "21,847.7"
             }
           ]
         },
@@ -83,17 +83,17 @@
           "derivation": "US$ million divided by 1000",
           "inputs": [
             {
-              "artifactId": "forex.pdf:4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9:6baa92f47343",
+              "artifactId": "forex.pdf:bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15:6baa92f47343",
               "sourceKey": "forex.pdf",
-              "retrievedAt": "2026-11-23T20:36:51.677Z",
+              "retrievedAt": "2026-12-18T18:50:10.273Z",
               "locator": {
                 "page": 1,
-                "x": 29.239,
-                "y": 41.916,
-                "dateLabel": "13-Nov-26",
+                "x": 29.24,
+                "y": 42.052,
+                "dateLabel": "11-Dec-26",
                 "columnLabel": "TOTAL LIQUID     "
               },
-              "rawValue": "26,774.9"
+              "rawValue": "26,935.7"
             }
           ]
         },
@@ -101,17 +101,17 @@
           "derivation": "US$ million divided by 1000",
           "inputs": [
             {
-              "artifactId": "forex.pdf:4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9:6baa92f47343",
+              "artifactId": "forex.pdf:bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15:6baa92f47343",
               "sourceKey": "forex.pdf",
-              "retrievedAt": "2026-11-23T20:36:51.677Z",
+              "retrievedAt": "2026-12-18T18:50:10.273Z",
               "locator": {
                 "page": 1,
-                "x": 23.304,
-                "y": 41.916,
-                "dateLabel": "13-Nov-26",
+                "x": 23.314,
+                "y": 42.052,
+                "dateLabel": "11-Dec-26",
                 "columnLabel": "BANKS"
               },
-              "rawValue": "5,187.9"
+              "rawValue": "5,088.0"
             }
           ]
         },
@@ -119,34 +119,22 @@
           "derivation": "SBP reserves / average of 12 consecutive monthly BOP goods imports",
           "inputs": [
             {
-              "artifactId": "forex.pdf:4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9:6baa92f47343",
+              "artifactId": "forex.pdf:bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15:6baa92f47343",
               "sourceKey": "forex.pdf",
-              "retrievedAt": "2026-11-23T20:36:51.677Z",
+              "retrievedAt": "2026-12-18T18:50:10.273Z",
               "locator": {
                 "page": 1,
-                "x": 15.173,
-                "y": 41.916,
-                "dateLabel": "13-Nov-26",
+                "x": 15.174,
+                "y": 42.052,
+                "dateLabel": "11-Dec-26",
                 "columnLabel": "SBP"
               },
-              "rawValue": "21,587.0"
+              "rawValue": "21,847.7"
             },
             {
-              "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
+              "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
               "sourceKey": "exp_import_BOP.xls",
-              "retrievedAt": "2026-11-23T20:36:43.182Z",
-              "locator": {
-                "sheet": "Exp.Imp.(BOP)Arch",
-                "row": 787,
-                "column": 9,
-                "cell": "I787"
-              },
-              "rawValue": 4742.020643732
-            },
-            {
-              "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
-              "sourceKey": "exp_import_BOP.xls",
-              "retrievedAt": "2026-11-23T20:36:43.182Z",
+              "retrievedAt": "2026-12-18T18:50:01.483Z",
               "locator": {
                 "sheet": "Exp.Imp.(BOP)Arch",
                 "row": 788,
@@ -156,9 +144,9 @@
               "rawValue": 5757.998194892146
             },
             {
-              "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
+              "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
               "sourceKey": "exp_import_BOP.xls",
-              "retrievedAt": "2026-11-23T20:36:43.182Z",
+              "retrievedAt": "2026-12-18T18:50:01.483Z",
               "locator": {
                 "sheet": "Exp.Imp.(BOP)Arch",
                 "row": 789,
@@ -168,9 +156,9 @@
               "rawValue": 5365.968654408576
             },
             {
-              "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
+              "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
               "sourceKey": "exp_import_BOP.xls",
-              "retrievedAt": "2026-11-23T20:36:43.182Z",
+              "retrievedAt": "2026-12-18T18:50:01.483Z",
               "locator": {
                 "sheet": "Exp.Imp.(BOP)Arch",
                 "row": 790,
@@ -180,9 +168,9 @@
               "rawValue": 5147.012084903638
             },
             {
-              "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
+              "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
               "sourceKey": "exp_import_BOP.xls",
-              "retrievedAt": "2026-11-23T20:36:43.182Z",
+              "retrievedAt": "2026-12-18T18:50:01.483Z",
               "locator": {
                 "sheet": "Exp.Imp.(BOP)Arch",
                 "row": 791,
@@ -192,9 +180,9 @@
               "rawValue": 4862.0249592610435
             },
             {
-              "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
+              "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
               "sourceKey": "exp_import_BOP.xls",
-              "retrievedAt": "2026-11-23T20:36:43.182Z",
+              "retrievedAt": "2026-12-18T18:50:01.483Z",
               "locator": {
                 "sheet": "Exp.Imp.(BOP)Arch",
                 "row": 792,
@@ -204,9 +192,9 @@
               "rawValue": 5931.991544329485
             },
             {
-              "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
+              "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
               "sourceKey": "exp_import_BOP.xls",
-              "retrievedAt": "2026-11-23T20:36:43.182Z",
+              "retrievedAt": "2026-12-18T18:50:01.483Z",
               "locator": {
                 "sheet": "Exp.Imp.(BOP)Arch",
                 "row": 793,
@@ -216,9 +204,9 @@
               "rawValue": 5628.952915208262
             },
             {
-              "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
+              "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
               "sourceKey": "exp_import_BOP.xls",
-              "retrievedAt": "2026-11-23T20:36:43.182Z",
+              "retrievedAt": "2026-12-18T18:50:01.483Z",
               "locator": {
                 "sheet": "Exp.Imp.(BOP)Arch",
                 "row": 794,
@@ -228,9 +216,9 @@
               "rawValue": 6128.989525420264
             },
             {
-              "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
+              "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
               "sourceKey": "exp_import_BOP.xls",
-              "retrievedAt": "2026-11-23T20:36:43.182Z",
+              "retrievedAt": "2026-12-18T18:50:01.483Z",
               "locator": {
                 "sheet": "Exp.Imp.(BOP)Arch",
                 "row": 796,
@@ -240,9 +228,9 @@
               "rawValue": 6149.0333189179555
             },
             {
-              "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
+              "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
               "sourceKey": "exp_import_BOP.xls",
-              "retrievedAt": "2026-11-23T20:36:43.182Z",
+              "retrievedAt": "2026-12-18T18:50:01.483Z",
               "locator": {
                 "sheet": "Exp.Imp.(BOP)Arch",
                 "row": 797,
@@ -252,9 +240,9 @@
               "rawValue": 5463.041434213808
             },
             {
-              "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
+              "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
               "sourceKey": "exp_import_BOP.xls",
-              "retrievedAt": "2026-11-23T20:36:43.182Z",
+              "retrievedAt": "2026-12-18T18:50:01.483Z",
               "locator": {
                 "sheet": "Exp.Imp.(BOP)Arch",
                 "row": 798,
@@ -264,16 +252,28 @@
               "rawValue": 6161.036014406325
             },
             {
-              "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
+              "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
               "sourceKey": "exp_import_BOP.xls",
-              "retrievedAt": "2026-11-23T20:36:43.182Z",
+              "retrievedAt": "2026-12-18T18:50:01.483Z",
               "locator": {
                 "sheet": "Exp.Imp.(BOP)Arch",
                 "row": 799,
                 "column": 9,
                 "cell": "I799"
               },
-              "rawValue": 5869.021098961872
+              "rawValue": 5873.96977342147
+            },
+            {
+              "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
+              "sourceKey": "exp_import_BOP.xls",
+              "retrievedAt": "2026-12-18T18:50:01.483Z",
+              "locator": {
+                "sheet": "Exp.Imp.(BOP)Arch",
+                "row": 800,
+                "column": 9,
+                "cell": "I800"
+              },
+              "rawValue": 6048.032616751402
             }
           ]
         }
@@ -848,10 +848,199 @@
             ]
           }
         }
+      },
+      {
+        "date": "2026-12",
+        "sbpReserves": 21.85,
+        "importCoverMonths": 3.8,
+        "label": "Dec 11, 2026",
+        "status": "not-stated",
+        "evidence": {
+          "sbpReserves": {
+            "derivation": "US$ million divided by 1000",
+            "inputs": [
+              {
+                "artifactId": "forex.pdf:bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15:6baa92f47343",
+                "sourceKey": "forex.pdf",
+                "retrievedAt": "2026-12-18T18:50:10.273Z",
+                "locator": {
+                  "page": 1,
+                  "x": 15.174,
+                  "y": 42.052,
+                  "dateLabel": "11-Dec-26",
+                  "columnLabel": "SBP"
+                },
+                "rawValue": "21,847.7"
+              }
+            ]
+          },
+          "importCoverMonths": {
+            "derivation": "SBP reserves / average of 12 consecutive monthly BOP goods imports",
+            "inputs": [
+              {
+                "artifactId": "forex.pdf:bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15:6baa92f47343",
+                "sourceKey": "forex.pdf",
+                "retrievedAt": "2026-12-18T18:50:10.273Z",
+                "locator": {
+                  "page": 1,
+                  "x": 15.174,
+                  "y": 42.052,
+                  "dateLabel": "11-Dec-26",
+                  "columnLabel": "SBP"
+                },
+                "rawValue": "21,847.7"
+              },
+              {
+                "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
+                "sourceKey": "exp_import_BOP.xls",
+                "retrievedAt": "2026-12-18T18:50:01.483Z",
+                "locator": {
+                  "sheet": "Exp.Imp.(BOP)Arch",
+                  "row": 788,
+                  "column": 9,
+                  "cell": "I788"
+                },
+                "rawValue": 5757.998194892146
+              },
+              {
+                "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
+                "sourceKey": "exp_import_BOP.xls",
+                "retrievedAt": "2026-12-18T18:50:01.483Z",
+                "locator": {
+                  "sheet": "Exp.Imp.(BOP)Arch",
+                  "row": 789,
+                  "column": 9,
+                  "cell": "I789"
+                },
+                "rawValue": 5365.968654408576
+              },
+              {
+                "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
+                "sourceKey": "exp_import_BOP.xls",
+                "retrievedAt": "2026-12-18T18:50:01.483Z",
+                "locator": {
+                  "sheet": "Exp.Imp.(BOP)Arch",
+                  "row": 790,
+                  "column": 9,
+                  "cell": "I790"
+                },
+                "rawValue": 5147.012084903638
+              },
+              {
+                "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
+                "sourceKey": "exp_import_BOP.xls",
+                "retrievedAt": "2026-12-18T18:50:01.483Z",
+                "locator": {
+                  "sheet": "Exp.Imp.(BOP)Arch",
+                  "row": 791,
+                  "column": 9,
+                  "cell": "I791"
+                },
+                "rawValue": 4862.0249592610435
+              },
+              {
+                "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
+                "sourceKey": "exp_import_BOP.xls",
+                "retrievedAt": "2026-12-18T18:50:01.483Z",
+                "locator": {
+                  "sheet": "Exp.Imp.(BOP)Arch",
+                  "row": 792,
+                  "column": 9,
+                  "cell": "I792"
+                },
+                "rawValue": 5931.991544329485
+              },
+              {
+                "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
+                "sourceKey": "exp_import_BOP.xls",
+                "retrievedAt": "2026-12-18T18:50:01.483Z",
+                "locator": {
+                  "sheet": "Exp.Imp.(BOP)Arch",
+                  "row": 793,
+                  "column": 9,
+                  "cell": "I793"
+                },
+                "rawValue": 5628.952915208262
+              },
+              {
+                "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
+                "sourceKey": "exp_import_BOP.xls",
+                "retrievedAt": "2026-12-18T18:50:01.483Z",
+                "locator": {
+                  "sheet": "Exp.Imp.(BOP)Arch",
+                  "row": 794,
+                  "column": 9,
+                  "cell": "I794"
+                },
+                "rawValue": 6128.989525420264
+              },
+              {
+                "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
+                "sourceKey": "exp_import_BOP.xls",
+                "retrievedAt": "2026-12-18T18:50:01.483Z",
+                "locator": {
+                  "sheet": "Exp.Imp.(BOP)Arch",
+                  "row": 796,
+                  "column": 9,
+                  "cell": "I796"
+                },
+                "rawValue": 6149.0333189179555
+              },
+              {
+                "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
+                "sourceKey": "exp_import_BOP.xls",
+                "retrievedAt": "2026-12-18T18:50:01.483Z",
+                "locator": {
+                  "sheet": "Exp.Imp.(BOP)Arch",
+                  "row": 797,
+                  "column": 9,
+                  "cell": "I797"
+                },
+                "rawValue": 5463.041434213808
+              },
+              {
+                "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
+                "sourceKey": "exp_import_BOP.xls",
+                "retrievedAt": "2026-12-18T18:50:01.483Z",
+                "locator": {
+                  "sheet": "Exp.Imp.(BOP)Arch",
+                  "row": 798,
+                  "column": 9,
+                  "cell": "I798"
+                },
+                "rawValue": 6161.036014406325
+              },
+              {
+                "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
+                "sourceKey": "exp_import_BOP.xls",
+                "retrievedAt": "2026-12-18T18:50:01.483Z",
+                "locator": {
+                  "sheet": "Exp.Imp.(BOP)Arch",
+                  "row": 799,
+                  "column": 9,
+                  "cell": "I799"
+                },
+                "rawValue": 5873.96977342147
+              },
+              {
+                "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
+                "sourceKey": "exp_import_BOP.xls",
+                "retrievedAt": "2026-12-18T18:50:01.483Z",
+                "locator": {
+                  "sheet": "Exp.Imp.(BOP)Arch",
+                  "row": 800,
+                  "column": 9,
+                  "cell": "I800"
+                },
+                "rawValue": 6048.032616751402
+              }
+            ]
+          }
+        }
       }
     ],
     "drivers": [],
-    "context": "The latest official SBP reserve stock covers about 3.9 months of the trailing goods-import bill on this dashboard's stated calculation. This is a transparent directional measure, not the IMF's broader reserve-adequacy metric.",
+    "context": "The latest official SBP reserve stock covers about 3.8 months of the trailing goods-import bill on this dashboard's stated calculation. This is a transparent directional measure, not the IMF's broader reserve-adequacy metric.",
     "sourceUrl": "https://www.sbp.org.pk/assets/document/forex.pdf",
     "lastVerified": "2026-09-30",
     "verifiedFrom": [
@@ -864,20 +1053,20 @@
       "https://www.geo.tv/latest/612144-pakistan-exceeds-imfs-target-with-sbps-reserves-reaching-145bn",
       "https://www.imf.org/-/media/files/publications/cr/2026/english/1pakea2026001.pdf"
     ],
-    "methodologyNote": "The current 3.9-month figure is calculated as $21.59bn of SBP-held reserves divided by $5.6bn, the trailing 12-month average of SBP monthly goods imports through 2026-10. It therefore measures goods-import cover and may differ from official or IMF measures that use broader imports or reserve-adequacy methods. Only historical points supported by archived inputs are retained.",
-    "lastUpdated": "2026-11-23",
-    "lastChecked": "2026-11-23",
+    "methodologyNote": "The current 3.8-month figure is calculated as $21.85bn of SBP-held reserves divided by $5.71bn, the trailing 12-month average of SBP monthly goods imports through 2026-11. It therefore measures goods-import cover and may differ from official or IMF measures that use broader imports or reserve-adequacy methods. Only historical points supported by archived inputs are retained.",
+    "lastUpdated": "2026-12-18",
+    "lastChecked": "2026-12-18",
     "sourceEvidence": {
-      "forex.pdf:4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9:6baa92f47343": {
-        "artifactId": "forex.pdf:4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9:6baa92f47343",
-        "sha256": "4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9",
+      "forex.pdf:bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15:6baa92f47343": {
+        "artifactId": "forex.pdf:bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15:6baa92f47343",
+        "sha256": "bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15",
         "sourceKey": "forex.pdf",
         "sourceUrl": "https://www.sbp.org.pk/assets/document/forex.pdf",
         "responseUrl": "https://www.sbp.org.pk/assets/document/forex.pdf",
-        "path": "/source-evidence/4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9.pdf",
-        "bytes": 165649,
+        "path": "/source-evidence/bfe5a63d6fdba9d0c8c1b398303b8b1d31dd76d98fe88c4b1940d58358641b15.pdf",
+        "bytes": 164766,
         "contentType": "application/pdf",
-        "retrievedAt": "2026-11-23T20:36:51.677Z",
+        "retrievedAt": "2026-12-18T18:50:10.273Z",
         "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
         "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
         "parserDependencies": [
@@ -988,16 +1177,16 @@
           }
         ]
       },
-      "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946": {
-        "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
-        "sha256": "a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d",
+      "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946": {
+        "artifactId": "exp_import_BOP.xls:a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665:af3cb9709946",
+        "sha256": "a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665",
         "sourceKey": "exp_import_BOP.xls",
         "sourceUrl": "https://www.sbp.org.pk/assets/document/exp_import_BOP_Arch.xls",
         "responseUrl": "https://www.sbp.org.pk/assets/document/exp_import_BOP_Arch.xls",
-        "path": "/source-evidence/a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d.xls",
-        "bytes": 315904,
+        "path": "/source-evidence/a73325ef74826c8d7c3531a4baa597f33686da6d6c48ddeb58dded617b436665.xls",
+        "bytes": 316416,
         "contentType": "application/vnd.ms-excel",
-        "retrievedAt": "2026-11-23T20:36:43.182Z",
+        "retrievedAt": "2026-12-18T18:50:01.483Z",
         "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
         "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
         "parserDependencies": [
@@ -1500,6 +1689,246 @@
             "file": "scripts/lib/source-docs.mjs",
             "sha256": "c3e72a518d4434f7582f60f4e060a1d0c05d9f5b12fdc1afc5a73cfa3e2f0ab1",
             "sourcePath": "/source-evidence/parser-c3e72a518d4434f7582f60f4e060a1d0c05d9f5b12fdc1afc5a73cfa3e2f0ab1.txt"
+          },
+          {
+            "file": "scripts/lib/source-evidence.mjs",
+            "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+            "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+          },
+          {
+            "file": "scripts/pdf-text.mjs",
+            "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+            "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+          },
+          {
+            "file": "scripts/update-fbr.mjs",
+            "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+            "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+          }
+        ]
+      },
+      "forex.pdf:4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9:6baa92f47343": {
+        "artifactId": "forex.pdf:4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9:6baa92f47343",
+        "sha256": "4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9",
+        "sourceKey": "forex.pdf",
+        "sourceUrl": "https://www.sbp.org.pk/assets/document/forex.pdf",
+        "responseUrl": "https://www.sbp.org.pk/assets/document/forex.pdf",
+        "path": "/source-evidence/4e1aa4d3de433eba40357a3b188f2b158e374dce8d24b9067f6f20756ee188c9.pdf",
+        "bytes": 165649,
+        "contentType": "application/pdf",
+        "retrievedAt": "2026-11-23T20:36:51.677Z",
+        "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
+        "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
+        "parserDependencies": [
+          {
+            "file": "package-lock.json",
+            "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+            "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+          },
+          {
+            "file": "package.json",
+            "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+            "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+          },
+          {
+            "file": "scripts/data-catalog.mjs",
+            "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+            "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+          },
+          {
+            "file": "scripts/enforce-publication-policy.mjs",
+            "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+            "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+          },
+          {
+            "file": "scripts/lib/data-transaction.mjs",
+            "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+            "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+          },
+          {
+            "file": "scripts/lib/data-writer.mjs",
+            "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+            "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+          },
+          {
+            "file": "scripts/lib/dataset-holds.mjs",
+            "sha256": "355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a",
+            "sourcePath": "/source-evidence/parser-355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a.txt"
+          },
+          {
+            "file": "scripts/lib/dataset-validation.mjs",
+            "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+            "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+          },
+          {
+            "file": "scripts/lib/ingestion-validation.mjs",
+            "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+            "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+          },
+          {
+            "file": "scripts/lib/preview-validation.mjs",
+            "sha256": "d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71",
+            "sourcePath": "/source-evidence/parser-d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71.txt"
+          },
+          {
+            "file": "scripts/lib/provenance-store.mjs",
+            "sha256": "2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6",
+            "sourcePath": "/source-evidence/parser-2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6.txt"
+          },
+          {
+            "file": "scripts/lib/publication-policy.mjs",
+            "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+            "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+          },
+          {
+            "file": "scripts/lib/release-calendar.mjs",
+            "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+            "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+          },
+          {
+            "file": "scripts/lib/reserves-parser.mjs",
+            "sha256": "7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489",
+            "sourcePath": "/source-evidence/parser-7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489.txt"
+          },
+          {
+            "file": "scripts/lib/sbp-resolvers.mjs",
+            "sha256": "cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59",
+            "sourcePath": "/source-evidence/parser-cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59.txt"
+          },
+          {
+            "file": "scripts/lib/services-headline.mjs",
+            "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+            "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
+          },
+          {
+            "file": "scripts/lib/sheet-utils.mjs",
+            "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+            "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+          },
+          {
+            "file": "scripts/lib/source-docs.mjs",
+            "sha256": "8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00",
+            "sourcePath": "/source-evidence/parser-8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00.txt"
+          },
+          {
+            "file": "scripts/lib/source-evidence.mjs",
+            "sha256": "1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d",
+            "sourcePath": "/source-evidence/parser-1f3ccf76d2bfe9954fd1eff63e1be375d03dc91d10ff16997d859a0c768bb14d.txt"
+          },
+          {
+            "file": "scripts/pdf-text.mjs",
+            "sha256": "4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6",
+            "sourcePath": "/source-evidence/parser-4d56802016b5de516ba79c6a1de8eb79cb4a155db5c4ee5d4a1c0afbd3992fe6.txt"
+          },
+          {
+            "file": "scripts/update-fbr.mjs",
+            "sha256": "eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f",
+            "sourcePath": "/source-evidence/parser-eb98ea56a61b760fd3c446b2521acb0942fe5d9473d68766619b3aa6135a008f.txt"
+          }
+        ]
+      },
+      "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946": {
+        "artifactId": "exp_import_BOP.xls:a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d:af3cb9709946",
+        "sha256": "a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d",
+        "sourceKey": "exp_import_BOP.xls",
+        "sourceUrl": "https://www.sbp.org.pk/assets/document/exp_import_BOP_Arch.xls",
+        "responseUrl": "https://www.sbp.org.pk/assets/document/exp_import_BOP_Arch.xls",
+        "path": "/source-evidence/a1e0997f384f12509292ea9557852620b32019bc946747316156e2fda8fb689d.xls",
+        "bytes": 315904,
+        "contentType": "application/vnd.ms-excel",
+        "retrievedAt": "2026-11-23T20:36:43.182Z",
+        "parserVersion": "parse-sbp-excel.mjs:sha256:e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f:environment:0c7024d383e1037901c364bf7c12d32c33a12c4475441d7b62206fb475340301",
+        "parserPath": "/source-evidence/parser-e16e29f4e1fa60706b89a94369d8ce1e3fe504e28c83330abad48debd90a997f.txt",
+        "parserDependencies": [
+          {
+            "file": "package-lock.json",
+            "sha256": "9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84",
+            "sourcePath": "/source-evidence/parser-9aa0441f6a4cd751659312af63195eb61cc76e4d13464752d16e9aed31024e84.txt"
+          },
+          {
+            "file": "package.json",
+            "sha256": "8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1",
+            "sourcePath": "/source-evidence/parser-8a8b2f94c2ee577f59daff5426c44cbd56c83b5d8f197f690c8ea361940a2cd1.txt"
+          },
+          {
+            "file": "scripts/data-catalog.mjs",
+            "sha256": "b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f",
+            "sourcePath": "/source-evidence/parser-b00c4815d0bbaa7fc767379bd9a33d5ea12c88ff62f16aa5e8157b46e03a410f.txt"
+          },
+          {
+            "file": "scripts/enforce-publication-policy.mjs",
+            "sha256": "6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a",
+            "sourcePath": "/source-evidence/parser-6c04a19c3c7eaf6084bf949837295d30aa7e350b27f6bbf5e56813f2582fe63a.txt"
+          },
+          {
+            "file": "scripts/lib/data-transaction.mjs",
+            "sha256": "b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f",
+            "sourcePath": "/source-evidence/parser-b9f4809eda86c9ef21cd143a2c16f6917b097c41c66fa315e1919d7d4989711f.txt"
+          },
+          {
+            "file": "scripts/lib/data-writer.mjs",
+            "sha256": "fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c",
+            "sourcePath": "/source-evidence/parser-fe0ea16f2cca4db6270366d3138cb8e73b259e90ecb8fada7aed8c218804fb5c.txt"
+          },
+          {
+            "file": "scripts/lib/dataset-holds.mjs",
+            "sha256": "355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a",
+            "sourcePath": "/source-evidence/parser-355f8bce85b7facb219ff34aacdf136f08705fefa0bb010b6ac20a79ed406e5a.txt"
+          },
+          {
+            "file": "scripts/lib/dataset-validation.mjs",
+            "sha256": "e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f",
+            "sourcePath": "/source-evidence/parser-e53fc3c35bb9e02b300b0c6bd3bffdd411166342cda9363ab80bcccd66430a9f.txt"
+          },
+          {
+            "file": "scripts/lib/ingestion-validation.mjs",
+            "sha256": "ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375",
+            "sourcePath": "/source-evidence/parser-ab0e74c4bcc764d586a9cc30d4982316b965d283a24adb7f90d7b5fa6f1a8375.txt"
+          },
+          {
+            "file": "scripts/lib/preview-validation.mjs",
+            "sha256": "d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71",
+            "sourcePath": "/source-evidence/parser-d0b5833854fd6c6e31215fdc87580ef351b67bcee27cbebf1f0b3c21d77e5c71.txt"
+          },
+          {
+            "file": "scripts/lib/provenance-store.mjs",
+            "sha256": "2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6",
+            "sourcePath": "/source-evidence/parser-2ac485d5f660d4cbcbe67e79edef0843ec47e119821e2a05af806fcd8d2575e6.txt"
+          },
+          {
+            "file": "scripts/lib/publication-policy.mjs",
+            "sha256": "c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae",
+            "sourcePath": "/source-evidence/parser-c80902af39588e94a997823efda7cacf9bcc9e498168d3216a3e42b8f64508ae.txt"
+          },
+          {
+            "file": "scripts/lib/release-calendar.mjs",
+            "sha256": "c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f",
+            "sourcePath": "/source-evidence/parser-c732022cd05a562f1cceb0d278ca5126ed6f90cb9ef329369460154112b6ad2f.txt"
+          },
+          {
+            "file": "scripts/lib/reserves-parser.mjs",
+            "sha256": "7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489",
+            "sourcePath": "/source-evidence/parser-7e971999a36525d2b7e5512a6221d3fdd2d545d5f6d31ed00580bf72877e5489.txt"
+          },
+          {
+            "file": "scripts/lib/sbp-resolvers.mjs",
+            "sha256": "cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59",
+            "sourcePath": "/source-evidence/parser-cbfc17fe3d909f6e77eeb7f94daa346b319b0cd5e3a792cd58d5c1aa6e726b59.txt"
+          },
+          {
+            "file": "scripts/lib/services-headline.mjs",
+            "sha256": "9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7",
+            "sourcePath": "/source-evidence/parser-9ef6110f316c48ae98a49dfa3106daef4cac821a07abb959fc6c25f53734f3b7.txt"
+          },
+          {
+            "file": "scripts/lib/sheet-utils.mjs",
+            "sha256": "d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a",
+            "sourcePath": "/source-evidence/parser-d0e8ee24152d938505d63e9e13ee6e4e905a95379a504e7acd51e131856ad13a.txt"
+          },
+          {
+            "file": "scripts/lib/source-docs.mjs",
+            "sha256": "8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00",
+            "sourcePath": "/source-evidence/parser-8cc20bb344997193b2c29685009f78e7f1915c586633494f6d995f5d002dfb00.txt"
           },
           {
             "file": "scripts/lib/source-evidence.mjs",
